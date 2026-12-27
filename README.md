@@ -2,9 +2,9 @@
 
 **OpenTTD 16.0 in a real 3D world: same game, same rules, original 2D menus, and a camera you can finally turn.**
 
-![OpenTTD-3D](menu.jpg)
+![OpenTTD-3D](docs/menu.jpg)
 
-![A town with shadows](screenshot.jpg)
+![A town with shadows](docs/screenshot.jpg)
 
 I always wanted to see OpenTTD in 3D. Not a new game that only looks like it... the real one.
 So this is OpenTTD with the original interface, and instead of the flat map there is a full 3D world.
@@ -104,7 +104,7 @@ On a Mac with Apple Silicon:
 ./build-mac.sh
 ```
 
-The game will be in `build/v2/OpenTTD-3D.app`. The first build also builds the engine, on my Mac it takes about three minutes.
+The game will be in `build/v2/OpenTTD-3D.app`. The first build also builds the engine, on my Mac it takes about five minutes.
 
 The Windows version is built on a Mac too, after the first one:
 
@@ -135,7 +135,7 @@ I don't want to promise more than there is:
 ## License
 
 GPL v2, same as OpenTTD. OpenGFX is GPL v2 as well, OGRE-Next and RapidJSON are MIT.
-Details are in [COPYING.md](../../COPYING.md) and [THIRD_PARTY_WORLD3D.md](../../THIRD_PARTY_WORLD3D.md).
+Details are in [COPYING.md](COPYING.md) and [THIRD_PARTY_WORLD3D.md](THIRD_PARTY_WORLD3D.md).
 
 This is a fan project. It is not made or supported by the OpenTTD team... so please don't send them bugs from here.
 
