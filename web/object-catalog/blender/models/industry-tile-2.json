@@ -1,0 +1,4 @@
+{"parts":[
+ {"id":"w","name":"wall","type":"box","lo":[2.5,0,0.5],"hi":[11.1,14.6,15.5]},
+ {"name":"roof","type":"gable","axis":"z","on":"w","over":0.15,"rise":8.7}
+]}

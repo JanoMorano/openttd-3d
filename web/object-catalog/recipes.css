@@ -1,0 +1,54 @@
+/* GPL-2.0-only. Layout for the authored-recipe review page. */
+main.recipes { max-width: 1180px; }
+main.recipes .lead { max-width: 70ch; }
+
+.legend { display: grid; gap: .75rem 1.5rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  margin: 1.5rem 0; padding: 1rem 1.25rem; border: 1px solid currentColor; border-radius: 10px; opacity: .85; }
+.legend div { display: grid; gap: .15rem; }
+.legend strong { font-variant-numeric: tabular-nums; }
+.legend span { font-size: .85rem; line-height: 1.45; opacity: .8; }
+
+.model { margin: 2.5rem 0; }
+.model > .section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+  padding-bottom: .5rem; border-bottom: 1px solid currentColor; }
+.model h2 { margin: .1rem 0 0; }
+
+.state { margin: 1.25rem 0; padding: 1rem 1.25rem; border: 1px solid currentColor; border-radius: 10px; }
+.state > header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.state h3 { margin: 0; font-size: 1.05rem; }
+.state > header span { font-size: .85rem; opacity: .75; }
+
+.numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: .4rem 1.25rem; margin: .9rem 0 1.1rem; }
+.numbers dt { font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; opacity: .7; }
+.numbers dd { margin: 0 0 .35rem; font-variant-numeric: tabular-nums; }
+
+.sheets { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.sheets figure { margin: 0; }
+.sheets img { width: 100%; height: auto; image-rendering: pixelated; cursor: zoom-in;
+  border: 1px solid currentColor; border-radius: 6px; background: #0003; }
+.sheets img:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.sheets figcaption { margin-top: .4rem; font-size: .8rem; line-height: 1.4; opacity: .75; }
+
+.links { margin: .9rem 0 0; font-size: .85rem; }
+.provenance { margin-top: 2.5rem; }
+.provenance img { width: 100%; max-width: 420px; height: auto; image-rendering: pixelated; margin-top: 1rem; }
+
+#zoom { max-width: 96vw; max-height: 94vh; border: 0; border-radius: 12px; padding: 1rem; }
+#zoom img { max-width: 92vw; max-height: 82vh; height: auto; image-rendering: pixelated; }
+#zoom .close { margin-bottom: .75rem; }
+
+@media (max-width: 640px) { .sheets { grid-template-columns: 1fr; } }
+
+/* Set picker: one button per catalogue section. */
+.sets { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1.5rem 0 .75rem; }
+.sets button { padding: .45rem .9rem; border: 1px solid currentColor; border-radius: 999px;
+  background: transparent; color: inherit; font: inherit; font-size: .85rem; cursor: pointer; }
+.sets button[aria-pressed="true"] { box-shadow: inset 0 0 0 2em #0002; font-weight: 600; }
+
+/* Two-measure verdict on each state card. */
+.state { position: relative; }
+.verdict { position: absolute; top: 1rem; right: 1.25rem; font-size: .7rem; letter-spacing: .08em;
+  text-transform: uppercase; padding: .2rem .55rem; border-radius: 999px; border: 1px solid currentColor; }
+.verdict.pass { opacity: .9; }
+.verdict.fail { opacity: .55; }

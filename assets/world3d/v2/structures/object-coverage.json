@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "native_base_types": 5,
+  "native_hq_sizes": 5,
+  "native_hq_tile_draws": 20,
+  "native_sources": [
+    "src/object_type.h",
+    "src/table/object_land.h",
+    "src/object_cmd.cpp:DrawTile_Object/UpdateCompanyHQ/GetCompanyHQSize"
+  ],
+  "types": [
+    {
+      "id": 0,
+      "name": "Transmitter",
+      "climates": 7,
+      "footprint": [
+        1,
+        1
+      ],
+      "foundation": true
+    },
+    {
+      "id": 1,
+      "name": "Lighthouse",
+      "climates": 3,
+      "footprint": [
+        1,
+        1
+      ],
+      "foundation": true
+    },
+    {
+      "id": 2,
+      "name": "Company statue",
+      "climates": 15,
+      "footprint": [
+        1,
+        1
+      ],
+      "foundation": true
+    },
+    {
+      "id": 3,
+      "name": "Owned land flag",
+      "climates": 15,
+      "footprint": [
+        1,
+        1
+      ],
+      "foundation": false
+    },
+    {
+      "id": 4,
+      "name": "Company headquarters",
+      "climates": 15,
+      "footprint": [
+        2,
+        2
+      ],
+      "foundation": true
+    }
+  ],
+  "objects": [
+    [
+      3962,
+      2601,
+      false,
+      false
+    ],
+    [
+      3962,
+      2602,
+      false,
+      false
+    ],
+    [
+      1420,
+      2632,
+      false,
+      true
+    ],
+    [
+      3924,
+      4790,
+      false,
+      true
+    ]
+  ],
+  "headquarters": [
+    [
+      [
+        2603,
+        0,
+        true,
+        false
+      ],
+      [
+        2605,
+        0,
+        true,
+        false
+      ],
+      [
+        2604,
+        0,
+        true,
+        false
+      ],
+      [
+        2606,
+        0,
+        true,
+        false
+      ]
+    ],
+    [
+      [
+        2607,
+        0,
+        true,
+        false
+      ],
+      [
+        2609,
+        0,
+        true,
+        false
+      ],
+      [
+        2608,
+        0,
+        true,
+        false
+      ],
+      [
+        2610,
+        0,
+        true,
+        false
+      ]
+    ],
+    [
+      [
+        2611,
+        2612,
+        true,
+        true
+      ],
+      [
+        2615,
+        2616,
+        true,
+        true
+      ],
+      [
+        2613,
+        2614,
+        true,
+        true
+      ],
+      [
+        2617,
+        0,
+        true,
+        false
+      ]
+    ],
+    [
+      [
+        2618,
+        2619,
+        true,
+        true
+      ],
+      [
+        2622,
+        2623,
+        true,
+        true
+      ],
+      [
+        2620,
+        2621,
+        true,
+        true
+      ],
+      [
+        2624,
+        0,
+        true,
+        false
+      ]
+    ],
+    [
+      [
+        2625,
+        2626,
+        true,
+        true
+      ],
+      [
+        2629,
+        2630,
+        true,
+        true
+      ],
+      [
+        2627,
+        2628,
+        true,
+        true
+      ],
+      [
+        2631,
+        0,
+        true,
+        false
+      ]
+    ]
+  ],
+  "hq_scores": [
+    0,
+    170,
+    350,
+    520,
+    720
+  ],
+  "hq_part_order": [
+    "north",
+    "west",
+    "east",
+    "south"
+  ],
+  "ground_visibility": "Opaque even when native Structures upper sequences hide; HQ0/1 whole body and HQ2 body remain in Tile actors",
+  "actual_source_textures": "NOT_IMPLEMENTED; W44-007/008/009",
+  "external_newgrf": "Not base coverage; W47"
+}

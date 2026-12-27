@@ -1,0 +1,23 @@
+{"parts":[
+ {"type":"box","name":"walls","lo":[0.3,0,0],"hi":[16,17,0.3],"source":"a"},
+ {"type":"box","name":"walls","lo":[0.3,0,15.7],"hi":[16,17,16],"source":"a"},
+ {"type":"box","name":"lining","lo":[0.3,0,0.3],"hi":[16,14.8,0.6],"source":"a","rear":[23,5],"fill":[23,5]},
+ {"type":"box","name":"lining","lo":[0.3,0,15.4],"hi":[16,14.8,15.7],"source":"a","rear":[23,5],"fill":[23,5]},
+ {"type":"box","name":"lining-end","lo":[0.3,0,0.6],"hi":[0.6,14.8,15.4],"source":"a","rear":[23,5],"fill":[23,5]},
+ {"type":"box","name":"ceiling","lo":[0.3,14.8,0.6],"hi":[16,17,15.4],"source":"a","rear":[23,5],"fill":[23,5]},
+ {"type":"lean","name":"roof-west","lo":[0.3,17,0],"hi":[4.9,17,8],"source":"a","side":"z1","ridge":25,"rear":[23,5],"fill":[23,5]},
+ {"type":"lean","name":"roof-east","lo":[0.3,17,8],"hi":[4.9,17,16],"source":"a","side":"z0","ridge":25,"rear":[6,15],"fill":[6,15]},
+ {"type":"lean","name":"roof-west","lo":[4.9,17,0],"hi":[16,17,2.4],"source":"a","side":"z1","ridge":19.4,"rear":[23,5],"fill":[23,5]},
+ {"type":"lean","name":"roof-east","lo":[4.9,17,13.6],"hi":[16,17,16],"source":"a","side":"z0","ridge":19.4,"rear":[6,15],"fill":[6,15]},
+ {"type":"box","name":"frame","lo":[4.9,17,2.4],"hi":[16,19.4,13.6],"source":"a","rear":[0,29],"fill":[0,29]},
+ {"type":"gable","name":"gable-outer","lo":[0,17,0],"hi":[0.3,17,16],"source":"a","axis":"x","ridge":25,"rear":[1,26],"fill":[1,26]},
+ {"type":"gable","name":"gable-inner","lo":[4.9,19.4,2.4],"hi":[5.2,19.4,13.6],"source":"a","axis":"x","ridge":25,"rear":[1,26],"fill":[1,26]},
+ {"type":"box","name":"gable-outer","lo":[0,0,0],"hi":[0.3,17,16],"source":"a","rear":[1,26],"fill":[1,26]},
+ {"type":"box","name":"pane-00","lo":[5.8,19.4,3.8],"hi":[9,19.52,7],"source":"a","rear":[24,20],"fill":[24,20]},
+ {"type":"box","name":"pane-01","lo":[10.8,19.4,3.8],"hi":[14,19.52,7],"source":"a","rear":[24,20],"fill":[24,20]},
+ {"type":"box","name":"pane-10","lo":[5.8,19.4,9],"hi":[9,19.52,12.2],"source":"a","rear":[24,20],"fill":[24,20]},
+ {"type":"box","name":"pane-11","lo":[10.8,19.4,9],"hi":[14,19.52,12.2],"source":"a","rear":[24,20],"fill":[24,20]},
+ {"type":"box","name":"flagpole","lo":[0.53,24.4,7.78],"hi":[0.97,29.8,8.22],"source":"a","free":true,"rear":[28,11],"fill":[28,11]},
+ {"type":"box","name":"flag","lo":[0.95,27.8,7.78],"hi":[1.95,30.1,8.22],"source":"a","free":true,"rear":[24,20],"fill":[24,20]},
+ {"type":"box","name":"flag","lo":[1.95,27.6,7.78],"hi":[3.95,30.4,8.22],"source":"a","free":true,"rear":[24,20],"fill":[24,20]}
+]}

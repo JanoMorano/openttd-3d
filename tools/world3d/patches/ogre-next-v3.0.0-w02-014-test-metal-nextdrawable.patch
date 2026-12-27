@@ -1,0 +1,146 @@
+--- a/RenderSystems/Metal/include/OgreMetalWindow.h
++++ b/RenderSystems/Metal/include/OgreMetalWindow.h
+@@ -38,6 +38,31 @@
+ 
+ namespace Ogre
+ {
++#if defined( OGRE_W02_014_TEST_METAL_NEXT_DRAWABLE )
++    /* Non-production W02-014 test hook. This is intentionally compiled into
++       a separately built Metal framework only. */
++    struct W02014MetalNextDrawableArm
++    {
++        uint64 generation;
++        uint64 present_sequence;
++        uint64 token_digest;
++    };
++
++    struct W02014MetalNextDrawableWitness
++    {
++        uint64 generation;
++        uint64 present_sequence;
++        uint64 token_digest;
++        uint64 device_registry_id_before;
++        uint64 device_registry_id_after;
++        uint32 next_drawable_call_delta;
++        uint32 next_drawable_returned_nil;
++        uint32 device_restored;
++        uint32 frame_aborted;
++        uint32 complete;
++    };
++#endif
++
+-    class MetalWindow : public Window
++    class _OgreMetalExport MetalWindow : public Window
+     {
+         bool mClosed;
+@@ -54,6 +79,11 @@
+ #endif
+         MetalDevice *mDevice;
+ 
++#if defined( OGRE_W02_014_TEST_METAL_NEXT_DRAWABLE )
++        W02014MetalNextDrawableArm mW02014Arm{};
++        W02014MetalNextDrawableWitness mW02014Witness{};
++        bool mW02014Armed = false;
++#endif
+         inline void checkLayerSizeChanges();
+         void        setResolutionFromView();
+ 
+@@ -75,6 +105,11 @@
+ 
+         bool nextDrawable();
+ 
++#if defined( OGRE_W02_014_TEST_METAL_NEXT_DRAWABLE )
++        bool armW02014MetalNextDrawableFailure( const W02014MetalNextDrawableArm &arm );
++        bool takeW02014MetalNextDrawableWitness( W02014MetalNextDrawableWitness &witness );
++#endif
++
+         virtual void create( bool fullScreen, const NameValuePairList *miscParams );
+         void         destroy() override;
+ 
+--- a/RenderSystems/Metal/src/OgreMetalWindow.mm
++++ b/RenderSystems/Metal/src/OgreMetalWindow.mm
+@@ -305,6 +305,11 @@
+     bool MetalWindow::nextDrawable( void )
+     {
+         bool isSuccess = true;
++#if defined( OGRE_W02_014_TEST_METAL_NEXT_DRAWABLE )
++        const bool w02014Fault = mW02014Armed;
++        __unsafe_unretained id<MTLDevice> w02014Device = nil;
++        uint64 w02014Before = 0u;
++#endif
+ 
+         @autoreleasepool
+         {
+@@ -315,7 +320,32 @@
+ 
+                 // do not retain current drawable beyond the frame.
+                 // There should be no strong references to this object outside of this view class
++#if defined( OGRE_W02_014_TEST_METAL_NEXT_DRAWABLE )
++                if( w02014Fault )
++                {
++                    w02014Device = mMetalLayer.device;
++                    w02014Before = w02014Device ? w02014Device.registryID : 0u;
++                    /* The real CAMetalLayer call below remains the only
++                       drawable acquisition. A nil device makes that call
++                       return nil on the supported test platform; no result
++                       is fabricated here. */
++                    mMetalLayer.device = nil;
++                }
++#endif
+                 mCurrentDrawable = [mMetalLayer nextDrawable];
++#if defined( OGRE_W02_014_TEST_METAL_NEXT_DRAWABLE )
++                if( w02014Fault )
++                {
++                    mMetalLayer.device = w02014Device;
++                    const uint64 w02014After = mMetalLayer.device ? mMetalLayer.device.registryID : 0u;
++                    mW02014Witness = {mW02014Arm.generation, mW02014Arm.present_sequence,
++                        mW02014Arm.token_digest, w02014Before, w02014After, 1u,
++                        mCurrentDrawable == nil ? 1u : 0u,
++                        w02014Device != nil && w02014After == w02014Before ? 1u : 0u,
++                        0u, 0u};
++                    mW02014Armed = false;
++                }
++#endif
+                 if( !mCurrentDrawable )
+                 {
+                     LogManager::getSingleton().logMessage( "Metal ERROR: Failed to get a drawable!",
+@@ -325,6 +355,10 @@
+ 
+                     mDevice->mFrameAborted |= true;
+                     isSuccess = false;
++#if defined( OGRE_W02_014_TEST_METAL_NEXT_DRAWABLE )
++                    if( w02014Fault )
++                        mW02014Witness.frame_aborted = mDevice->mFrameAborted ? 1u : 0u;
++#endif
+                 }
+                 else
+                 {
+@@ -339,6 +373,28 @@
+         return isSuccess;
+     }
+     //-------------------------------------------------------------------------
++#if defined( OGRE_W02_014_TEST_METAL_NEXT_DRAWABLE )
++    bool MetalWindow::armW02014MetalNextDrawableFailure( const W02014MetalNextDrawableArm &arm )
++    {
++        if( mW02014Armed || arm.generation == 0u || arm.present_sequence == 0u || arm.token_digest == 0u )
++            return false;
++        mW02014Arm = arm;
++        mW02014Witness = {};
++        mW02014Armed = true;
++        return true;
++    }
++    //-------------------------------------------------------------------------
++    bool MetalWindow::takeW02014MetalNextDrawableWitness( W02014MetalNextDrawableWitness &witness )
++    {
++        if( mW02014Witness.next_drawable_call_delta != 1u )
++            return false;
++        mW02014Witness.complete = 1u;
++        witness = mW02014Witness;
++        mW02014Witness = {};
++        return true;
++    }
++    //-------------------------------------------------------------------------
++#endif
+     void MetalWindow::create( bool fullScreen, const NameValuePairList *miscParams )
+     {
+         destroy();

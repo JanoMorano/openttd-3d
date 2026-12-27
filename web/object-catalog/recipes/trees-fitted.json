@@ -1,0 +1,2661 @@
+{
+  "format": 1,
+  "license": "GPL-2.0-only",
+  "reference": "OpenGFX 8.0 ogfx1_base.grf; one fitted draft per unique finished town sprite",
+  "authoring": "Footprint, placement, height and eaves searched against the sprite silhouette by coordinate descent from the derived estimate. Shape vocabulary only; no geometry is traced from the artwork.",
+  "review_status": "draft",
+  "models": {
+    "tree-0": {
+      "name": "Strom 0 · 3 hmot",
+      "measured": {
+        "sprite": 1621,
+        "width": 35,
+        "height": 43,
+        "offset": [
+          -19,
+          -36
+        ],
+        "footprint": 8.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 25.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 3,
+        "columns": false,
+        "fitted": {
+          "f": 4.25,
+          "fy": 2.75,
+          "x0": -2,
+          "y0": -1.5,
+          "height": 27,
+          "eaves": 26.35,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 0.5,
+              "y": 4.5,
+              "z": 26,
+              "fx": 3.5,
+              "fy": 3.5,
+              "h": 15
+            },
+            {
+              "x": 8,
+              "y": 4,
+              "z": 27,
+              "fx": 4,
+              "fy": 0.5,
+              "h": 11.5
+            }
+          ],
+          "footprint": [
+            4.25,
+            2.75
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.7817,
+          "silhouette_iou": 0.8562
+        },
+        "derived_iou": 0.6443
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1621,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -1.5, 0, 4.25, 2.75, 26.35],
+            ["box", 13.75, 14.75, 0, 4.25, 2.75, 26.35],
+            ["wedge", -2.6, -2.1, 26.35, 5.45, 3.95, 0.65, 2],
+            ["wedge", 13.15, 14.15, 26.35, 5.45, 3.95, 0.65, 0],
+            ["box", 0.5, 4.5, 26, 3.5, 3.5, 15],
+            ["box", 12, 8, 26, 3.5, 3.5, 15],
+            ["box", 8, 4, 27, 4, 0.5, 11.5],
+            ["box", 4, 11.5, 27, 4, 0.5, 11.5]
+          ]
+        }
+      ]
+    },
+    "tree-1": {
+      "name": "Strom 1 · 2 hmot",
+      "measured": {
+        "sprite": 1635,
+        "width": 24,
+        "height": 36,
+        "offset": [
+          -13,
+          -29
+        ],
+        "footprint": 6,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 24,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 3,
+          "fy": 2.5,
+          "x0": -2,
+          "y0": -2,
+          "height": 25.5,
+          "eaves": 25.8,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 12.25,
+              "fx": 6,
+              "fy": 5,
+              "h": 15.25
+            }
+          ],
+          "footprint": [
+            3,
+            2.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.8821,
+          "silhouette_iou": 0.9166
+        },
+        "derived_iou": 0.8036
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1635,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -2, 0, 3, 2.5, 25.5],
+            ["box", 15, 15.5, 0, 3, 2.5, 25.5],
+            ["box", 0, 0, 12.25, 6, 5, 15.25],
+            ["box", 10, 11, 12.25, 6, 5, 15.25]
+          ]
+        }
+      ]
+    },
+    "tree-2": {
+      "name": "Strom 2 · 2 hmot",
+      "measured": {
+        "sprite": 1656,
+        "width": 24,
+        "height": 40,
+        "offset": [
+          -14,
+          -33
+        ],
+        "footprint": 6,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 28,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 4.25,
+          "fy": 3.5,
+          "x0": -1.5,
+          "y0": -1.5,
+          "height": 29.5,
+          "eaves": 20.35,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 12,
+              "y": 12,
+              "z": 33,
+              "fx": 6,
+              "fy": 4,
+              "h": 12.25
+            }
+          ],
+          "footprint": [
+            4.25,
+            3.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9009,
+          "silhouette_iou": 0.9101
+        },
+        "derived_iou": 0.816
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1656,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, -1.5, 0, 4.25, 3.5, 20.35],
+            ["box", 13.25, 14, 0, 4.25, 3.5, 20.35],
+            ["wedge", -2.1, -2.1, 20.35, 5.45, 4.7, 9.15, 2],
+            ["wedge", 12.65, 13.4, 20.35, 5.45, 4.7, 9.15, 0],
+            ["box", 12, 12, 33, 6, 4, 12.25],
+            ["box", -2, 0, 33, 6, 4, 12.25]
+          ]
+        }
+      ]
+    },
+    "tree-3": {
+      "name": "Strom 3 · 2 hmot",
+      "measured": {
+        "sprite": 1579,
+        "width": 28,
+        "height": 44,
+        "offset": [
+          -16,
+          -37
+        ],
+        "footprint": 7,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 30,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 4.5,
+          "fy": 3.5,
+          "x0": -1.5,
+          "y0": -1,
+          "height": 30,
+          "eaves": 24.25,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 0,
+              "y": -2,
+              "z": 3.5,
+              "fx": 4.5,
+              "fy": 0.5,
+              "h": 8.5
+            }
+          ],
+          "footprint": [
+            4.5,
+            3.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.812,
+          "silhouette_iou": 0.8224
+        },
+        "derived_iou": 0.7418
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1579,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, -1, 0, 4.5, 3.5, 24.25],
+            ["box", 13, 13.5, 0, 4.5, 3.5, 24.25],
+            ["wedge", -2.1, -1.6, 24.25, 5.7, 4.7, 5.75, 2],
+            ["wedge", 12.4, 12.9, 24.25, 5.7, 4.7, 5.75, 0],
+            ["box", 0, -2, 3.5, 4.5, 0.5, 8.5],
+            ["box", 11.5, 17.5, 3.5, 4.5, 0.5, 8.5]
+          ]
+        }
+      ]
+    },
+    "tree-4": {
+      "name": "Strom 4 · 4 hmot",
+      "measured": {
+        "sprite": 1607,
+        "width": 45,
+        "height": 40,
+        "offset": [
+          -24,
+          -33
+        ],
+        "footprint": 11.25,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 17.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 4,
+        "columns": false,
+        "fitted": {
+          "f": 4.25,
+          "fy": 1,
+          "x0": -1.25,
+          "y0": -1.75,
+          "height": 24,
+          "eaves": 14.5,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 12.5,
+              "y": 4,
+              "z": 24.5,
+              "fx": 2.5,
+              "fy": 15,
+              "h": 9.5
+            },
+            {
+              "x": 4,
+              "y": 0,
+              "z": 24.5,
+              "fx": 3,
+              "fy": 1,
+              "h": 12
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "z": 15.5,
+              "fx": 4,
+              "fy": 8.5,
+              "h": 13
+            }
+          ],
+          "footprint": [
+            4.25,
+            1
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.7727,
+          "silhouette_iou": 0.8342
+        },
+        "derived_iou": 0.5827
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1607,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -1.75, 0, 4.25, 1, 14.5],
+            ["box", 13, 16.75, 0, 4.25, 1, 14.5],
+            ["wedge", -1.85, -2.35, 14.5, 5.45, 2.2, 9.5, 2],
+            ["wedge", 12.4, 16.15, 14.5, 5.45, 2.2, 9.5, 0],
+            ["box", 12.5, 4, 24.5, 2.5, 15, 9.5],
+            ["box", 1, -3, 24.5, 2.5, 15, 9.5],
+            ["box", 4, 0, 24.5, 3, 1, 12],
+            ["box", 9, 15, 24.5, 3, 1, 12],
+            ["box", 0, 0, 15.5, 4, 8.5, 13],
+            ["box", 12, 7.5, 15.5, 4, 8.5, 13]
+          ]
+        }
+      ]
+    },
+    "tree-5": {
+      "name": "Strom 5 · 3 hmot",
+      "measured": {
+        "sprite": 1593,
+        "width": 35,
+        "height": 52,
+        "offset": [
+          -18,
+          -45
+        ],
+        "footprint": 8.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 34.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 3,
+        "columns": false,
+        "fitted": {
+          "f": 2,
+          "fy": 1,
+          "x0": -1.5,
+          "y0": -1,
+          "height": 41.5,
+          "eaves": 24.65,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 7,
+              "y": 8.5,
+              "z": 40,
+              "fx": 9,
+              "fy": 6,
+              "h": 20.75
+            },
+            {
+              "x": 4.5,
+              "y": 0,
+              "z": 20.25,
+              "fx": 4,
+              "fy": 1,
+              "h": 14.25
+            }
+          ],
+          "footprint": [
+            2,
+            1
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.7073,
+          "silhouette_iou": 0.8389
+        },
+        "derived_iou": 0.5715
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1593,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, -1, 0, 2, 1, 24.65],
+            ["box", 15.5, 16, 0, 2, 1, 24.65],
+            ["wedge", -2.1, -1.6, 24.65, 3.2, 2.2, 16.85, 2],
+            ["wedge", 14.9, 15.4, 24.65, 3.2, 2.2, 16.85, 0],
+            ["box", 7, 8.5, 40, 9, 6, 20.75],
+            ["box", 0, 1.5, 40, 9, 6, 20.75],
+            ["box", 4.5, 0, 20.25, 4, 1, 14.25],
+            ["box", 7.5, 15, 20.25, 4, 1, 14.25]
+          ]
+        }
+      ]
+    },
+    "tree-6": {
+      "name": "Strom 6 · 3 hmot",
+      "measured": {
+        "sprite": 1614,
+        "width": 35,
+        "height": 60,
+        "offset": [
+          -19,
+          -53
+        ],
+        "footprint": 8.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 42.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 3,
+        "columns": false,
+        "fitted": {
+          "f": 5.25,
+          "fy": 3.25,
+          "x0": -2,
+          "y0": -2,
+          "height": 44,
+          "eaves": 26.75,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 7.5,
+              "y": 12,
+              "z": 44,
+              "fx": 13.5,
+              "fy": 2.5,
+              "h": 22.75
+            },
+            {
+              "x": 8.5,
+              "y": 8.5,
+              "z": 46,
+              "fx": 3.5,
+              "fy": 3,
+              "h": 23.25
+            }
+          ],
+          "footprint": [
+            5.25,
+            3.25
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.7535,
+          "silhouette_iou": 0.8317
+        },
+        "derived_iou": 0.6483
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1614,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -2, 0, 5.25, 3.25, 26.75],
+            ["box", 12.75, 14.75, 0, 5.25, 3.25, 26.75],
+            ["wedge", -2.6, -2.6, 26.75, 6.45, 4.45, 17.25, 2],
+            ["wedge", 12.15, 14.15, 26.75, 6.45, 4.45, 17.25, 0],
+            ["box", 7.5, 12, 44, 13.5, 2.5, 22.75],
+            ["box", -5, 1.5, 44, 13.5, 2.5, 22.75],
+            ["box", 8.5, 8.5, 46, 3.5, 3, 23.25],
+            ["box", 4, 4.5, 46, 3.5, 3, 23.25]
+          ]
+        }
+      ]
+    },
+    "tree-7": {
+      "name": "Strom 7 · 3 hmot",
+      "measured": {
+        "sprite": 1586,
+        "width": 43,
+        "height": 35,
+        "offset": [
+          -23,
+          -28
+        ],
+        "footprint": 10.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 13.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 3,
+        "columns": false,
+        "fitted": {
+          "f": 3.25,
+          "fy": 1,
+          "x0": -0.75,
+          "y0": -1.25,
+          "height": 23.25,
+          "eaves": 2.2,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 0,
+              "y": 4,
+              "z": 14.5,
+              "fx": 4,
+              "fy": 3,
+              "h": 12.5
+            },
+            {
+              "x": 12,
+              "y": 4,
+              "z": 25,
+              "fx": 1.5,
+              "fy": 14.5,
+              "h": 13.5
+            }
+          ],
+          "footprint": [
+            3.25,
+            1
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.8,
+          "silhouette_iou": 0.844
+        },
+        "derived_iou": 0.5997
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1586,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -1.25, 0, 3.25, 1, 2.2],
+            ["box", 13.5, 16.25, 0, 3.25, 1, 2.2],
+            ["wedge", -1.35, -1.85, 2.2, 4.45, 2.2, 21.05, 2],
+            ["wedge", 12.9, 15.65, 2.2, 4.45, 2.2, 21.05, 0],
+            ["box", 0, 4, 14.5, 4, 3, 12.5],
+            ["box", 12, 9, 14.5, 4, 3, 12.5],
+            ["box", 12, 4, 25, 1.5, 14.5, 13.5],
+            ["box", 2.5, -2.5, 25, 1.5, 14.5, 13.5]
+          ]
+        }
+      ]
+    },
+    "tree-8": {
+      "name": "Strom 8 · 2 hmot",
+      "measured": {
+        "sprite": 1663,
+        "width": 22,
+        "height": 50,
+        "offset": [
+          -13,
+          -43
+        ],
+        "footprint": 5.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 39,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 5.5,
+          "fy": 3.5,
+          "x0": -1,
+          "y0": -1,
+          "height": 33,
+          "eaves": 19.3,
+          "roof": 0,
+          "extra": [
+            {
+              "x": 7.5,
+              "y": 10.5,
+              "z": 0,
+              "fx": 4,
+              "fy": 5.5,
+              "h": 16
+            }
+          ],
+          "footprint": [
+            5.5,
+            3.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.8861,
+          "silhouette_iou": 0.8929
+        },
+        "derived_iou": 0.8332
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1663,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1, 0, 5.5, 3.5, 19.3],
+            ["box", 11.5, 13.5, 0, 5.5, 3.5, 19.3],
+            ["hip", -1.6, -1.6, 19.3, 6.7, 4.7, 13.7, 0.875],
+            ["hip", 10.9, 12.9, 19.3, 6.7, 4.7, 13.7, 0.875],
+            ["box", 7.5, 10.5, 0, 4, 5.5, 16],
+            ["box", 4.5, 0, 0, 4, 5.5, 16]
+          ]
+        }
+      ]
+    },
+    "tree-9": {
+      "name": "Strom 9 · 2 hmot",
+      "measured": {
+        "sprite": 1677,
+        "width": 30,
+        "height": 42,
+        "offset": [
+          -18,
+          -35
+        ],
+        "footprint": 7.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 27,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 3.75,
+          "fy": 5,
+          "x0": -1,
+          "y0": -1.5,
+          "height": 32,
+          "eaves": 20.4,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 8,
+              "y": 4,
+              "z": 15,
+              "fx": 4,
+              "fy": 0.5,
+              "h": 10
+            }
+          ],
+          "footprint": [
+            3.75,
+            5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.8755,
+          "silhouette_iou": 0.9066
+        },
+        "derived_iou": 0.7805
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1677,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1.5, 0, 3.75, 5, 20.4],
+            ["box", 13.25, 12.5, 0, 3.75, 5, 20.4],
+            ["wedge", -1.6, -2.1, 20.4, 4.95, 6.2, 11.6, 2],
+            ["wedge", 12.65, 11.9, 20.4, 4.95, 6.2, 11.6, 0],
+            ["box", 8, 4, 15, 4, 0.5, 10],
+            ["box", 4, 11.5, 15, 4, 0.5, 10]
+          ]
+        }
+      ]
+    },
+    "tree-10": {
+      "name": "Strom 10 · 1 hmot",
+      "measured": {
+        "sprite": 1691,
+        "width": 27,
+        "height": 38,
+        "offset": [
+          -15,
+          -31
+        ],
+        "footprint": 6.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 24.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "columns": false,
+        "fitted": {
+          "f": 5.75,
+          "fy": 4.25,
+          "x0": -1.5,
+          "y0": -1.5,
+          "height": 27.5,
+          "eaves": 25.15,
+          "roof": 4,
+          "extra": [],
+          "footprint": [
+            5.75,
+            4.25
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.8976,
+          "silhouette_iou": 0.8976
+        },
+        "derived_iou": 0.7757
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1691,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, -1.5, 0, 5.75, 4.25, 25.15],
+            ["box", 11.75, 13.25, 0, 5.75, 4.25, 25.15],
+            ["wedge", -2.1, -2.1, 25.15, 6.95, 5.45, 2.35, 2],
+            ["wedge", 11.15, 12.65, 25.15, 6.95, 5.45, 2.35, 0]
+          ]
+        }
+      ]
+    },
+    "tree-11": {
+      "name": "Strom 11 · 3 hmot",
+      "measured": {
+        "sprite": 1705,
+        "width": 38,
+        "height": 47,
+        "offset": [
+          -20,
+          -40
+        ],
+        "footprint": 9.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 28,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 3,
+        "columns": false,
+        "fitted": {
+          "f": 2.5,
+          "fy": 7.75,
+          "x0": -1.5,
+          "y0": -1.5,
+          "height": 22.25,
+          "eaves": 32.6,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 4,
+              "y": 8,
+              "z": 32.5,
+              "fx": 13.5,
+              "fy": 2.5,
+              "h": 17
+            },
+            {
+              "x": 8,
+              "y": 4,
+              "z": 33.5,
+              "fx": 2.5,
+              "fy": 0.5,
+              "h": 17
+            }
+          ],
+          "footprint": [
+            2.5,
+            7.75
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.7986,
+          "silhouette_iou": 0.8503
+        },
+        "derived_iou": 0.6988
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1705,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, -1.5, 0, 2.5, 7.75, 22.25],
+            ["box", 15, 9.75, 0, 2.5, 7.75, 22.25],
+            ["box", 4, 8, 32.5, 13.5, 2.5, 17],
+            ["box", -1.5, 5.5, 32.5, 13.5, 2.5, 17],
+            ["box", 8, 4, 33.5, 2.5, 0.5, 17],
+            ["box", 5.5, 11.5, 33.5, 2.5, 0.5, 17]
+          ]
+        }
+      ]
+    },
+    "tree-12": {
+      "name": "Strom 12 · 2 hmot",
+      "measured": {
+        "sprite": 1712,
+        "width": 25,
+        "height": 39,
+        "offset": [
+          -15,
+          -32
+        ],
+        "footprint": 6.25,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 26.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 2.75,
+          "fy": 2,
+          "x0": -1.25,
+          "y0": -2,
+          "height": 24.25,
+          "eaves": 24.3,
+          "roof": 0,
+          "extra": [
+            {
+              "x": 8,
+              "y": 8,
+              "z": 21.5,
+              "fx": 5.5,
+              "fy": 3.5,
+              "h": 11.5
+            }
+          ],
+          "footprint": [
+            2.75,
+            2
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.8526,
+          "silhouette_iou": 0.8808
+        },
+        "derived_iou": 0.7753
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1712,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -2, 0, 2.75, 2, 24.25],
+            ["box", 14.5, 16, 0, 2.75, 2, 24.25],
+            ["box", 8, 8, 21.5, 5.5, 3.5, 11.5],
+            ["box", 2.5, 4.5, 21.5, 5.5, 3.5, 11.5]
+          ]
+        }
+      ]
+    },
+    "tree-13": {
+      "name": "Strom 13 · 2 hmot",
+      "measured": {
+        "sprite": 1747,
+        "width": 23,
+        "height": 50,
+        "offset": [
+          -12,
+          -43
+        ],
+        "footprint": 5.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 38.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 1.25,
+          "fy": 1,
+          "x0": -0.5,
+          "y0": -1,
+          "height": 31.75,
+          "eaves": 29.2,
+          "roof": 0,
+          "extra": [
+            {
+              "x": 3.5,
+              "y": 4,
+              "z": 6,
+              "fx": 5.5,
+              "fy": 2,
+              "h": 14.5
+            }
+          ],
+          "footprint": [
+            1.25,
+            1
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.8246,
+          "silhouette_iou": 0.869
+        },
+        "derived_iou": 0.666
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1747,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -1, 0, 1.25, 1, 29.2],
+            ["box", 15.25, 16, 0, 1.25, 1, 29.2],
+            ["hip", -1.1, -1.6, 29.2, 2.45, 2.2, 2.55, 0.5],
+            ["hip", 14.65, 15.4, 29.2, 2.45, 2.2, 2.55, 0.5],
+            ["box", 3.5, 4, 6, 5.5, 2, 14.5],
+            ["box", 7, 10, 6, 5.5, 2, 14.5]
+          ]
+        }
+      ]
+    },
+    "tree-14": {
+      "name": "Strom 14 · sloupce",
+      "measured": {
+        "sprite": 1754,
+        "width": 14,
+        "height": 49,
+        "offset": [
+          -9,
+          -43
+        ],
+        "footprint": 3.5,
+        "origin": [
+          0,
+          -1
+        ],
+        "world_height": 42,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 20,
+        "columns": true,
+        "fitted": {
+          "f": 1.5,
+          "fy": 3,
+          "x0": 0.5,
+          "y0": -1,
+          "height": 32,
+          "eaves": 32.9,
+          "roof": 2,
+          "extra": [],
+          "footprint": [
+            1.5,
+            3
+          ],
+          "roof_shape": "wedge0",
+          "single_mass_iou": 0.8767,
+          "silhouette_iou": 0.8936
+        },
+        "derived_iou": 0.7807
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1754,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 0, 0, 2, 2, 36],
+            ["box", 14, 14, 0, 2, 2, 36],
+            ["box", 0, 2, 0, 2, 2, 1],
+            ["box", 14, 12, 0, 2, 2, 1],
+            ["box", 0, 4, 0, 2, 2, 1],
+            ["box", 14, 10, 0, 2, 2, 1],
+            ["box", 0, 6, 0, 2, 2, 1],
+            ["box", 14, 8, 0, 2, 2, 1],
+            ["box", 0, 8, 0, 2, 2, 1],
+            ["box", 14, 6, 0, 2, 2, 1],
+            ["box", 0, 10, 0, 2, 2, 1],
+            ["box", 14, 4, 0, 2, 2, 1],
+            ["box", 0, 12, 0, 2, 2, 1],
+            ["box", 14, 2, 0, 2, 2, 1],
+            ["box", 2, 0, 0, 2, 2, 12],
+            ["box", 12, 14, 0, 2, 2, 12],
+            ["box", 4, 2, 0, 2, 2, 18],
+            ["box", 10, 12, 0, 2, 2, 18],
+            ["box", 6, 6, 0, 2, 2, 50],
+            ["box", 8, 8, 0, 2, 2, 50]
+          ]
+        }
+      ]
+    },
+    "tree-15": {
+      "name": "Strom 15 · 3 hmot",
+      "measured": {
+        "sprite": 1733,
+        "width": 35,
+        "height": 60,
+        "offset": [
+          -19,
+          -53
+        ],
+        "footprint": 8.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 42.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 3,
+        "columns": false,
+        "fitted": {
+          "f": 5.25,
+          "fy": 3.25,
+          "x0": -2,
+          "y0": -2,
+          "height": 44,
+          "eaves": 26.75,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 7.5,
+              "y": 12,
+              "z": 44,
+              "fx": 13.5,
+              "fy": 2.5,
+              "h": 22.75
+            },
+            {
+              "x": 8.5,
+              "y": 8.5,
+              "z": 46,
+              "fx": 3.5,
+              "fy": 3,
+              "h": 23.25
+            }
+          ],
+          "footprint": [
+            5.25,
+            3.25
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.7535,
+          "silhouette_iou": 0.8317
+        },
+        "derived_iou": 0.6483
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1733,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -2, 0, 5.25, 3.25, 26.75],
+            ["box", 12.75, 14.75, 0, 5.25, 3.25, 26.75],
+            ["wedge", -2.6, -2.6, 26.75, 6.45, 4.45, 17.25, 2],
+            ["wedge", 12.15, 14.15, 26.75, 6.45, 4.45, 17.25, 0],
+            ["box", 7.5, 12, 44, 13.5, 2.5, 22.75],
+            ["box", -5, 1.5, 44, 13.5, 2.5, 22.75],
+            ["box", 8.5, 8.5, 46, 3.5, 3, 23.25],
+            ["box", 4, 4.5, 46, 3.5, 3, 23.25]
+          ]
+        }
+      ]
+    },
+    "tree-16": {
+      "name": "Strom 16 · 1 hmot",
+      "measured": {
+        "sprite": 1740,
+        "width": 13,
+        "height": 60,
+        "offset": [
+          -10,
+          -53
+        ],
+        "footprint": 3.25,
+        "origin": [
+          1.13,
+          -0.63
+        ],
+        "world_height": 53.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "columns": false,
+        "fitted": {
+          "f": 1.25,
+          "fy": 1,
+          "x0": 1.13,
+          "y0": -0.63,
+          "height": 53.75,
+          "eaves": 21.45,
+          "roof": 1,
+          "extra": [],
+          "footprint": [
+            1.25,
+            1
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.8499,
+          "silhouette_iou": 0.8544
+        },
+        "derived_iou": 0.7556
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1740,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 1.13, -0.63, 0, 1.25, 1, 21.45],
+            ["box", 13.62, 15.63, 0, 1.25, 1, 21.45],
+            ["gable", 0.53, -1.23, 21.45, 2.45, 2.2, 32.3],
+            ["gable", 13.02, 15.03, 21.45, 2.45, 2.2, 32.3]
+          ]
+        }
+      ]
+    },
+    "tree-17": {
+      "name": "Strom 17 · 2 hmot",
+      "measured": {
+        "sprite": 1719,
+        "width": 27,
+        "height": 46,
+        "offset": [
+          -16,
+          -39
+        ],
+        "footprint": 6.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 32.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 6,
+          "fy": 4.25,
+          "x0": -1,
+          "y0": -1,
+          "height": 34,
+          "eaves": 20.25,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 8,
+              "y": 12,
+              "z": 0,
+              "fx": 4,
+              "fy": 4,
+              "h": 17
+            }
+          ],
+          "footprint": [
+            6,
+            4.25
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.8459,
+          "silhouette_iou": 0.8508
+        },
+        "derived_iou": 0.7854
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1719,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1, 0, 6, 4.25, 20.25],
+            ["box", 11, 12.75, 0, 6, 4.25, 20.25],
+            ["wedge", -1.6, -1.6, 20.25, 7.2, 5.45, 13.75, 2],
+            ["wedge", 10.4, 12.15, 20.25, 7.2, 5.45, 13.75, 0],
+            ["box", 8, 12, 0, 4, 4, 17],
+            ["box", 4, 0, 0, 4, 4, 17]
+          ]
+        }
+      ]
+    },
+    "tree-18": {
+      "name": "Strom 18 · 2 hmot",
+      "measured": {
+        "sprite": 1726,
+        "width": 24,
+        "height": 36,
+        "offset": [
+          -13,
+          -29
+        ],
+        "footprint": 6,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 24,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 3,
+          "fy": 2.5,
+          "x0": -2,
+          "y0": -2,
+          "height": 25.5,
+          "eaves": 25.8,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 12.25,
+              "fx": 6,
+              "fy": 5,
+              "h": 15.25
+            }
+          ],
+          "footprint": [
+            3,
+            2.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.8821,
+          "silhouette_iou": 0.9166
+        },
+        "derived_iou": 0.8036
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1726,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -2, 0, 3, 2.5, 25.5],
+            ["box", 15, 15.5, 0, 3, 2.5, 25.5],
+            ["box", 0, 0, 12.25, 6, 5, 15.25],
+            ["box", 10, 11, 12.25, 6, 5, 15.25]
+          ]
+        }
+      ]
+    },
+    "tree-19": {
+      "name": "Strom 19 · 1 hmot",
+      "measured": {
+        "sprite": 1761,
+        "width": 20,
+        "height": 60,
+        "offset": [
+          -13,
+          -53
+        ],
+        "footprint": 5,
+        "origin": [
+          -0.75,
+          -1
+        ],
+        "world_height": 50,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "columns": false,
+        "fitted": {
+          "f": 4,
+          "fy": 1.75,
+          "x0": -1.25,
+          "y0": -1,
+          "height": 49.75,
+          "eaves": 36,
+          "roof": 4,
+          "extra": [],
+          "footprint": [
+            4,
+            1.75
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.792,
+          "silhouette_iou": 0.7929
+        },
+        "derived_iou": 0.6946
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1761,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -1, 0, 4, 1.75, 36],
+            ["box", 13.25, 15.25, 0, 4, 1.75, 36],
+            ["wedge", -1.85, -1.6, 36, 5.2, 2.95, 13.75, 2],
+            ["wedge", 12.65, 14.65, 36, 5.2, 2.95, 13.75, 0]
+          ]
+        }
+      ]
+    },
+    "tree-20": {
+      "name": "Strom 20 · 1 hmot",
+      "measured": {
+        "sprite": 1838,
+        "width": 28,
+        "height": 41,
+        "offset": [
+          -13,
+          -35
+        ],
+        "footprint": 7,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 27,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "columns": false,
+        "fitted": {
+          "f": 3,
+          "fy": 5.5,
+          "x0": -0.5,
+          "y0": -1.5,
+          "height": 34.5,
+          "eaves": 12.9,
+          "roof": 3,
+          "extra": [],
+          "footprint": [
+            3,
+            5.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8661,
+          "silhouette_iou": 0.8661
+        },
+        "derived_iou": 0.7452
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1838,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -1.5, 0, 3, 5.5, 12.9],
+            ["box", 13.5, 12, 0, 3, 5.5, 12.9],
+            ["wedge", -1.1, -2.1, 12.9, 4.2, 6.7, 21.6, 1],
+            ["wedge", 12.9, 11.4, 12.9, 4.2, 6.7, 21.6, 3]
+          ]
+        }
+      ]
+    },
+    "tree-21": {
+      "name": "Strom 21 · 2 hmot",
+      "measured": {
+        "sprite": 1845,
+        "width": 27,
+        "height": 53,
+        "offset": [
+          -13,
+          -47
+        ],
+        "footprint": 6.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 39.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 3.5,
+          "fy": 4,
+          "x0": -2,
+          "y0": -2,
+          "height": 42.25,
+          "eaves": 40.4,
+          "roof": 3,
+          "extra": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 26.75,
+              "fx": 6.5,
+              "fy": 7,
+              "h": 9.75
+            }
+          ],
+          "footprint": [
+            3.5,
+            4
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8305,
+          "silhouette_iou": 0.8671
+        },
+        "derived_iou": 0.7124
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1845,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -2, 0, 3.5, 4, 40.4],
+            ["box", 14.5, 14, 0, 3.5, 4, 40.4],
+            ["wedge", -2.6, -2.6, 40.4, 4.7, 5.2, 1.85, 1],
+            ["wedge", 13.9, 13.4, 40.4, 4.7, 5.2, 1.85, 3],
+            ["box", 0, 0, 26.75, 6.5, 7, 9.75],
+            ["box", 9.5, 9, 26.75, 6.5, 7, 9.75]
+          ]
+        }
+      ]
+    },
+    "tree-22": {
+      "name": "Strom 22 · 1 hmot",
+      "measured": {
+        "sprite": 1866,
+        "width": 28,
+        "height": 41,
+        "offset": [
+          -13,
+          -35
+        ],
+        "footprint": 7,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 27,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "columns": false,
+        "fitted": {
+          "f": 3.5,
+          "fy": 7,
+          "x0": -0.5,
+          "y0": -2,
+          "height": 32.5,
+          "eaves": 16.4,
+          "roof": 3,
+          "extra": [],
+          "footprint": [
+            3.5,
+            7
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.874,
+          "silhouette_iou": 0.874
+        },
+        "derived_iou": 0.7526
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1866,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -2, 0, 3.5, 7, 16.4],
+            ["box", 13, 11, 0, 3.5, 7, 16.4],
+            ["wedge", -1.1, -2.6, 16.4, 4.7, 8.2, 16.1, 1],
+            ["wedge", 12.4, 10.4, 16.4, 4.7, 8.2, 16.1, 3]
+          ]
+        }
+      ]
+    },
+    "tree-23": {
+      "name": "Strom 23 · 2 hmot",
+      "measured": {
+        "sprite": 1873,
+        "width": 26,
+        "height": 76,
+        "offset": [
+          -14,
+          -70
+        ],
+        "footprint": 6.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 63,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 1,
+          "fy": 1,
+          "x0": -1,
+          "y0": -1,
+          "height": 68.5,
+          "eaves": 25.35,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 8,
+              "y": 8,
+              "z": 68,
+              "fx": 5.5,
+              "fy": 5.5,
+              "h": 34.25
+            }
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.7314,
+          "silhouette_iou": 0.8489
+        },
+        "derived_iou": 0.5353
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1873,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1, 0, 1, 1, 25.35],
+            ["box", 16, 16, 0, 1, 1, 25.35],
+            ["wedge", -1.6, -1.6, 25.35, 2.2, 2.2, 43.15, 2],
+            ["wedge", 15.4, 15.4, 25.35, 2.2, 2.2, 43.15, 0],
+            ["box", 8, 8, 68, 5.5, 5.5, 34.25],
+            ["box", 2.5, 2.5, 68, 5.5, 5.5, 34.25]
+          ]
+        }
+      ]
+    },
+    "tree-24": {
+      "name": "Strom 24 · 1 hmot",
+      "measured": {
+        "sprite": 1901,
+        "width": 25,
+        "height": 75,
+        "offset": [
+          -12,
+          -69
+        ],
+        "footprint": 6.25,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 62.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "columns": false,
+        "fitted": {
+          "f": 1,
+          "fy": 1.25,
+          "x0": -0.5,
+          "y0": -1,
+          "height": 65,
+          "eaves": 55,
+          "roof": 3,
+          "extra": [],
+          "footprint": [
+            1,
+            1.25
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.7568,
+          "silhouette_iou": 0.7699
+        },
+        "derived_iou": 0.4616
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1901,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -1, 0, 1, 1.25, 55],
+            ["box", 15.5, 15.75, 0, 1, 1.25, 55],
+            ["wedge", -1.1, -1.6, 55, 2.2, 2.45, 10, 1],
+            ["wedge", 14.9, 15.15, 55, 2.2, 2.45, 10, 3]
+          ]
+        }
+      ]
+    },
+    "tree-25": {
+      "name": "Strom 25 · 3 hmot",
+      "measured": {
+        "sprite": 1936,
+        "width": 27,
+        "height": 44,
+        "offset": [
+          -11,
+          -38
+        ],
+        "footprint": 6.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 30.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 3,
+        "columns": false,
+        "fitted": {
+          "f": 1.75,
+          "fy": 5.5,
+          "x0": -1,
+          "y0": -1.5,
+          "height": 36.25,
+          "eaves": 21.85,
+          "roof": 3,
+          "extra": [
+            {
+              "x": 0,
+              "y": 4,
+              "z": 17.25,
+              "fx": 3,
+              "fy": 3.5,
+              "h": 12.25
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "z": 17.75,
+              "fx": 5,
+              "fy": 4,
+              "h": 18.25
+            }
+          ],
+          "footprint": [
+            1.75,
+            5.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8742,
+          "silhouette_iou": 0.9189
+        },
+        "derived_iou": 0.7516
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1936,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1.5, 0, 1.75, 5.5, 21.85],
+            ["box", 15.25, 12, 0, 1.75, 5.5, 21.85],
+            ["wedge", -1.6, -2.1, 21.85, 2.95, 6.7, 14.4, 1],
+            ["wedge", 14.65, 11.4, 21.85, 2.95, 6.7, 14.4, 3],
+            ["box", 0, 4, 17.25, 3, 3.5, 12.25],
+            ["box", 13, 8.5, 17.25, 3, 3.5, 12.25],
+            ["box", 0, 0, 17.75, 5, 4, 18.25],
+            ["box", 11, 12, 17.75, 5, 4, 18.25]
+          ]
+        }
+      ]
+    },
+    "tree-26": {
+      "name": "Strom 26 · 2 hmot",
+      "measured": {
+        "sprite": 1929,
+        "width": 23,
+        "height": 61,
+        "offset": [
+          -12,
+          -53
+        ],
+        "footprint": 5.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 49.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 1.25,
+          "fy": 1,
+          "x0": -2,
+          "y0": -1,
+          "height": 48.75,
+          "eaves": 36.65,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 11,
+              "y": 12,
+              "z": 1.5,
+              "fx": 0.5,
+              "fy": 2,
+              "h": 24.25
+            }
+          ],
+          "footprint": [
+            1.25,
+            1
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.7927,
+          "silhouette_iou": 0.8156
+        },
+        "derived_iou": 0.5523
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1929,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -1, 0, 1.25, 1, 36.65],
+            ["box", 16.75, 16, 0, 1.25, 1, 36.65],
+            ["wedge", -2.6, -1.6, 36.65, 2.45, 2.2, 12.1, 2],
+            ["wedge", 16.15, 15.4, 36.65, 2.45, 2.2, 12.1, 0],
+            ["box", 11, 12, 1.5, 0.5, 2, 24.25],
+            ["box", 4.5, 2, 1.5, 0.5, 2, 24.25]
+          ]
+        }
+      ]
+    },
+    "tree-27": {
+      "name": "Strom 27 · 2 hmot",
+      "measured": {
+        "sprite": 1915,
+        "width": 14,
+        "height": 27,
+        "offset": [
+          -7,
+          -21
+        ],
+        "footprint": 3.5,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 20,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 3,
+          "fy": 3,
+          "x0": -0.5,
+          "y0": -0.75,
+          "height": 16.75,
+          "eaves": 18.5,
+          "roof": 5,
+          "extra": [
+            {
+              "x": 4,
+              "y": 8,
+              "z": 0,
+              "fx": 8,
+              "fy": 8,
+              "h": 8.75
+            }
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9034,
+          "silhouette_iou": 0.9185
+        },
+        "derived_iou": 0.8864
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1915,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.75, 0, 3, 3, 16.75],
+            ["box", 13.5, 13.75, 0, 3, 3, 16.75],
+            ["box", 4, 8, 0, 8, 8, 8.75],
+            ["box", 4, 0, 0, 8, 8, 8.75]
+          ]
+        }
+      ]
+    },
+    "tree-28": {
+      "name": "Strom 28 · 2 hmot",
+      "measured": {
+        "sprite": 1887,
+        "width": 25,
+        "height": 42,
+        "offset": [
+          -12,
+          -36
+        ],
+        "footprint": 6.25,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 29.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 2,
+          "fy": 3,
+          "x0": -1,
+          "y0": -1,
+          "height": 32.25,
+          "eaves": 22.9,
+          "roof": 3,
+          "extra": [
+            {
+              "x": 7.5,
+              "y": 10.5,
+              "z": 0,
+              "fx": 4,
+              "fy": 5.5,
+              "h": 15.75
+            }
+          ],
+          "footprint": [
+            2,
+            3
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8334,
+          "silhouette_iou": 0.8459
+        },
+        "derived_iou": 0.6628
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1887,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1, 0, 2, 3, 22.9],
+            ["box", 15, 14, 0, 2, 3, 22.9],
+            ["wedge", -1.6, -1.6, 22.9, 3.2, 4.2, 9.35, 1],
+            ["wedge", 14.4, 13.4, 22.9, 3.2, 4.2, 9.35, 3],
+            ["box", 7.5, 10.5, 0, 4, 5.5, 15.75],
+            ["box", 4.5, 0, 0, 4, 5.5, 15.75]
+          ]
+        }
+      ]
+    },
+    "tree-29": {
+      "name": "Strom 29 · 1 hmot",
+      "measured": {
+        "sprite": 1908,
+        "width": 23,
+        "height": 41,
+        "offset": [
+          -11,
+          -35
+        ],
+        "footprint": 5.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 29.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "columns": false,
+        "fitted": {
+          "f": 1,
+          "fy": 1.5,
+          "x0": -1,
+          "y0": -1,
+          "height": 31.75,
+          "eaves": 20.9,
+          "roof": 3,
+          "extra": [],
+          "footprint": [
+            1,
+            1.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8344,
+          "silhouette_iou": 0.8464
+        },
+        "derived_iou": 0.6505
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1908,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1, 0, 1, 1.5, 20.9],
+            ["box", 16, 15.5, 0, 1, 1.5, 20.9],
+            ["wedge", -1.6, -1.6, 20.9, 2.2, 2.7, 10.85, 1],
+            ["wedge", 15.4, 14.9, 20.9, 2.2, 2.7, 10.85, 3]
+          ]
+        }
+      ]
+    },
+    "tree-30": {
+      "name": "Strom 30 · 2 hmot",
+      "measured": {
+        "sprite": 1824,
+        "width": 25,
+        "height": 41,
+        "offset": [
+          -12,
+          -35
+        ],
+        "footprint": 6.25,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 28.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 1,
+          "fy": 1,
+          "x0": -1,
+          "y0": -0.5,
+          "height": 31.75,
+          "eaves": 21.45,
+          "roof": 3,
+          "extra": [
+            {
+              "x": 4,
+              "y": 4.5,
+              "z": 31.5,
+              "fx": 4.5,
+              "fy": 4.5,
+              "h": 10.75
+            }
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.7989,
+          "silhouette_iou": 0.8603
+        },
+        "derived_iou": 0.6148
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1824,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -0.5, 0, 1, 1, 21.45],
+            ["box", 16, 15.5, 0, 1, 1, 21.45],
+            ["wedge", -1.6, -1.1, 21.45, 2.2, 2.2, 10.3, 1],
+            ["wedge", 15.4, 14.9, 21.45, 2.2, 2.2, 10.3, 3],
+            ["box", 4, 4.5, 31.5, 4.5, 4.5, 10.75],
+            ["box", 7.5, 7, 31.5, 4.5, 4.5, 10.75]
+          ]
+        }
+      ]
+    },
+    "tree-31": {
+      "name": "Strom 31 · 2 hmot",
+      "measured": {
+        "sprite": 1943,
+        "width": 28,
+        "height": 41,
+        "offset": [
+          -13,
+          -35
+        ],
+        "footprint": 7,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 27,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 4,
+          "fy": 4.5,
+          "x0": -0.5,
+          "y0": -1.5,
+          "height": 32,
+          "eaves": 18.4,
+          "roof": 3,
+          "extra": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 12.75,
+              "fx": 1,
+              "fy": 6.5,
+              "h": 13.75
+            }
+          ],
+          "footprint": [
+            4,
+            4.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8693,
+          "silhouette_iou": 0.8919
+        },
+        "derived_iou": 0.7706
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1943,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -1.5, 0, 4, 4.5, 18.4],
+            ["box", 12.5, 13, 0, 4, 4.5, 18.4],
+            ["wedge", -1.1, -2.1, 18.4, 5.2, 5.7, 13.6, 1],
+            ["wedge", 11.9, 12.4, 18.4, 5.2, 5.7, 13.6, 3],
+            ["box", 0, 0, 12.75, 1, 6.5, 13.75],
+            ["box", 15, 9.5, 12.75, 1, 6.5, 13.75]
+          ]
+        }
+      ]
+    },
+    "tree-32": {
+      "name": "Strom 32 · 2 hmot",
+      "measured": {
+        "sprite": 1950,
+        "width": 30,
+        "height": 35,
+        "offset": [
+          -15,
+          -28
+        ],
+        "footprint": 7.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 20,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 2.75,
+          "fy": 6,
+          "x0": -1.5,
+          "y0": -2,
+          "height": 27,
+          "eaves": 16.5,
+          "roof": 3,
+          "extra": [
+            {
+              "x": 4.5,
+              "y": 4.5,
+              "z": 26.5,
+              "fx": 7,
+              "fy": 0.5,
+              "h": 13.5
+            }
+          ],
+          "footprint": [
+            2.75,
+            6
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8534,
+          "silhouette_iou": 0.8898
+        },
+        "derived_iou": 0.6629
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1950,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, -2, 0, 2.75, 6, 16.5],
+            ["box", 14.75, 12, 0, 2.75, 6, 16.5],
+            ["wedge", -2.1, -2.6, 16.5, 3.95, 7.2, 10.5, 1],
+            ["wedge", 14.15, 11.4, 16.5, 3.95, 7.2, 10.5, 3],
+            ["box", 4.5, 4.5, 26.5, 7, 0.5, 13.5],
+            ["box", 4.5, 11, 26.5, 7, 0.5, 13.5]
+          ]
+        }
+      ]
+    },
+    "tree-33": {
+      "name": "Strom 33 · 2 hmot",
+      "measured": {
+        "sprite": 1957,
+        "width": 23,
+        "height": 37,
+        "offset": [
+          -11,
+          -31
+        ],
+        "footprint": 5.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 25.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 1.5,
+          "fy": 2.25,
+          "x0": -1.5,
+          "y0": -0.5,
+          "height": 27,
+          "eaves": 12.1,
+          "roof": 3,
+          "extra": [
+            {
+              "x": 4.5,
+              "y": 4.5,
+              "z": 28,
+              "fx": 5,
+              "fy": 0.5,
+              "h": 12.75
+            }
+          ],
+          "footprint": [
+            1.5,
+            2.25
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8291,
+          "silhouette_iou": 0.884
+        },
+        "derived_iou": 0.688
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1957,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, -0.5, 0, 1.5, 2.25, 12.1],
+            ["box", 16, 14.25, 0, 1.5, 2.25, 12.1],
+            ["wedge", -2.1, -1.1, 12.1, 2.7, 3.45, 14.9, 1],
+            ["wedge", 15.4, 13.65, 12.1, 2.7, 3.45, 14.9, 3],
+            ["box", 4.5, 4.5, 28, 5, 0.5, 12.75],
+            ["box", 6.5, 11, 28, 5, 0.5, 12.75]
+          ]
+        }
+      ]
+    },
+    "tree-34": {
+      "name": "Strom 34 · 1 hmot",
+      "measured": {
+        "sprite": 1964,
+        "width": 13,
+        "height": 32,
+        "offset": [
+          -7,
+          -31
+        ],
+        "footprint": 3.25,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 25.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "columns": false,
+        "fitted": {
+          "f": 1.25,
+          "fy": 1,
+          "x0": -2,
+          "y0": -2,
+          "height": 26.5,
+          "eaves": 13.1,
+          "roof": 4,
+          "extra": [],
+          "footprint": [
+            1.25,
+            1
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.8637,
+          "silhouette_iou": 0.8701
+        },
+        "derived_iou": 0.7611
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1964,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -2, 0, 1.25, 1, 13.1],
+            ["box", 16.75, 17, 0, 1.25, 1, 13.1],
+            ["wedge", -2.6, -2.6, 13.1, 2.45, 2.2, 13.4, 2],
+            ["wedge", 16.15, 16.4, 13.1, 2.45, 2.2, 13.4, 0]
+          ]
+        }
+      ]
+    },
+    "tree-35": {
+      "name": "Strom 35 · 1 hmot",
+      "measured": {
+        "sprite": 1971,
+        "width": 22,
+        "height": 36,
+        "offset": [
+          -11,
+          -30
+        ],
+        "footprint": 5.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 25,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "columns": false,
+        "fitted": {
+          "f": 4.75,
+          "fy": 5.75,
+          "x0": -1.5,
+          "y0": -2,
+          "height": 27.5,
+          "eaves": 26.75,
+          "roof": 3,
+          "extra": [],
+          "footprint": [
+            4.75,
+            5.75
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9227,
+          "silhouette_iou": 0.9243
+        },
+        "derived_iou": 0.8232
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1971,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, -2, 0, 4.75, 5.75, 26.75],
+            ["box", 12.75, 12.25, 0, 4.75, 5.75, 26.75],
+            ["wedge", -2.1, -2.6, 26.75, 5.95, 6.95, 0.75, 1],
+            ["wedge", 12.15, 11.65, 26.75, 5.95, 6.95, 0.75, 3]
+          ]
+        }
+      ]
+    },
+    "tree-36": {
+      "name": "Strom 36 · 1 hmot",
+      "measured": {
+        "sprite": 1978,
+        "width": 13,
+        "height": 33,
+        "offset": [
+          -6,
+          -27
+        ],
+        "footprint": 3.25,
+        "origin": [
+          -0.38,
+          -0.13
+        ],
+        "world_height": 26.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "columns": false,
+        "fitted": {
+          "f": 2.75,
+          "fy": 1.75,
+          "x0": -0.38,
+          "y0": 0.37,
+          "height": 28,
+          "eaves": 23.05,
+          "roof": 0,
+          "extra": [],
+          "footprint": [
+            2.75,
+            1.75
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.8522,
+          "silhouette_iou": 0.8523
+        },
+        "derived_iou": 0.7884
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1978,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.38, 0.37, 0, 2.75, 1.75, 23.05],
+            ["box", 13.63, 13.88, 0, 2.75, 1.75, 23.05],
+            ["hip", -0.98, -0.23, 23.05, 3.95, 2.95, 4.95, 0.5],
+            ["hip", 13.03, 13.28, 23.05, 3.95, 2.95, 4.95, 0.5]
+          ]
+        }
+      ]
+    },
+    "tree-37": {
+      "name": "Strom 37 · 2 hmot",
+      "measured": {
+        "sprite": 1985,
+        "width": 31,
+        "height": 37,
+        "offset": [
+          -15,
+          -31
+        ],
+        "footprint": 7.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 21.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 2,
+          "fy": 1,
+          "x0": -1.25,
+          "y0": -0.25,
+          "height": 30,
+          "eaves": 17.55,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 4,
+              "y": 4,
+              "z": 25.5,
+              "fx": 4,
+              "fy": 4.5,
+              "h": 15
+            }
+          ],
+          "footprint": [
+            2,
+            1
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.829,
+          "silhouette_iou": 0.8609
+        },
+        "derived_iou": 0.5787
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1985,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -0.25, 0, 2, 1, 17.55],
+            ["box", 15.25, 15.25, 0, 2, 1, 17.55],
+            ["wedge", -1.85, -0.85, 17.55, 3.2, 2.2, 12.45, 2],
+            ["wedge", 14.65, 14.65, 17.55, 3.2, 2.2, 12.45, 0],
+            ["box", 4, 4, 25.5, 4, 4.5, 15],
+            ["box", 8, 7.5, 25.5, 4, 4.5, 15]
+          ]
+        }
+      ]
+    },
+    "tree-38": {
+      "name": "Strom 38 · 2 hmot",
+      "measured": {
+        "sprite": 1992,
+        "width": 30,
+        "height": 37,
+        "offset": [
+          -15,
+          -31
+        ],
+        "footprint": 7.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 22,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 4.75,
+          "fy": 3.5,
+          "x0": -0.75,
+          "y0": -1.25,
+          "height": 26.25,
+          "eaves": 12.4,
+          "roof": 3,
+          "extra": [
+            {
+              "x": 0,
+              "y": 0.5,
+              "z": 8,
+              "fx": 7.5,
+              "fy": 6.5,
+              "h": 8
+            }
+          ],
+          "footprint": [
+            4.75,
+            3.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8768,
+          "silhouette_iou": 0.9278
+        },
+        "derived_iou": 0.8524
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1992,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -1.25, 0, 4.75, 3.5, 12.4],
+            ["box", 12, 13.75, 0, 4.75, 3.5, 12.4],
+            ["wedge", -1.35, -1.85, 12.4, 5.95, 4.7, 13.85, 1],
+            ["wedge", 11.4, 13.15, 12.4, 5.95, 4.7, 13.85, 3],
+            ["box", 0, 0.5, 8, 7.5, 6.5, 8],
+            ["box", 8.5, 9, 8, 7.5, 6.5, 8]
+          ]
+        }
+      ]
+    },
+    "tree-39": {
+      "name": "Strom 39 · 2 hmot",
+      "measured": {
+        "sprite": 1999,
+        "width": 22,
+        "height": 36,
+        "offset": [
+          -11,
+          -30
+        ],
+        "footprint": 5.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 25,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "columns": false,
+        "fitted": {
+          "f": 1.25,
+          "fy": 1.25,
+          "x0": -1.5,
+          "y0": -1.25,
+          "height": 27.5,
+          "eaves": 13,
+          "roof": 3,
+          "extra": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 17.25,
+              "fx": 5.5,
+              "fy": 5,
+              "h": 13.75
+            }
+          ],
+          "footprint": [
+            1.25,
+            1.25
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8478,
+          "silhouette_iou": 0.9299
+        },
+        "derived_iou": 0.7399
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 1999,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, -1.25, 0, 1.25, 1.25, 13],
+            ["box", 16.25, 16, 0, 1.25, 1.25, 13],
+            ["wedge", -2.1, -1.85, 13, 2.45, 2.45, 14.5, 1],
+            ["wedge", 15.65, 15.4, 13, 2.45, 2.45, 14.5, 3],
+            ["box", 0, 0, 17.25, 5.5, 5, 13.75],
+            ["box", 10.5, 11, 17.25, 5.5, 5, 13.75]
+          ]
+        }
+      ]
+    },
+    "tree-40": {
+      "name": "Strom 40 · 3 hmot",
+      "measured": {
+        "sprite": 2006,
+        "width": 31,
+        "height": 38,
+        "offset": [
+          -16,
+          -32
+        ],
+        "footprint": 7.75,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 22.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 3,
+        "columns": false,
+        "fitted": {
+          "f": 4.25,
+          "fy": 4.25,
+          "x0": -2,
+          "y0": -2,
+          "height": 26.75,
+          "eaves": 24.25,
+          "roof": 4,
+          "extra": [
+            {
+              "x": 8,
+              "y": 4,
+              "z": 27,
+              "fx": 3.5,
+              "fy": 4,
+              "h": 12.5
+            },
+            {
+              "x": -1,
+              "y": -0.5,
+              "z": 16,
+              "fx": 6,
+              "fy": 6.5,
+              "h": 13
+            }
+          ],
+          "footprint": [
+            4.25,
+            4.25
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.8254,
+          "silhouette_iou": 0.8536
+        },
+        "derived_iou": 0.665
+      },
+      "states": [
+        {
+          "state": 0,
+          "name": "Dospělý strom",
+          "source_sprite": 2006,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -2, 0, 4.25, 4.25, 24.25],
+            ["box", 13.75, 13.75, 0, 4.25, 4.25, 24.25],
+            ["wedge", -2.6, -2.6, 24.25, 5.45, 5.45, 2.5, 2],
+            ["wedge", 13.15, 13.15, 24.25, 5.45, 5.45, 2.5, 0],
+            ["box", 8, 4, 27, 3.5, 4, 12.5],
+            ["box", 4.5, 8, 27, 3.5, 4, 12.5],
+            ["box", -1, -0.5, 16, 6, 6.5, 13],
+            ["box", 11, 10, 16, 6, 6.5, 13]
+          ]
+        }
+      ]
+    }
+  },
+  "symmetry": "Povinné: každý díl dostane své půlotáčkové dvojče kolem svislé osy dlaždice. Platí i pro ruční recepty. Stojí to 0,05–0,10 shody siluety a sráží to chybu mezi předním a zadním pohledem 2,5× až 4×.",
+  "acceptance": "Dvě míry: IoU siluety >= 0,90 a půlotáčka <= 0,10 barva / <= 0,15 silueta."
+}

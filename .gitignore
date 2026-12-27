@@ -1,0 +1,10 @@
+.DS_Store
+/build*/
+/out/
+__pycache__/
+*.blend1
+# Unpacked by build-mac.sh, over the limit of GitHub.
+/assets/world3d/v2/catalog/catalog.pack
+/assets/world3d/v2/catalog/hires/
+# Large packages for the Releases page.
+/release/

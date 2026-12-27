@@ -1,0 +1,17 @@
+{"parts":[
+ {"type":"hip","name":"piling-0","source":"a","lo":[0.85,0,0.4],"hi":[3.8,0,15.75],"ridge":2.9,"inset":[0,0]},
+ {"type":"hip","name":"piling-0","source":"a","lo":[12.6,0,0.4],"hi":[12.95,0,15.75],"ridge":2.9,"inset":[0,0]},
+ {"type":"hip","name":"stone","source":"b","lo":[12.95,0,0.4],"hi":[16,0,15.75],"ridge":2.9,"inset":[0,0],"fill":[10,13]},
+ {"type":"hip","name":"stone","source":"b","lo":[0.5,0,0.4],"hi":[0.85,0,15.75],"ridge":2.9,"inset":[0,0],"fill":[10,13]},
+ {"type":"box","name":"seal","source":"a","lo":[0.5,0,15.75],"hi":[3.8,2.9,15.95],"rear":[1,19],"fill":[1,19]},
+ {"type":"box","name":"end-rear","source":"b","lo":[0.5,0,15.95],"hi":[3.8,2.9,16],"rear":[10,13],"fill":[10,13]},
+ {"type":"box","name":"end-front","source":"b","lo":[12.6,0,15.75],"hi":[16,2.9,16],"rear":[10,13],"fill":[10,13]},
+ {"type":"lean","name":"head-rear","source":"a","lo":[0.5,0,0],"hi":[3.8,0,0.4],"side":"z1","ridge":2.9,"rear":[12,12],"fill":[12,12]},
+ {"type":"lean","name":"head-front","source":"b","lo":[12.6,0,0],"hi":[16,0,0.4],"side":"z1","ridge":2.9,"rear":[12,12],"fill":[12,12]},
+ {"type":"box","name":"coping-rear","source":"a","lo":[0.38,2.9,0.4],"hi":[3.92,4,16],"rear":[12,12],"fill":[12,12]},
+ {"type":"box","name":"coping-front","source":"b","lo":[12.48,2.9,0.4],"hi":[16,4,16],"rear":[14,8],"fill":[14,8]},
+ {"type":"box","name":"lamp-post-a","source":"a","lo":[2.735,4,3.985],"hi":[3.015,13,4.265]},
+ {"type":"box","name":"lamp-head-a","source":"a","lo":[3.015,11.4,3.925],"hi":[4.325,13,4.325]},
+ {"type":"box","name":"lamp-post-b","source":"b","lo":[13.735,4,9.985],"hi":[14.015,13,10.265]},
+ {"type":"box","name":"lamp-head-b","source":"b","lo":[12.425,11.4,9.925],"hi":[13.735,13,10.325]}
+]}

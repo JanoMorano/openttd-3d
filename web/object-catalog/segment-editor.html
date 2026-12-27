@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Segmenty domu · OpenTTD 3D</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="segment-editor.css">
+<header><a href="/" class="brand">OpenTTD<span> / 3D</span></a><a id="study-link" href="/house-0-study.html">Zpět k modelu</a><a href="/">Katalog</a></header>
+<main class="segment-editor">
+  <h1>Dům z obou stran</h1><p class="segment-lead">Spáruj celé boční fasády: textura, okna a římsy od země po horní hranu. Tvar a výška cílového domu zůstanou zachované. Původní skládání čtvrtin je také dostupné.</p>
+  <div class="segment-toolbar"><label>Dům <select id="target-house"><option value="house-0">house-0 · TALL OFFICE BLOCK 1</option><option value="house-1">house-1 · OFFICE BLOCK 1</option></select></label><label>Stav stavby <select id="target-state"></select></label><label><input type="checkbox" id="show-segments" checked> Zobrazit dělení 1–4</label></div>
+  <div class="segment-workspace">
+    <section class="segment-controls"><h2>Předloha a přiřazení</h2>
+      <label>Předloha pro <select id="reference-pair"><option value="0">Pár 1</option><option value="1">Pár 2</option></select></label>
+      <label>Originální obrázek <select id="source-sprite"></select></label>
+      <canvas id="source-canvas" width="480" height="360" aria-label="Originální obrázek s dělením 1–4"></canvas>
+      <p class="segment-help">Klikni na číslo nebo vyber segment níže. Dělení odpovídá půdorysu. Obrázek je předloha; skládají se prostorové díly stejného stavebního stavu.</p>
+      <label>Skládání <select id="compose-mode"><option value="facades">Celé boční fasády · textura, okna a římsy</option><option value="pairs">Půdorysné čtvrtiny · celý díl</option><option value="original">Ponechat původní návrh</option></select></label>
+      <fieldset><legend id="source-pick-title">Zdrojová fasáda</legend><div class="segment-picks"><button type="button" data-segment="1" aria-pressed="false">1–2 · přední levá</button><button type="button" data-segment="2" aria-pressed="true">2–3 · přední pravá</button><button type="button" data-segment="3" aria-pressed="false">3–4 · zadní levá</button><button type="button" data-segment="4" aria-pressed="false">4–1 · zadní pravá</button></div></fieldset>
+      <p id="mapping-summary" class="mapping-summary"></p><p id="unchanged-segments" class="segment-fixed"></p>
+      <button type="button" id="save-choice" class="segment-save" disabled>Uložit pro tento dům a stav</button><p id="save-status" role="status">Náhled zatím není uložený.</p>
+    </section>
+    <section class="segment-output"><h2 id="target-title">Náhled modelu</h2>
+      <div class="pair-rules">
+        <fieldset class="pair-rule"><legend>Pár 1</legend><label>Zdrojový dům <select id="pair1-house"><option value="house-0">house-0 · vysoký blok</option><option value="house-1">house-1 · blok s křídlem</option></select></label><div class="pair-line"><label>Zdroj <select id="pair1-from" aria-label="Pár 1 zdroj"><option>1</option><option>2</option><option>3</option><option>4</option></select></label><span aria-hidden="true">→</span><label>Cíl <select id="pair1-to" aria-label="Pár 1 cíl"><option>1</option><option>2</option><option>3</option><option selected>4</option></select></label></div></fieldset>
+        <fieldset class="pair-rule" id="pair2-rule"><legend><label><input type="checkbox" id="pair2-enabled" checked> Pár 2</label></legend><label>Zdrojový dům <select id="pair2-house"><option value="house-0">house-0 · vysoký blok</option><option value="house-1">house-1 · blok s křídlem</option></select></label><div class="pair-line"><label>Zdroj <select id="pair2-from" aria-label="Pár 2 zdroj"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><span aria-hidden="true">→</span><label>Cíl <select id="pair2-to" aria-label="Pár 2 cíl"><option>1</option><option>2</option><option selected>3</option><option>4</option></select></label></div></fieldset>
+      </div>
+      <p class="full-height-note" id="full-height-note">Celá fasáda od země po střechu; čísla hran odkazují na sousední segmenty 1–4.</p>
+      <div class="segment-pair"><figure><figcaption>Pohled zepředu · <strong>2 vpředu</strong></figcaption><canvas id="front-canvas" width="480" height="360" aria-label="Dům zepředu, segment 2 vpředu"></canvas></figure><figure><figcaption>Pohled zezadu · <strong>4 vpředu</strong></figcaption><canvas id="rear-canvas" width="480" height="360" aria-label="Složený dům zezadu, segment 4 vpředu"></canvas></figure></div>
+      <p id="editor-status" role="status">Načítám…</p><details class="segment-export"><summary>Složený obrázek obou stran · PNG</summary><img id="pair-image" width="960" height="400" alt="Složený obrázek domu zepředu a zezadu"><p>Hotový obrázek můžeš uložit přes nabídku pravého tlačítka.</p></details>
+      <div class="segment-explanation"><strong>Jak se páry skládají</strong><p>Zdroj → cíl určuje směr přenosu. Celé fasády přenesou okna, římsy a UV textury na celou cílovou boční stěnu. Jejich členění se přizpůsobí její šířce a výšce; střecha, podlaží a tvar cílového domu zůstávají zachované. Červený obrys ukazuje celou výšku vybraných fasád. Půdorysné čtvrtiny fungují jako dříve. Oba páry vždy čerpají z původních zdrojových domů.</p><p>Uložení platí v tomto prohlížeči pro konkrétní dům a stav. Použije se také v hlavním katalogu po obnovení stránky. Původní soubory modelů a hry se nepřepisují.</p></div>
+    </section>
+  </div>
+</main><script type="module" src="segment-editor.js"></script>
+</html>

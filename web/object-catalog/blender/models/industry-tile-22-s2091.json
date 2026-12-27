@@ -1,0 +1,17 @@
+{"parts":[
+ {"type":"box","name":"post","lo":[5.9,0,4.8],"hi":[6.9,25.5,5.8],"rear":[26,29],"lock":true,"fill":[26,29]},
+ {"type":"box","name":"post","lo":[5.9,0,10.35],"hi":[6.9,25.5,11.35],"rear":[26,29],"lock":true,"fill":[26,29]},
+ {"type":"box","name":"post","lo":[10.6,0,4.8],"hi":[11.6,25.5,5.8],"rear":[26,29],"lock":true,"fill":[26,29]},
+ {"type":"box","name":"post","lo":[10.6,0,10.35],"hi":[11.6,25.5,11.35],"rear":[26,29],"lock":true,"fill":[26,29]},
+ {"type":"box","name":"beam","lo":[6,5.2,5.3],"hi":[6.8,7.3,10.85],"rear":[26,29],"lock":true,"fill":[26,29]},
+ {"type":"box","name":"beam","lo":[6,16.7,5.3],"hi":[6.8,21.7,10.85],"rear":[26,29],"lock":true,"fill":[26,29]},
+ {"type":"box","name":"beam","lo":[10.7,5.2,5.3],"hi":[11.5,7.3,10.85],"rear":[26,29],"lock":true,"fill":[26,29]},
+ {"type":"box","name":"beam","lo":[10.7,16.7,5.3],"hi":[11.5,21.7,10.85],"rear":[26,29],"lock":true,"fill":[26,29]},
+ {"type":"cyl","name":"high-tank","a":[9.1,22.2,8.4],"b":[9.1,32.7,8.4],"r":3.8,"n":16,"rear":[25,18],"lock":true,"fill":[25,18]},
+ {"type":"cyl","name":"high-cap","a":[9.1,32.7,8.4],"b":[9.1,37.1,8.4],"r":3.95,"n":16,"rear":[24,1],"lock":true,"fill":[24,1]},
+ {"type":"cyl","name":"right-tank","a":[12.95,0,6.9],"b":[12.95,13.2,6.9],"r":1.95,"n":16,"rear":[38,39],"lock":true,"fill":[38,39]},
+ {"type":"cyl","name":"blue-tank","a":[6.6,0,13.05],"b":[6.6,12.8,13.05],"r":2.1,"n":16,"rear":[9,34],"lock":true,"fill":[9,34]},
+ {"type":"cyl","name":"left-tank","a":[2.65,0,12.6],"b":[2.65,12.8,12.6],"r":2.05,"n":16,"rear":[2,34],"lock":true,"fill":[2,34]},
+ {"type":"cyl","name":"red-pipe","a":[12.9,13.2,6.9],"b":[12.9,33,6.9],"r":0.36,"n":6,"lock":true},
+ {"type":"cyl","name":"red-pipe","a":[12.9,33,6.9],"b":[11.8,33,6.9],"r":0.36,"n":6,"lock":true}
+]}

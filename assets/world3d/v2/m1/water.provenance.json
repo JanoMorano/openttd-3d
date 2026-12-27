@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "license": "GPL-2.0-only",
+  "source_path": "assets/world3d/v2/m1/water.vox.json",
+  "source_sha256": "eefe8cc515195601cc75864ac506cccba0fd1542068457f2beddf159f9197100",
+  "upstream": {
+    "repository": "https://github.com/OpenTTD/OpenGFX",
+    "version": "8.0",
+    "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+    "copyright": "Copyright (C) 2007-2016 by the OpenGFX team",
+    "license_path": "assets/world3d/v2/m1/reference/OpenGFX-LICENSE.txt",
+    "credits_path": "assets/world3d/v2/m1/reference/OpenGFX-authoroverview.csv"
+  },
+  "authoring": {
+    "date": "2026-10-20",
+    "authors": "OpenTTD-3D with Codex under the user's V2 instruction",
+    "method": "Original opaque water-volume recipe. Native wet masks, slopes, heights and edge joins remain authoritative. Newly authored sRGB palette visually references OpenGFX shore water and brown banks; no sprite card, texture extrusion or exact sampled-index claim.",
+    "volume": "Quarter-unit water depth with downward bed and outward boundary/bank faces. Shared wet edges emit no hidden interior wall.",
+    "newgrf": "None adopted; no native water or gameplay metadata changed."
+  },
+  "references": [
+    {
+      "path": "assets/world3d/v2/m1/reference/seashore_temperate.gimp.png",
+      "sha256": "ee1c957bf74b5edfc814baacb71a8e88f90530681d6698ac4cd69eb9dc20e882",
+      "role": "visual water/shore reference; inspected, never runtime texture"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/base-4061-water.pnml",
+      "sha256": "f98bfae6034b83ec39dab099e8b6ee20045cced821db9bc71f258688d8194d07",
+      "role": "native water source/category mapping"
+    }
+  ]
+}

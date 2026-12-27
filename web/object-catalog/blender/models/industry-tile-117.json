@@ -1,0 +1,22 @@
+{"parts":[
+ {"name":"trunk","type":"cyl","a":[2,0,2],"b":[2,24,2],"r":0.75,"r2":0.5,"n":6,"rear":[41,53]},
+ {"name":"crown","type":"sphere","c":[2,37,2],"r":3.2,"sy":3.1,"n":12,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[3.556,24,3.556],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[-0.125,24,2.569],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[2.569,24,-0.125],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"trunk","type":"cyl","a":[5,0,11.2],"b":[5,24,11.2],"r":0.75,"r2":0.5,"n":6,"rear":[41,53]},
+ {"name":"crown","type":"sphere","c":[5,37,11.2],"r":3.2,"sy":3.1,"n":12,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[6.556,24,12.756],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[2.875,24,11.769],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[5.569,24,9.075],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"trunk","type":"cyl","a":[9.4,0,2.5],"b":[9.4,24,2.5],"r":0.75,"r2":0.5,"n":6,"rear":[41,53]},
+ {"name":"crown","type":"sphere","c":[9.4,37,2.5],"r":3.2,"sy":3.1,"n":12,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[10.956,24,4.056],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[7.275,24,3.069],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[9.969,24,0.375],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"trunk","type":"cyl","a":[13,0,10.8],"b":[13,24,10.8],"r":0.75,"r2":0.5,"n":6,"rear":[41,53]},
+ {"name":"crown","type":"sphere","c":[13,37,10.8],"r":3.2,"sy":3.1,"n":12,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[14.556,24,12.356],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[10.875,24,11.369],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]},
+ {"name":"crown","type":"sphere","c":[13.569,24,8.675],"r":3.2,"sy":3.5,"n":8,"free":true,"rear":[24,33],"fill":[24,33]}
+]}

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "climates": [
+    "Temperate",
+    "Arctic",
+    "Tropic",
+    "Toyland"
+  ],
+  "field_sprites": [
+    4126,
+    4145,
+    4164,
+    4183,
+    4202,
+    4221,
+    4240,
+    4259,
+    4278
+  ],
+  "fence_sprites": [
+    4090,
+    4096,
+    4102,
+    4108,
+    4114,
+    4120,
+    0
+  ],
+  "rough_sprites": [
+    4000,
+    4019,
+    4020,
+    4021,
+    4022,
+    4000,
+    4019,
+    4020
+  ],
+  "rock_sprites": [
+    4023,
+    4042
+  ],
+  "slopes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    23,
+    27,
+    29,
+    30
+  ],
+  "fence_directions": [
+    "NE:x-",
+    "SE:z+",
+    "SW:x+",
+    "NW:z-"
+  ],
+  "fence_native_styles": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "fence_reserved_style": 7,
+  "field_aliases": [
+    [
+      8,
+      9
+    ]
+  ],
+  "rough_variant_aliases": [
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      7
+    ]
+  ],
+  "rock_variant_aliases": [
+    [
+      0,
+      1
+    ]
+  ],
+  "native_states": [
+    "fields1-9",
+    "fence-style0-7-per-edge",
+    "rough-flat-native-pixel-hash",
+    "rough-slope-variant0",
+    "rock-second-set-native-hash",
+    "snow-density0-3",
+    "tropic-desert-rock-soil",
+    "tree-rough-relief",
+    "arctic-tree-snow-density2-3"
+  ],
+  "vegetation": {
+    "ordinary_models": 10,
+    "snow_models": 4,
+    "instance_groups": 56,
+    "snow_native_types": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "snow_ground": [
+      "SnowOrDesert",
+      "RoughSnow"
+    ],
+    "minimum_snow_density": 2
+  },
+  "unknown_base_keys": 0,
+  "scope": "W44-005 authored closed scenery solids and native state mapping. Grass, desert, snow soil and tree growth remain owned by existing terrain/vegetation presenters. Fields/rough disappear under native clear snow; rocks retain the snow overlay and desert soil. No additional ground actor, gameplay or source-pixel texture claim.",
+  "acceptance": "Recipe inventory only; automated and native evidence is recorded by the coordinator in W44-005. Physical Mac acceptance and actual OpenGFX textures remain separate."
+}

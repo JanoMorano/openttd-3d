@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "license": "GPL-2.0-only",
+  "source_path": "assets/world3d/v2/m1/trees.vox.json",
+  "source_sha256": "99607fe3fd1e47e54b28d8dda7185d7724bb847580f1825748f9976f06907e81",
+  "upstream": {
+    "repository": "https://github.com/OpenTTD/OpenGFX",
+    "version": "8.0",
+    "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+    "copyright": "Copyright (C) 2007-2016 by the OpenGFX team",
+    "license_path": "assets/world3d/v2/m1/reference/OpenGFX-LICENSE.txt",
+    "credits_path": "assets/world3d/v2/m1/reference/OpenGFX-authoroverview.csv"
+  },
+  "authoring": {
+    "date": "2026-11-11",
+    "authors": "OpenTTD-3D with Codex under the user's V2 instruction",
+    "method": "Flat-colour rectangular crowns and trunks. A living tree has one closed crown and four trunk sides. The top of the trunk is inside the crown and its base meets the ground. Dead trees are closed rectangular trunks. All three distance levels use the same minimal geometry.",
+    "mapping": "41 explicit original base tree IDs, their four native climate ranges, shared authored families and declared scale/yaw/colour variants. These are appearance adaptations, not exact botanical or one-to-one original sprite copies. Only the last tree on each tile receives original growth0-6; others are Grown, per DrawTile_Trees.",
+    "palette": "Opaque sRGB colours from the previous vegetation recipe, with green crowns, brown bark and colourful Toyland tints. Native Arctic snow colours the upward-facing surface.",
+    "newgrf": "None adopted; no native tree, random or gameplay metadata changed.",
+    "shape_reference": "User's OpenTTD-3D screenshot and approved rectangular tree proposals, 11 November 2026. The crown proportions vary with the tree family."
+  },
+  "references": [
+    {
+      "path": "assets/world3d/v2/m1/reference/OpenGFX-LICENSE.txt",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "role": "license"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/OpenGFX-authoroverview.csv",
+      "sha256": "d912b345c5a772bc581b9999d8a68c4d2c8878c65e1028fb3ab3a66fdc1db924",
+      "role": "credits"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/base-1576-trees.pnml",
+      "sha256": "071a66c2c1023c3491f806084f4ada7df16fe0e22205e6f235f20fafe755a322",
+      "role": "mapping"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/tree_wide_01_leaf.gimp.png",
+      "sha256": "4f7dba0900152e8fc3389c03610928314188b34421cb99b81c0707e543a59518",
+      "role": "artwork"
+    }
+  ]
+}

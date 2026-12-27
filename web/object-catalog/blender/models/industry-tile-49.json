@@ -1,0 +1,9 @@
+{"parts":[
+ {"id":"hall","name":"hall","type":"box","lo":[2.05,0,3.4],"hi":[9.2,14,12]},
+ {"name":"hall-roof","type":"lean","side":"z0","lo":[2.05,14,7.3],"hi":[9.2,14,12],"ridge":19.8},
+ {"id":"block","name":"block","type":"box","lo":[2.05,14,3.5],"hi":[9.2,23.5,7.3]},
+ {"name":"block-back","type":"box","lo":[2.05,14,3.4],"hi":[9.2,23.5,3.5],"rear":[0,37]},
+ {"name":"chimney-a","type":"cyl","on":"block","a":[3.69,0,5.4],"b":[3.69,0,5.4],"r":1.08,"rise":11,"n":12},
+ {"name":"chimney-b","type":"cyl","on":"block","a":[5.72,0,5.4],"b":[5.72,0,5.4],"r":1.08,"rise":11,"n":12},
+ {"name":"chimney-c","type":"cyl","on":"block","a":[7.75,0,5.4],"b":[7.75,0,5.4],"r":1.08,"rise":11,"n":12}
+]}

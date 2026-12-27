@@ -1,0 +1,14 @@
+{"parts":[
+ {"type":"box","name":"house-wall","lo":[-2.6,0,1.35],"hi":[5.85,12.3,5.85],"free":true,"rear":[20,12]},
+ {"type":"gable","name":"house-wall","axis":"x","lo":[-2.6,12.3,1.35],"hi":[5.85,12.3,5.85],"ridge":17.8,"free":true,"rear":[20,12]},
+ {"type":"gable","name":"house-roof","axis":"x","lo":[-2.7,12.3,1.1],"hi":[5.75,12.3,6.1],"ridge":18.4,"free":true,"rear":[9,6]},
+ {"type":"box","name":"chimney","lo":[-2.6,15.5,3.1],"hi":[-1.6,18.4,4.1],"free":true},
+ {"type":"box","name":"digger-body","lo":[6.2,1.8,8.2],"hi":[10.8,4.6,9.7]},
+ {"type":"box","name":"digger-cab","lo":[7.8,4.6,8.1],"hi":[9.6,9.4,9.8]},
+ {"type":"hip","name":"digger-wheel-far","lo":[5.9,0,7.7],"hi":[7.9,2.4699999999999998,8.2],"ridge":3.8,"inset":[0.45,0]},
+ {"type":"hip","name":"digger-wheel-near","lo":[5.9,0,9.7],"hi":[7.9,2.4699999999999998,10.2],"ridge":3.8,"inset":[0.45,0]},
+ {"type":"hip","name":"digger-wheel-far","lo":[9.1,0,7.7],"hi":[10.9,1.9500000000000002,8.2],"ridge":3,"inset":[0.405,0]},
+ {"type":"hip","name":"digger-wheel-near","lo":[9.1,0,9.7],"hi":[10.9,1.9500000000000002,10.2],"ridge":3,"inset":[0.405,0]},
+ {"type":"box","name":"digger-arm","lo":[5.2,3.2,8.7],"hi":[7.8,4.2,9.2]},
+ {"type":"box","name":"digger-bucket","lo":[4.7,0.6,8.2],"hi":[5.4,3.4,10]}
+]}

@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "cmakeMinimumRequired": { "major": 3, "minor": 20, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "world3d-asan-ubsan",
+      "displayName": "World3D non-Metal path with AddressSanitizer and UndefinedBehaviorSanitizer (W03-014)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/world3d-asan-ubsan",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "WITH_WORLD3D": "ON",
+        "WITH_WORLD3D_ENGINE": "OFF",
+        "WORLD3D_SANITIZERS": "address;undefined"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "world3d-asan-ubsan",
+      "configurePreset": "world3d-asan-ubsan",
+      "targets": ["openttd_test"]
+    }
+  ]
+}

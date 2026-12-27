@@ -1,0 +1,11 @@
+{"parts":[
+ {"name":"hall-back","type":"box","lo":[0.5,0,1.2],"hi":[1,14,12.4],"rear":[25,32],"fill":[25,32]},
+ {"name":"hall-rear","type":"box","lo":[1,0,1.2],"hi":[9.2,14.2,1.7],"rear":[25,32],"fill":[25,32]},
+ {"name":"hall-mid","type":"box","lo":[8.7,0,1.7],"hi":[9.2,14,11.9],"rear":[25,32],"fill":[25,32]},
+ {"name":"hall-post","type":"box","lo":[1,0,11.9],"hi":[1.8,14,12.4],"rear":[25,32]},
+ {"name":"hall-front","type":"lean","side":"x1","lo":[5.6,0,11.9],"hi":[7.6,11,12.4],"ridge":14,"rear":[25,32]},
+ {"name":"hall-front","type":"box","lo":[7.6,0,11.9],"hi":[9.2,14,12.4],"rear":[25,32]},
+ {"name":"shed-rear","type":"box","lo":[9.2,0,3.9],"hi":[15.2,10.2,4.4],"rear":[25,32],"fill":[36,18]},
+ {"name":"shed-right","type":"box","lo":[14.7,0,4.4],"hi":[15.2,10.2,12.4],"rear":[25,32],"fill":[25,32]},
+ {"name":"shed-front","type":"box","lo":[9.2,0,11.9],"hi":[14.7,10.2,12.4],"rear":[25,32]}
+]}

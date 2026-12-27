@@ -1,0 +1,19 @@
+{"parts":[
+ {"type":"box","name":"frame","lo":[0,0,0],"hi":[16,0.2,16],"rear":[50,30],"fill":[50,30],"source":"ground"},
+ {"type":"box","name":"frame","id":"frame","lo":[0.5,0,0],"hi":[16,5.9,15.5],"rear":[50,30],"fill":[50,30],"source":"ground"},
+ {"type":"box","name":"deck","on":"frame","over":0,"rise":0.3,"rear":[50,30],"fill":[14,19],"source":"ground"},
+ {"type":"cyl","name":"tub","a":[8.25,6.2,7.75],"b":[8.25,9.6,7.75],"r":2.2,"n":12,"rear":[34,21],"fill":[34,21],"source":"ground"},
+ {"type":"cyl","name":"water","a":[8.25,9.6,7.75],"b":[8.25,9.8,7.75],"r":2.2,"n":12,"source":"ground"},
+ {"type":"cyl","name":"post","id":"post0","a":[3.11,6.2,2.69],"b":[3.11,16,2.69],"r":0.68,"n":8,"rear":[30,3],"source":"ground"},
+ {"type":"cyl","name":"nozzle","a":[3.11,16,2.69],"b":[3.11,16.8,2.69],"r":0.68,"n":8,"source":"ground"},
+ {"type":"cyl","name":"post","id":"post1","a":[14,6.2,3],"b":[14,16,3],"r":0.68,"n":8,"rear":[30,3],"source":"ground"},
+ {"type":"cyl","name":"nozzle","a":[14,16,3],"b":[14,16.8,3],"r":0.68,"n":8,"source":"ground"},
+ {"type":"cyl","name":"post","id":"post2","a":[3,6.2,14],"b":[3,16,14],"r":0.68,"n":8,"rear":[30,3],"source":"ground"},
+ {"type":"cyl","name":"nozzle","a":[3,16,14],"b":[3,16.8,14],"r":0.68,"n":8,"source":"ground"},
+ {"type":"cyl","name":"post","id":"post3","a":[14.31,6.2,13.89],"b":[14.31,16,13.89],"r":0.68,"n":8,"rear":[30,3],"source":"ground"},
+ {"type":"cyl","name":"nozzle","a":[14.31,16,13.89],"b":[14.31,16.8,13.89],"r":0.68,"n":8,"source":"ground"},
+ {"type":"sphere","name":"spray","c":[3.11,17.4,2.69],"r":0.5,"sy":2.4,"n":8,"source":"sprite","from":3},
+ {"type":"sphere","name":"spray","c":[14,17,3],"r":0.5,"sy":1.6,"n":8,"source":"sprite","from":3},
+ {"type":"sphere","name":"spray","c":[3,17,14],"r":0.5,"sy":1.6,"n":8,"source":"sprite","from":3},
+ {"type":"sphere","name":"spray","c":[14.31,17.1,13.89],"r":0.5,"sy":1.8,"n":8,"source":"sprite","from":3}
+]}

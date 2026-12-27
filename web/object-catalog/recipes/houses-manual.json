@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "license": "GPL-2.0-only",
+  "reference": "OpenGFX 8.0 ogfx1_base.grf; hand-authored where the silhouette search cannot help",
+  "authoring": "These eight are not ordinary buildings: perimeter walls, a canopy on posts, masts and grandstand pieces. A fitted block cannot be any of them, so the shape is read off the sprite by eye and written out. Placement and height still follow the projection. Kept only where the measured reprojection beats the automatic fit: the mast, the tower crown and the grandstand were authored and then dropped, because the search did them better.",
+  "review_status": "work-in-progress",
+  "models": {
+    "house-168": {
+      "name": "nízká obvodová zeď podél jedné hrany",
+      "parts": [
+        ["box", 0, 0, 0, 15, 2, 5]
+      ]
+    },
+    "house-160": {
+      "name": "obvodová zeď do písmene V u severního rohu",
+      "parts": [
+        ["box", 0, 0, 0, 15, 2, 5],
+        ["box", 0, 0, 0, 2, 15, 5]
+      ]
+    },
+    "house-140": {
+      "name": "přístřešek na sloupcích",
+      "parts": [
+        ["box", 1.5, 1.5, 0, 1.6, 1.6, 4],
+        ["box", 11.5, 1.5, 0, 1.6, 1.6, 4],
+        ["box", 1.5, 11.5, 0, 1.6, 1.6, 4],
+        ["box", 11.5, 11.5, 0, 1.6, 1.6, 4],
+        ["box", 0.5, 0.5, 4, 14, 14, 1.6]
+      ]
+    },
+    "house-88": {
+      "name": "rohový díl tribuny se stříškou",
+      "parts": [
+        ["box", 4, 4, 0, 8, 8, 10],
+        ["box", 3, 3, 14, 10, 10, 2]
+      ]
+    },
+    "house-0": {
+      "name": "sedmipatrový cihlový blok s terasou a křídlem",
+      "parts": [
+        ["box", 0, 0, 0, 16, 16, 37],
+        ["box", -0.5, -0.5, 37, 17, 17, 2],
+        ["box", 0.5, 0.5, 36.5, 15, 15, 1],
+        ["box", 0, 0, 39, 6, 16, 6]
+      ]
+    }
+  },
+  "symmetry": "Povinné: každý díl dostane své půlotáčkové dvojče kolem svislé osy dlaždice. Platí i pro ruční recepty. Stojí to 0,05–0,10 shody siluety a sráží to chybu mezi předním a zadním pohledem 2,5× až 4×.",
+  "acceptance": "Dvě míry: IoU siluety >= 0,90 a půlotáčka <= 0,10 barva / <= 0,15 silueta."
+}

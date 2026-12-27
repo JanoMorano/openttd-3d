@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Průmysl a stanice · low-poly · OpenTTD-3D</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.proto{max-width:1500px;margin:0 auto;padding:24px 20px 60px}
+.proto .lead{max-width:72ch;color:#44433f}
+#rows{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.cell{margin:0;background:#eceae6;border:1px solid #d8d5cf;border-radius:10px;overflow:hidden}
+.cell h2{font-size:.92rem;margin:0;padding:8px 12px;border-bottom:1px solid #d8d5cf;background:#f4f2ee}
+.cell canvas{display:block;width:100%;height:auto}
+.cell figcaption{padding:7px 12px;font-size:.8rem;color:#4a4842;border-top:1px solid #d8d5cf;background:#f4f2ee}
+@media(max-width:1000px){#rows{grid-template-columns:1fr 1fr}}
+</style>
+<header><a href="/models.html" class="brand">OpenTTD<span> / 3D</span></a><span class="mode">Průmysl a stanice</span></header>
+<main class="proto">
+<p class="eyebrow">SKUTEČNÁ HERNÍ GEOMETRIE · K POSOUZENÍ</p>
+<h1>Průmysl a stanice po přepnutí na low-poly</h1>
+<p class="lead">Tyto tvary nekreslí tato stránka. Vypsal je skrytý test přímo z <code>BuildVoxelIndustries</code>
+a <code>BuildVoxelRailFacilities</code>, tedy z téhož kódu, který je staví ve hře.</p>
+<p id="status" role="status">Načítám geometrii…</p>
+<div id="rows"></div>
+</main>
+<script type="module" src="facility-preview.js"></script>
+</html>

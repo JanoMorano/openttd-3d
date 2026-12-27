@@ -1,0 +1,17 @@
+<!doctype html><html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skládání modelů · OpenTTD 3D</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="assembly-editor.css">
+<header><a class="brand" href="/">OpenTTD<span> / 3D</span></a><a href="/">Katalog</a><a href="/segment-editor.html?id=house-0">Původní editor fasád</a></header>
+<main class="assembly-editor"><h1>Skládání modelů</h1><p>Čtyři díly dole a čtyři nahoře, navíc šestnáct fasádních panelů. Přenáší se skutečná geometrie i její textury.</p>
+<div class="assembly-toolbar"><label>Objekt <select id="target-object"></select></label><label>Stav / varianta <select id="target-variant"></select></label><button id="next-object" type="button">Další objekt →</button></div>
+<p id="model-kind"></p><p id="assembly-status" role="status">Načítám…</p>
+<div class="assembly-layout"><section class="assembly-controls"><h2>Díly a fasády</h2>
+<label>Zobrazení <select id="piece-kind"><option value="slots">Osm objemových dílů</option><option value="panels">Šestnáct fasádních panelů</option></select></label>
+<div id="piece-buttons" class="piece-buttons"></div>
+<h3 id="piece-title">Vybraný díl</h3><label id="piece-enabled-label"><input id="piece-enabled" type="checkbox" checked> Použít tento díl</label>
+<div id="source-controls"><label>Zdrojový objekt <select id="source-object"></select></label><label>Zdrojový stav / varianta <select id="source-variant"></select></label><label>Zdrojový díl <select id="source-piece"></select></label><label>Otočení <select id="source-rotation"><option value="0">0°</option><option value="90">90°</option><option value="180">180°</option><option value="270">270°</option></select></label><label><input id="source-mirror" type="checkbox"> Zrcadlit</label></div>
+<label>Hloubka fasádního pásu <input id="skin-depth" type="range" min="2" max="25" value="8"><output id="skin-value">8 %</output></label>
+<p class="assembly-help">Vypnutý objemový díl je prázdný. Vypnutý fasádní panel ponechá povrch sestavený z kostek. Otočení fasády probíhá v její rovině.</p>
+<h3>Vybraný zdrojový výřez</h3><canvas id="piece-preview" width="480" height="360" aria-label="Vybraný zdrojový díl"></canvas>
+<h3>Uložení do projektu</h3><label>Uložená varianta <select id="saved-variant"><option value="">Nová varianta</option></select></label><label>Název <input id="variant-name" value="Varianta 1" maxlength="100"></label><button id="save-assembly" type="button" disabled>Uložit a použít v katalogu</button><p id="save-status" role="status">Změny náhledu se ukládají tlačítkem.</p>
+</section><section class="assembly-output"><h2 id="object-title">Náhled</h2><div id="assembly-views" class="assembly-views"></div><p id="cut-status"></p><h3>Původní podklady</h3><div id="assembly-originals" class="assembly-originals"></div><p class="assembly-help">Výřezy neurčují chybějící architekturu ani přesnou podobu skrytých stran. Některé díly mohou být přirozeně prázdné. Tato varianta upravuje katalog, nikoli hru.</p></section></div></main>
+<script type="module" src="assembly-editor.js"></script></html>

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "route": "original-ui-voxel-world",
+  "purpose": "W41 diagnostic original-GUI native road journey, not production app acceptance",
+  "yaws": [0, 90, 180, 270],
+  "cases": [
+    {"name":"straight","x":28,"y":31,"road":10,"tram":0,"slope":0,"disallowed":0},
+    {"name":"corner","x":30,"y":31,"road":3,"tram":0,"slope":0,"disallowed":0},
+    {"name":"junction","x":32,"y":31,"road":15,"tram":0,"slope":0,"disallowed":0},
+    {"name":"tram","x":34,"y":31,"road":0,"tram":10,"slope":0,"disallowed":0},
+    {"name":"mixed","x":30,"y":34,"road":5,"tram":10,"slope":0,"disallowed":0},
+    {"name":"slope","x":34,"y":34,"road":10,"tram":0,"slope":3,"disallowed":0},
+    {"name":"one-way","x":32,"y":34,"road":10,"tram":0,"slope":0,"disallowed":2}
+  ]
+}

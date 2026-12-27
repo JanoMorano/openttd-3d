@@ -1,0 +1,13 @@
+{"parts":[
+ {"type":"terrain","name":"shore","source":"ground","step":8,"heights":[[8,4,0],[8,4,0],[8,4,0]],"cells":["ss","ss"],"kinds":{"s":{"name":"shore"}}},
+ {"type":"lean","name":"piles","source":"sprite","lo":[0,7.4,0],"hi":[16,7.4,16],"side":"x1","ridge":0,"fill":[41,28]},
+ {"type":"box","name":"road","source":"sprite","lo":[0,7.4,0],"hi":[16,8,13.2],"rear":[43,22],"fill":[43,22]},
+ {"type":"box","name":"kerb","source":"sprite","lo":[0,7.4,13.2],"hi":[16,8,16],"rear":[25,24],"fill":[25,24]},
+ {"type":"box","name":"lamp-post","source":"sprite","lo":[8.75,8,13.75],"hi":[9.25,21.8,14.25],"rear":[47,12],"fill":[47,12]},
+ {"type":"bar","name":"lamp-arm","source":"sprite","a":[9,21.45,14],"b":[9,20.45,12.65],"w":0.22,"rear":[47,12],"fill":[47,12]},
+ {"type":"box","name":"lamp-head","source":"sprite","lo":[8.6,18.2,12.6],"hi":[9.4,20.2,13.4]},
+ {"type":"box","name":"crate","source":"sprite","lo":[8,8,5],"hi":[9.5,10.8,6.5],"fill":[35,11]},
+ {"type":"box","name":"crate","source":"sprite","lo":[8.25,8,1.75],"hi":[9.75,10.8,3.25],"fill":[35,11]},
+ {"type":"box","name":"crate","source":"sprite","lo":[6.25,8,1.75],"hi":[7.75,10.8,3.25],"fill":[35,11]},
+ {"type":"box","name":"crate","source":"sprite","lo":[7.5,10.8,1.5],"hi":[9,13.6,3],"fill":[35,11]}
+]}

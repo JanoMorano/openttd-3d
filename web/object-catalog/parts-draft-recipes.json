@@ -1,0 +1,687 @@
+{
+  "schema": "lowpoly-house-recipe-draft-1",
+  "note": "First draft under ADR-016. Units are sixteenths of a tile in x/z and thirty-seconds of a tile in y, the same units the native draw box uses. Values below 1 are fractions of the native height or a named anchor; 1 and above are units, and the anchor `top` means the full native height. Every overhang, grow and panel offset must stay within the step's inset, so the model never leaves the native box.",
+  "palette_roles": {
+    "plinth": 28,
+    "trim": 20,
+    "window": 21,
+    "door": 24,
+    "glass": 29
+  },
+  "archetypes": {
+    "cottage": {
+      "label": "chalupa",
+      "anchors": {
+        "eaves": 0.7,
+        "ridge": 1.0
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 3
+        },
+        {
+          "part": "wall",
+          "from": 2,
+          "to": "eaves"
+        },
+        {
+          "part": "windows",
+          "columns": 2,
+          "from": 4,
+          "to": "eaves"
+        },
+        {
+          "part": "door",
+          "width": 4,
+          "height": 7
+        },
+        {
+          "part": "band",
+          "at": "eaves",
+          "height": 1.5,
+          "grow": 1,
+          "colour": "trim"
+        },
+        {
+          "part": "gable",
+          "from": "eaves",
+          "to": "ridge",
+          "overhang": 1
+        },
+        {
+          "part": "chimney",
+          "size": 3,
+          "at": [
+            5,
+            8
+          ],
+          "from": 0.84,
+          "to": "ridge"
+        }
+      ]
+    },
+    "oldhouses": {
+      "label": "řadovka",
+      "anchors": {
+        "eaves": 0.72,
+        "ridge": 1.0
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 3
+        },
+        {
+          "part": "wall",
+          "from": 2,
+          "to": "eaves"
+        },
+        {
+          "part": "windows",
+          "columns": 3,
+          "from": 4,
+          "to": "eaves"
+        },
+        {
+          "part": "door",
+          "width": 3,
+          "height": 7
+        },
+        {
+          "part": "band",
+          "at": "eaves",
+          "height": 1.5,
+          "grow": 1.2,
+          "colour": "trim"
+        },
+        {
+          "part": "gable",
+          "from": "eaves",
+          "to": "ridge",
+          "overhang": 1,
+          "along": "z"
+        },
+        {
+          "part": "chimney",
+          "size": 2.5,
+          "at": [
+            4,
+            8
+          ],
+          "from": 0.86,
+          "to": "ridge"
+        },
+        {
+          "part": "chimney",
+          "size": 2.5,
+          "at": [
+            11,
+            8
+          ],
+          "from": 0.86,
+          "to": "ridge"
+        }
+      ]
+    },
+    "houses": {
+      "label": "rodinný dům",
+      "anchors": {
+        "eaves": 0.74,
+        "ridge": 1.0
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 3
+        },
+        {
+          "part": "wall",
+          "from": 2,
+          "to": "eaves"
+        },
+        {
+          "part": "windows",
+          "columns": 2,
+          "from": 4,
+          "to": "eaves"
+        },
+        {
+          "part": "door",
+          "width": 4,
+          "height": 7
+        },
+        {
+          "part": "band",
+          "at": "eaves",
+          "height": 1.5,
+          "grow": 1,
+          "colour": "trim"
+        },
+        {
+          "part": "hip",
+          "from": "eaves",
+          "to": "ridge",
+          "overhang": 1,
+          "ridge_fraction": 0.4
+        },
+        {
+          "part": "chimney",
+          "size": 3,
+          "at": [
+            6,
+            9
+          ],
+          "from": 0.86,
+          "to": "ridge"
+        }
+      ]
+    },
+    "smallflats": {
+      "label": "malé byty",
+      "anchors": {
+        "eaves": 0.76,
+        "ridge": 1.0
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 2
+        },
+        {
+          "part": "wall",
+          "from": 1,
+          "to": "eaves"
+        },
+        {
+          "part": "windows",
+          "columns": 2,
+          "from": 3,
+          "to": "eaves"
+        },
+        {
+          "part": "band",
+          "at": "eaves",
+          "height": 1,
+          "grow": 1,
+          "colour": "trim"
+        },
+        {
+          "part": "gable",
+          "from": "eaves",
+          "to": "ridge",
+          "overhang": 1
+        }
+      ]
+    },
+    "flats": {
+      "label": "bytovka",
+      "anchors": {
+        "head": 0.9
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 3
+        },
+        {
+          "part": "wall",
+          "from": 2,
+          "to": "head"
+        },
+        {
+          "part": "windows",
+          "columns": 3,
+          "from": 5,
+          "to": "head"
+        },
+        {
+          "part": "band",
+          "at": 0.5,
+          "height": 1.5,
+          "grow": 1.5,
+          "colour": "trim"
+        },
+        {
+          "part": "band",
+          "at": "head",
+          "height": 1.5,
+          "grow": 1.5,
+          "colour": "trim"
+        },
+        {
+          "part": "parapet",
+          "at": "head",
+          "height": 2,
+          "grow": 1
+        },
+        {
+          "part": "penthouse",
+          "from": "head",
+          "to": "top",
+          "inset": 7
+        }
+      ]
+    },
+    "shop": {
+      "label": "obchod s markýzou",
+      "anchors": {
+        "head": 0.94
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 2
+        },
+        {
+          "part": "wall",
+          "from": 1,
+          "to": "head"
+        },
+        {
+          "part": "shopfront",
+          "from": 2,
+          "to": 9
+        },
+        {
+          "part": "windows",
+          "columns": 3,
+          "from": 13,
+          "to": "head"
+        },
+        {
+          "part": "canopy",
+          "at": 10,
+          "depth": 2,
+          "drop": 1.5
+        },
+        {
+          "part": "band",
+          "at": "head",
+          "height": 1.5,
+          "grow": 1.5,
+          "colour": "trim"
+        },
+        {
+          "part": "parapet",
+          "at": "head",
+          "height": 2,
+          "grow": 1
+        },
+        {
+          "part": "penthouse",
+          "from": "head",
+          "to": "top",
+          "inset": 5
+        }
+      ]
+    },
+    "office": {
+      "label": "kancelář",
+      "anchors": {
+        "head": 0.92
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 3
+        },
+        {
+          "part": "wall",
+          "from": 2,
+          "to": "head"
+        },
+        {
+          "part": "windows",
+          "columns": 4,
+          "from": 5,
+          "to": "head"
+        },
+        {
+          "part": "band",
+          "at": "head",
+          "height": 2,
+          "grow": 1.5,
+          "colour": "trim"
+        },
+        {
+          "part": "parapet",
+          "at": "head",
+          "height": 2,
+          "grow": 1
+        },
+        {
+          "part": "penthouse",
+          "from": "head",
+          "to": "top",
+          "inset": 5
+        }
+      ]
+    },
+    "talloffice": {
+      "label": "výšková kancelář",
+      "anchors": {
+        "shoulder": 0.72,
+        "head": 0.95
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 4
+        },
+        {
+          "part": "wall",
+          "from": 3,
+          "to": "shoulder"
+        },
+        {
+          "part": "windows",
+          "columns": 4,
+          "from": 6,
+          "to": "shoulder"
+        },
+        {
+          "part": "band",
+          "at": "shoulder",
+          "height": 2,
+          "grow": 1.5,
+          "colour": "trim"
+        },
+        {
+          "part": "wall",
+          "from": "shoulder",
+          "to": "head"
+        },
+        {
+          "part": "windows",
+          "columns": 3,
+          "from": "shoulder",
+          "to": "head"
+        },
+        {
+          "part": "parapet",
+          "at": "head",
+          "height": 2,
+          "grow": 1
+        },
+        {
+          "part": "penthouse",
+          "from": "head",
+          "to": "top",
+          "inset": 7
+        }
+      ]
+    },
+    "glasstower": {
+      "label": "skleněná věž",
+      "anchors": {
+        "head": 0.96
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 4
+        },
+        {
+          "part": "wall",
+          "from": 3,
+          "to": "head",
+          "colour": "glass"
+        },
+        {
+          "part": "piers",
+          "count": 3,
+          "width": 1.5,
+          "from": 3,
+          "to": "head"
+        },
+        {
+          "part": "band",
+          "at": 0.35,
+          "height": 1.5,
+          "grow": 1,
+          "colour": "trim"
+        },
+        {
+          "part": "band",
+          "at": 0.68,
+          "height": 1.5,
+          "grow": 1,
+          "colour": "trim"
+        },
+        {
+          "part": "parapet",
+          "at": "head",
+          "height": 2,
+          "grow": 1
+        },
+        {
+          "part": "penthouse",
+          "from": "head",
+          "to": "top",
+          "inset": 5
+        }
+      ]
+    },
+    "hotel": {
+      "label": "hotel",
+      "anchors": {
+        "head": 0.9
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 3
+        },
+        {
+          "part": "wall",
+          "from": 2,
+          "to": "head"
+        },
+        {
+          "part": "windows",
+          "columns": 4,
+          "from": 6,
+          "to": "head"
+        },
+        {
+          "part": "canopy",
+          "at": 8,
+          "depth": 3,
+          "drop": 1.5,
+          "side": "z0"
+        },
+        {
+          "part": "band",
+          "at": "head",
+          "height": 2,
+          "grow": 1.5,
+          "colour": "trim"
+        },
+        {
+          "part": "parapet",
+          "at": "head",
+          "height": 2,
+          "grow": 1
+        },
+        {
+          "part": "penthouse",
+          "from": "head",
+          "to": "top",
+          "inset": 6
+        }
+      ]
+    },
+    "warehouse": {
+      "label": "sklad",
+      "anchors": {
+        "eaves": 0.7,
+        "ridge": 1.0
+      },
+      "steps": [
+        {
+          "part": "plinth",
+          "grow": 1,
+          "to": 2
+        },
+        {
+          "part": "wall",
+          "from": 1,
+          "to": "eaves"
+        },
+        {
+          "part": "door",
+          "width": 6,
+          "height": 12
+        },
+        {
+          "part": "windows",
+          "columns": 3,
+          "from": 16,
+          "to": "eaves"
+        },
+        {
+          "part": "band",
+          "at": "eaves",
+          "height": 1.5,
+          "grow": 1,
+          "colour": "trim"
+        },
+        {
+          "part": "gable",
+          "from": "eaves",
+          "to": "ridge",
+          "overhang": 1
+        }
+      ]
+    },
+    "church": {
+      "label": "kostel",
+      "anchors": {
+        "eaves": 0.4,
+        "crest": 0.54,
+        "bell": 0.8,
+        "cap": 0.93
+      },
+      "steps": [
+        {
+          "part": "wall",
+          "box": [
+            3,
+            7,
+            13,
+            14
+          ],
+          "from": 1,
+          "to": "eaves"
+        },
+        {
+          "part": "windows",
+          "box": [
+            3,
+            7,
+            13,
+            14
+          ],
+          "columns": 2,
+          "from": 4,
+          "to": "eaves"
+        },
+        {
+          "part": "gable",
+          "box": [
+            3,
+            7,
+            13,
+            14
+          ],
+          "from": "eaves",
+          "to": "crest",
+          "overhang": 1,
+          "along": "z"
+        },
+        {
+          "part": "wall",
+          "box": [
+            6,
+            1,
+            11,
+            6
+          ],
+          "from": 1,
+          "to": "bell"
+        },
+        {
+          "part": "door",
+          "box": [
+            6,
+            1,
+            11,
+            6
+          ],
+          "width": 3,
+          "height": 6
+        },
+        {
+          "part": "windows",
+          "box": [
+            6,
+            1,
+            11,
+            6
+          ],
+          "columns": 1,
+          "from": "eaves",
+          "to": 0.7
+        },
+        {
+          "part": "pyramid",
+          "box": [
+            5,
+            0,
+            12,
+            7
+          ],
+          "from": "bell",
+          "to": "cap"
+        },
+        {
+          "part": "spire",
+          "box": [
+            6,
+            1,
+            11,
+            6
+          ],
+          "from": "cap",
+          "to": "top",
+          "size": 1.5
+        }
+      ]
+    }
+  },
+  "roots": {
+    "25": "cottage",
+    "24": "oldhouses",
+    "37": "houses",
+    "2": "smallflats",
+    "44": "flats",
+    "14": "shop",
+    "13": "office",
+    "28": "talloffice",
+    "17": "glasstower",
+    "7": "hotel",
+    "18": "warehouse",
+    "60": "church"
+  }
+}

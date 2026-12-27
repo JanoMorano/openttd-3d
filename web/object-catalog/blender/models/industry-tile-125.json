@@ -1,0 +1,10 @@
+{"parts":[
+ {"name":"yard","type":"box","lo":[0,0,0],"hi":[16,0.3,16],"fill":[10,29]},
+ {"name":"hall-wall","type":"lean","lo":[15.1,0,0.75],"hi":[16,10.45,17.75],"ridge":11.35,"side":"x1","rear":[27,36],"free":true},
+ {"name":"hall-roof","type":"lean","lo":[13.9,10.3,0.8],"hi":[16,10.3,17.7],"ridge":11.75,"side":"x1","rear":[52,20],"fill":[52,20],"free":true},
+ {"name":"fence","type":"box","lo":[0.4,0,13.2],"hi":[1.2,5,16]},
+ {"name":"fence","type":"box","lo":[0.3,0,12.2],"hi":[1.3,6.3,13.2]},
+ {"name":"trunk","type":"cyl","a":[6.2,0,9.7],"b":[6.2,8,9.7],"r":0.6,"n":6},
+ {"name":"crown","type":"sphere","c":[6.2,20,9.7],"r":3.75,"sy":1.65,"n":12},
+ {"name":"crown-low","type":"sphere","c":[6.6,8.6,9],"r":2.6,"sy":2.2,"n":12}
+]}

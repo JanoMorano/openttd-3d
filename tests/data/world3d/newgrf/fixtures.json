@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "namespace": "world3d-content-identity-fixture-v1",
+  "cases": [
+    {
+      "id": "known-base-object",
+      "valid": true,
+      "feature": "object",
+      "grfid": "00000000",
+      "local_id": 3,
+      "mapping": "exact",
+      "asset": "base/object/3",
+      "expected": "mapped"
+    },
+    {
+      "id": "unknown-vehicle",
+      "valid": true,
+      "feature": "train",
+      "grfid": "57335631",
+      "local_id": 4095,
+      "mapping": "none",
+      "asset": null,
+      "fallback": "class/train/unknown",
+      "expected": "unmapped-fallback-visible"
+    },
+    {
+      "id": "unknown-house",
+      "valid": true,
+      "feature": "house",
+      "grfid": "57334831",
+      "local_id": 255,
+      "mapping": "none",
+      "asset": null,
+      "fallback": "class/house/unknown",
+      "expected": "unmapped-fallback-visible"
+    },
+    {
+      "id": "custom-rail",
+      "valid": true,
+      "feature": "rail_type",
+      "grfid": "57335231",
+      "local_id": 1,
+      "label": "W3R1",
+      "mapping": "exact",
+      "asset": "fixture/rail/w3r1",
+      "expected": "mapped"
+    },
+    {
+      "id": "custom-road",
+      "valid": true,
+      "feature": "road_type",
+      "grfid": "57334431",
+      "local_id": 1,
+      "label": "W3D1",
+      "mapping": "exact",
+      "asset": "fixture/road/w3d1",
+      "expected": "mapped"
+    },
+    {
+      "id": "custom-station",
+      "valid": true,
+      "feature": "station",
+      "grfid": "57335331",
+      "local_id": 7,
+      "class_id": "W3S1",
+      "mapping": "exact",
+      "asset": "fixture/station/w3s1/7",
+      "expected": "mapped"
+    },
+    {
+      "id": "company-colour-remap",
+      "valid": true,
+      "feature": "road_vehicle",
+      "grfid": "57334331",
+      "local_id": 2,
+      "mapping": "exact",
+      "asset": "fixture/road-vehicle/2",
+      "company_colour": { "primary": true, "secondary": true, "baked": false },
+      "expected": "mapped-with-runtime-remap"
+    },
+    {
+      "id": "invalid-identity",
+      "valid": false,
+      "feature": "house",
+      "grfid": "NOTHEX",
+      "local_id": -1,
+      "mapping": "invalid",
+      "asset": "../escape.glb",
+      "expected": "rejected-with-diagnostic"
+    }
+  ]
+}
+

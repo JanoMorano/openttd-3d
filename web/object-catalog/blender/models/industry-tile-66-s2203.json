@@ -1,0 +1,11 @@
+{"parts":[
+ {"name":"wall-west","type":"box","lo":[6.2,0,7.8],"hi":[6.8,8.8,14.3],"free":true,"rear":[14,15],"fill":[6,5]},
+ {"name":"wall-north","type":"lean","lo":[6.2,0,7.2],"hi":[8.8,6,7.8],"side":"x0","ridge":7.8,"free":true,"rear":[14,15],"fill":[16,5]},
+ {"name":"wall-north","type":"lean","lo":[8.8,0,7.2],"hi":[12,6,7.8],"side":"x1","ridge":8.6,"free":true,"rear":[14,15],"fill":[16,5]},
+ {"name":"wall-north","type":"box","lo":[12,0,7.2],"hi":[16.9,8.6,7.8],"free":true,"rear":[14,15],"fill":[16,5]},
+ {"name":"wall-south","type":"box","lo":[6.8,0,13.7],"hi":[12,6.6,14.3],"free":true,"rear":[16,5]},
+ {"name":"wall-south","type":"box","lo":[12,0,13.7],"hi":[13.2,9.2,14.3],"free":true,"rear":[16,5]},
+ {"name":"wall-side","type":"lean","lo":[12.6,0,10.3],"hi":[13.2,8,13.7],"side":"z1","ridge":9.2,"free":true,"rear":[6,5]},
+ {"name":"wall-hut","type":"box","lo":[13.2,0,10.3],"hi":[16.3,7.4,10.9],"free":true,"rear":[16,5]},
+ {"name":"wall-hut-east","type":"lean","lo":[16.3,0,7.8],"hi":[16.9,7.4,10.9],"side":"z0","ridge":9.6,"free":true,"rear":[6,5]}
+]}

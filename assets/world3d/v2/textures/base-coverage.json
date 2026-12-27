@@ -1,0 +1,628 @@
+{
+ "schema_version": 1,
+ "kind": "world3d-v2-base-texture-coverage",
+ "note": "Required base families for W44-009. bound is true only where geometry actually samples the patch today; the source side is pinned in surface-map.json.",
+ "source_map": "assets/world3d/v2/textures/surface-map.json",
+ "families": [
+  {
+   "family": "terrain",
+   "patches": [
+    {
+     "id": "arctic-bare-source-33pct",
+     "bound": false
+    },
+    {
+     "id": "arctic-bare-source-66pct",
+     "bound": false
+    },
+    {
+     "id": "arctic-grass",
+     "bound": true
+    },
+    {
+     "id": "arctic-rock-stone",
+     "bound": false
+    },
+    {
+     "id": "arctic-rough",
+     "bound": false
+    },
+    {
+     "id": "arctic-snow-density-0",
+     "bound": false
+    },
+    {
+     "id": "arctic-snow-density-1",
+     "bound": false
+    },
+    {
+     "id": "arctic-snow-density-2",
+     "bound": false
+    },
+    {
+     "id": "arctic-snow-density-3",
+     "bound": false
+    },
+    {
+     "id": "arctic-snow-rock-overlay-density-0",
+     "bound": false
+    },
+    {
+     "id": "arctic-snow-rock-overlay-density-1",
+     "bound": false
+    },
+    {
+     "id": "arctic-snow-rock-overlay-density-2",
+     "bound": false
+    },
+    {
+     "id": "arctic-snow-rock-overlay-density-3",
+     "bound": false
+    },
+    {
+     "id": "field-fence-bush",
+     "bound": false
+    },
+    {
+     "id": "field-fence-bush-gate",
+     "bound": false
+    },
+    {
+     "id": "field-fence-red-bloom",
+     "bound": false
+    },
+    {
+     "id": "field-fence-stone-fence",
+     "bound": false
+    },
+    {
+     "id": "field-fence-wood-fence",
+     "bound": false
+    },
+    {
+     "id": "field-fence-yellow-bloom",
+     "bound": false
+    },
+    {
+     "id": "field-type-0",
+     "bound": false
+    },
+    {
+     "id": "field-type-1",
+     "bound": false
+    },
+    {
+     "id": "field-type-2",
+     "bound": false
+    },
+    {
+     "id": "field-type-3",
+     "bound": false
+    },
+    {
+     "id": "field-type-4",
+     "bound": false
+    },
+    {
+     "id": "field-type-5",
+     "bound": false
+    },
+    {
+     "id": "field-type-6",
+     "bound": false
+    },
+    {
+     "id": "field-type-7",
+     "bound": false
+    },
+    {
+     "id": "field-type-8",
+     "bound": false
+    },
+    {
+     "id": "temperate-bare-source-0pct",
+     "bound": false
+    },
+    {
+     "id": "temperate-bare-source-33pct",
+     "bound": false
+    },
+    {
+     "id": "temperate-bare-source-66pct",
+     "bound": false
+    },
+    {
+     "id": "temperate-grass",
+     "bound": true
+    },
+    {
+     "id": "temperate-rock-stone",
+     "bound": false
+    },
+    {
+     "id": "temperate-rough",
+     "bound": false
+    },
+    {
+     "id": "toyland-bare-source-0pct",
+     "bound": false
+    },
+    {
+     "id": "toyland-bare-source-33pct",
+     "bound": false
+    },
+    {
+     "id": "toyland-bare-source-66pct",
+     "bound": false
+    },
+    {
+     "id": "toyland-grass",
+     "bound": true
+    },
+    {
+     "id": "toyland-rock-stone",
+     "bound": false
+    },
+    {
+     "id": "toyland-rough",
+     "bound": false
+    },
+    {
+     "id": "tropical-bare-source-33pct",
+     "bound": false
+    },
+    {
+     "id": "tropical-bare-source-66pct",
+     "bound": false
+    },
+    {
+     "id": "tropical-desert-density-0",
+     "bound": false
+    },
+    {
+     "id": "tropical-desert-density-1",
+     "bound": false
+    },
+    {
+     "id": "tropical-desert-density-2",
+     "bound": false
+    },
+    {
+     "id": "tropical-desert-density-3",
+     "bound": false
+    },
+    {
+     "id": "tropical-desert-rock-overlay-stone",
+     "bound": false
+    },
+    {
+     "id": "tropical-grass",
+     "bound": true
+    },
+    {
+     "id": "tropical-rock-stone",
+     "bound": false
+    },
+    {
+     "id": "tropical-rough",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "water",
+   "patches": [
+    {
+     "id": "arctic-water",
+     "bound": false
+    },
+    {
+     "id": "buoy-normal-source-shared",
+     "bound": false
+    },
+    {
+     "id": "buoy-snow-source",
+     "bound": false
+    },
+    {
+     "id": "canal-water-shared",
+     "bound": false
+    },
+    {
+     "id": "lock-normal-shared",
+     "bound": false
+    },
+    {
+     "id": "lock-snow",
+     "bound": false
+    },
+    {
+     "id": "temperate-water",
+     "bound": false
+    },
+    {
+     "id": "toyland-water",
+     "bound": false
+    },
+    {
+     "id": "tropical-water",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "trees",
+   "patches": [
+    {
+     "id": "arctic-conifer-crown",
+     "bound": false
+    },
+    {
+     "id": "arctic-snow-conifer-crown",
+     "bound": false
+    },
+    {
+     "id": "temperate-leaf-crown",
+     "bound": false
+    },
+    {
+     "id": "toyland-reverse-cone-crown",
+     "bound": false
+    },
+    {
+     "id": "tropical-banana-crown",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "roads",
+   "patches": [
+    {
+     "id": "crossing-base",
+     "bound": false
+    },
+    {
+     "id": "crossing-desert",
+     "bound": false
+    },
+    {
+     "id": "crossing-snow",
+     "bound": false
+    },
+    {
+     "id": "crossing-toyland",
+     "bound": false
+    },
+    {
+     "id": "road-desert",
+     "bound": false
+    },
+    {
+     "id": "road-snow",
+     "bound": false
+    },
+    {
+     "id": "road-temperate",
+     "bound": false
+    },
+    {
+     "id": "road-toyland",
+     "bound": false
+    },
+    {
+     "id": "tram-track-shared",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "rails",
+   "patches": [
+    {
+     "id": "maglev-base",
+     "bound": false
+    },
+    {
+     "id": "maglev-snow",
+     "bound": false
+    },
+    {
+     "id": "maglev-toyland",
+     "bound": false
+    },
+    {
+     "id": "monorail-base",
+     "bound": false
+    },
+    {
+     "id": "monorail-snow",
+     "bound": false
+    },
+    {
+     "id": "monorail-toyland",
+     "bound": false
+    },
+    {
+     "id": "rail-snow",
+     "bound": false
+    },
+    {
+     "id": "rail-temperate",
+     "bound": false
+    },
+    {
+     "id": "rail-toyland",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "signals",
+   "patches": [
+    {
+     "id": "signal-green-base",
+     "bound": false
+    },
+    {
+     "id": "signal-green-toyland",
+     "bound": false
+    },
+    {
+     "id": "signal-red-base",
+     "bound": false
+    },
+    {
+     "id": "signal-toyland",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "bridges",
+   "patches": [
+    {
+     "id": "bridge-source2437",
+     "bound": false
+    },
+    {
+     "id": "bridge-source2454",
+     "bound": false
+    },
+    {
+     "id": "bridge-source2530",
+     "bound": false
+    },
+    {
+     "id": "bridge-toyland",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "portals",
+   "patches": [
+    {
+     "id": "rail-portal-base",
+     "bound": false
+    },
+    {
+     "id": "rail-portal-snow",
+     "bound": false
+    },
+    {
+     "id": "rail-portal-toyland",
+     "bound": false
+    },
+    {
+     "id": "road-portal-base",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "facilities",
+   "patches": [
+    {
+     "id": "airport-hangar-base",
+     "bound": false
+    },
+    {
+     "id": "airport-heliplatform-base",
+     "bound": false
+    },
+    {
+     "id": "airport-heliplatform-toyland",
+     "bound": false
+    },
+    {
+     "id": "airport-runway-base",
+     "bound": false
+    },
+    {
+     "id": "airport-runway-toyland",
+     "bound": false
+    },
+    {
+     "id": "bus-stop-base",
+     "bound": false
+    },
+    {
+     "id": "bus-stop-toyland",
+     "bound": false
+    },
+    {
+     "id": "dock-base",
+     "bound": false
+    },
+    {
+     "id": "dock-toyland",
+     "bound": false
+    },
+    {
+     "id": "maglev-depot-base",
+     "bound": false
+    },
+    {
+     "id": "monorail-depot-base",
+     "bound": false
+    },
+    {
+     "id": "rail-depot-base",
+     "bound": false
+    },
+    {
+     "id": "rail-station-base",
+     "bound": false
+    },
+    {
+     "id": "rail-station-toyland",
+     "bound": false
+    },
+    {
+     "id": "road-depot-base",
+     "bound": false
+    },
+    {
+     "id": "road-depot-toyland",
+     "bound": false
+    },
+    {
+     "id": "road-waypoint-shared",
+     "bound": false
+    },
+    {
+     "id": "ship-depot-shared",
+     "bound": false
+    },
+    {
+     "id": "tram-depot-shared",
+     "bound": false
+    },
+    {
+     "id": "truck-stop-base",
+     "bound": false
+    },
+    {
+     "id": "truck-stop-toyland",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "houses",
+   "patches": [
+    {
+     "id": "house-arctic-brick-window-wall",
+     "bound": false
+    },
+    {
+     "id": "house-arctic-slate-roof",
+     "bound": false
+    },
+    {
+     "id": "house-temperate-brick-window-wall",
+     "bound": false
+    },
+    {
+     "id": "house-temperate-roof",
+     "bound": false
+    },
+    {
+     "id": "house-toyland-pale-framed-wall",
+     "bound": false
+    },
+    {
+     "id": "house-toyland-red-roof",
+     "bound": false
+    },
+    {
+     "id": "house-tropical-ochre-window-wall",
+     "bound": false
+    },
+    {
+     "id": "house-tropical-tan-roof",
+     "bound": false
+    },
+    {
+     "id": "hq-shared-office-blue-roof",
+     "bound": false
+    },
+    {
+     "id": "hq-shared-office-brick-glass-wall",
+     "bound": false
+    },
+    {
+     "id": "hq-toyland-castle-blue-roof",
+     "bound": false
+    },
+    {
+     "id": "hq-toyland-castle-stone-wall",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "industries",
+   "patches": [
+    {
+     "id": "industry-arctic-barn-masonry-wall",
+     "bound": false
+    },
+    {
+     "id": "industry-arctic-barn-slate-roof",
+     "bound": false
+    },
+    {
+     "id": "industry-temperate-barn-masonry-wall",
+     "bound": false
+    },
+    {
+     "id": "industry-temperate-barn-slate-roof",
+     "bound": false
+    },
+    {
+     "id": "industry-toyland-blue-window-wall",
+     "bound": false
+    },
+    {
+     "id": "industry-toyland-peppermint-roof",
+     "bound": false
+    },
+    {
+     "id": "industry-tropical-barn-masonry-wall",
+     "bound": false
+    },
+    {
+     "id": "industry-tropical-barn-slate-roof",
+     "bound": false
+    }
+   ]
+  },
+  {
+   "family": "objects",
+   "patches": [
+    {
+     "id": "object-shared-lighthouse-cap-metal",
+     "bound": true
+    },
+    {
+     "id": "object-shared-lighthouse-cap-window",
+     "bound": true
+    },
+    {
+     "id": "object-shared-lighthouse-gallery-metal",
+     "bound": true
+    },
+    {
+     "id": "object-shared-lighthouse-stone-wall",
+     "bound": true
+    },
+    {
+     "id": "object-shared-lighthouse-stone-wall-shaded",
+     "bound": true
+    }
+   ]
+  }
+ ]
+}

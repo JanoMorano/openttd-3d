@@ -1,0 +1,14 @@
+{"parts":[
+ {"type":"box","name":"left-post","lo":[0,0,4],"hi":[0.5,9.5,4.5]},
+ {"type":"box","name":"left-post","lo":[0,0,11.950000000000001],"hi":[0.5,9.5,12.450000000000001]},
+ {"type":"box","name":"left-post","lo":[7.5,0,4],"hi":[8,9.5,4.5]},
+ {"type":"box","name":"left-post","lo":[7.5,0,11.950000000000001],"hi":[8,9.5,12.450000000000001]},
+ {"type":"hip","name":"left-hay","lo":[0.8,0,4.5],"hi":[7.1,4,12.05],"ridge":8,"inset":[1.9,1.9],"rear":[6,17]},
+ {"type":"gable","name":"left-roof","axis":"z","lo":[0,8.8,3.9],"hi":[8,8.9,12.4],"ridge":12.6},
+ {"type":"box","name":"right-post","lo":[8,0,0.1],"hi":[8.5,9.5,0.6]},
+ {"type":"box","name":"right-post","lo":[8,0,8.15],"hi":[8.5,9.5,8.65]},
+ {"type":"box","name":"right-post","lo":[15.5,0,0.1],"hi":[16,9.5,0.6]},
+ {"type":"box","name":"right-post","lo":[15.5,0,8.15],"hi":[16,9.5,8.65]},
+ {"type":"hip","name":"right-hay","lo":[8.8,0,0.6],"hi":[15.1,4,8.25],"ridge":8,"inset":[1.9,1.9],"rear":[29,21]},
+ {"type":"gable","name":"right-roof","axis":"z","lo":[8,8.8,0],"hi":[16,8.9,8.6],"ridge":12.6}
+]}

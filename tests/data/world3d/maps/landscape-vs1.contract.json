@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "landscape-vs1-512",
+  "map": { "width": 512, "height": 512, "climate": "temperate", "seed": 202512 },
+  "allowed_tile_kinds": ["clear", "water", "road", "trees", "void"],
+  "forbidden_counts": {
+    "towns": 0, "industries": 0, "stations": 0, "houses": 0, "objects": 0,
+    "vehicles": 0, "effects": 0, "rail": 0, "tram": 0, "bridges": 0,
+    "tunnels": 0, "canals": 0, "locks": 0, "rivers": 0, "fields": 0,
+    "fences": 0, "devices": 0
+  },
+  "coverage": {
+    "terrain_slopes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 23, 27, 29, 30],
+    "coast_slopes": [1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14, 23, 27, 29, 30],
+    "road_bits": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+    "tree_counts": [0, 1, 2, 3, 4],
+    "tree_growth": [0, 1, 2, 3, 4, 5, 6],
+    "chunk_crossing_features": ["terrain", "water", "road", "trees"],
+    "native_road_foundations": ["none", "leveled", "inclined_x", "inclined_y"]
+  },
+  "half_tile_foundations": { "in_native_map": false, "verification_task": "W09-018", "user_decision": "2026-10-15" },
+  "artifacts": {
+    "binding_task": "W09-022",
+    "save": "maps/landscape-vs1-512.sav",
+    "semantic_source": "maps/landscape-vs1-512.world3d.json",
+    "lock": "maps/landscape-vs1-512.lock.json"
+  },
+  "camera_path": [
+    { "seconds": 0, "target": [256, 256], "yaw": 45, "pitch": 55, "distance": 32 },
+    { "seconds": 120, "target": [16, 256], "yaw": 135, "pitch": 55, "distance": 32 },
+    { "seconds": 240, "target": [16, 16], "yaw": 225, "pitch": 55, "distance": 32 },
+    { "seconds": 420, "target": [496, 496], "yaw": 315, "pitch": 55, "distance": 32 },
+    { "seconds": 600, "target": [256, 256], "yaw": 45, "pitch": 55, "distance": 32 }
+  ],
+  "mutations": {
+    "max_latency_frames_after_tick": 1,
+    "test_only_authoritative_driver": true,
+    "cases": [
+      { "domain": "terrain", "tile": [272, 272], "operation": "raise_one_height_step" },
+      { "domain": "water", "tile": [112, 256], "operation": "accepted_water_coast_change" },
+      { "domain": "road", "tile": [256, 264], "operation": "toggle_one_paved_connection" },
+      { "domain": "trees", "tile": [264, 256], "operation": "change_tree_count" }
+    ]
+  },
+  "desktop": { "gui_scales": [1, 2], "resize_fullscreen_focus_cycles": 10, "mode_switches": 20, "soak_seconds": 600, "unsupported_world_hit_actions": "visibly_disabled" },
+  "budgets": { "main_cpu_p95_ms": 4, "gpu_p95_ms": 12, "one_percent_low_fps_min": 30, "rss_increment_bytes_max": 805306368, "gpu_resource_bytes_max": 536870912, "input_latency_p95_ms": 50 },
+  "decision_owners": { "fixture": "Test-data owner", "visual_semantics": "Verification owner", "performance": "Performance owner", "runtime_gui": "GUI/rendering integration owner", "verdict": "G2 coordinator" }
+}

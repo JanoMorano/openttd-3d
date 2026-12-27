@@ -1,0 +1,9 @@
+{"parts":[
+ {"name":"hallwall","type":"box","lo":[2.3,0,0],"hi":[11,20.5,9.6]},
+ {"name":"hallend","type":"box","lo":[2.3,0,-0.2],"hi":[11,20.5,0],"rear":[42,37]},
+ {"name":"hallroof","type":"hip","lo":[2.1,20.5,-0.3],"hi":[11.1,20.5,9.8],"ridge":23,"inset":[2.6,0],"rear":[34,21],"fill":[30,14]},
+ {"name":"annexwall","id":"annex","type":"box","lo":[2,0,9.6],"hi":[9.6,10.5,16]},
+ {"name":"annexroof","type":"hip","on":"annex","over":0.2,"rise":3,"inset":[2.6,0],"fill":[12,37]},
+ {"name":"chimney","id":"stack","type":"cyl","a":[11.96,0,13.18],"b":[11.96,45,13.18],"r":1.98,"n":16},
+ {"name":"chimneycap","type":"cyl","on":"stack","a":[11.96,45,13.18],"b":[11.96,53.5,13.18],"rise":8.3,"r":1.98,"n":16}
+]}

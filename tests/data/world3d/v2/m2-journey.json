@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "profile": "full-game",
+  "seed": 1,
+  "map_log2": [8, 8],
+  "climates": [0, 1, 2, 3],
+  "route": ["original-menu", "original-generator", "normal-economic-world", "construction-tools", "structure-information", "original-menu"],
+  "tools": ["landscaping", "road", "tram-native-restrictions", "rail", "signals", "bridge", "tunnel", "rail-station", "rail-waypoint", "rail-depot", "bus-stop", "truck-stop", "road-waypoint", "road-depot", "dock", "buoy", "ship-depot", "lock", "airport"],
+  "information": ["town", "industry"],
+  "classic_world_raster": 0,
+  "physical_input": "deferred"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "generator": "tools/world3d/generate-fixtures.mjs",
+  "save_format": "OTTX/LZMA level 2",
+  "climate": "temperate",
+  "fixtures": [
+    {
+      "id": "reference-64",
+      "save": "maps/reference-64.sav",
+      "semantic_contract": "maps/reference-64.world3d.json",
+      "width": 64,
+      "height": 64,
+      "map_x_bits": 6,
+      "map_y_bits": 6,
+      "seed": 10164,
+      "presentation": "classic",
+      "purpose": "Exact unit and adapter fixture"
+    },
+    {
+      "id": "gameplay-512",
+      "save": "maps/gameplay-512.sav",
+      "width": 512,
+      "height": 512,
+      "map_x_bits": 9,
+      "map_y_bits": 9,
+      "seed": 202512,
+      "presentation": "classic",
+      "purpose": "Representative gameplay and visual baseline"
+    },
+    {
+      "id": "stress-1024",
+      "save": "maps/stress-1024.sav",
+      "width": 1024,
+      "height": 1024,
+      "map_x_bits": 10,
+      "map_y_bits": 10,
+      "seed": 31024,
+      "presentation": "classic",
+      "purpose": "Streaming, memory and startup stress baseline"
+    }
+  ]
+}
+

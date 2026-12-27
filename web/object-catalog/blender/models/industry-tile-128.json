@@ -1,0 +1,9 @@
+{"parts":[
+ {"name":"yard","type":"box","lo":[0,0,0],"hi":[16,0.3,16],"fill":[20,15]},
+ {"name":"hall-foot","type":"box","lo":[0,0,1.5],"hi":[13.4,3.6,1.85],"free":true,"rear":[53,14],"fill":[53,14]},
+ {"name":"fence","type":"box","lo":[14.8,0,0],"hi":[15.6,5,5.4]},
+ {"name":"fence","type":"box","lo":[14.7,0,5.4],"hi":[15.7,6.3,6.4]},
+ {"name":"fence","type":"box","lo":[14.7,0,9],"hi":[15.7,6.3,10]},
+ {"name":"fence","type":"box","lo":[14.8,0,10],"hi":[15.6,5.4,14.4]},
+ {"name":"fence","type":"box","lo":[0,0,14.4],"hi":[15.6,5.4,15.2]}
+]}

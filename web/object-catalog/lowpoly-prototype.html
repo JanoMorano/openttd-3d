@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prototyp low-poly stylu · OpenTTD-3D</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.proto{max-width:1640px;margin:0 auto;padding:24px 20px 60px}
+.proto h1{margin:.2em 0 .1em}
+.proto .lead{max-width:70ch;color:#44433f}
+.row{margin:34px 0 0}
+.row h2{font-size:1.05rem;letter-spacing:.02em;margin:0 0 10px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair figure{margin:0;background:#eceae6;border:1px solid #d8d5cf;border-radius:10px;overflow:hidden}
+.pair canvas{display:block;width:100%;height:auto}
+.pair figcaption{padding:8px 12px;font-size:.82rem;color:#4a4842;border-top:1px solid #d8d5cf;background:#f4f2ee}
+#trees{display:block;width:100%;height:auto;border:1px solid #d8d5cf;border-radius:10px;background:#eceae6}
+#provenance{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:6px;font-size:.82rem}
+#provenance li{display:flex;align-items:center;gap:8px}
+.swatch{width:18px;height:18px;border-radius:4px;border:1px solid rgba(0,0,0,.25);flex:0 0 auto}
+.note{background:#fbf6e7;border:1px solid #e6dcbc;border-radius:8px;padding:10px 14px;max-width:80ch;font-size:.88rem}
+@media(max-width:900px){.pair{grid-template-columns:1fr}}
+</style>
+<header><a href="/" class="brand">OpenTTD<span> / 3D</span></a><a href="/">← Katalog</a></header>
+<main class="proto">
+<p class="eyebrow">PROTOTYP K ROZHODNUTÍ · NENÍ SOUČÁST KATALOGU</p>
+<h1>Low-poly styl vedle současných modelů</h1>
+<p class="lead">Vlevo je dnešní autorský model: skutečné pixely OpenGFX natažené na objem. Vpravo je stejný dům
+v navrhovaném stylu: jedna plochá barva na materiál, přesahy střech, pravidelný rastr oken, komíny a měkké stíny.
+Obě strany kreslí stejný renderer se stejným světlem, takže rozdíl dělá jen styl.</p>
+<p class="note">Barvy vpravo nejsou vymyšlené. Každá je medián skutečných pixelů připnutého OpenGFX 8.0
+pro danou roli, viz seznam dole. Přesto plochá barva podle platného kontraktu <strong>není</strong> texturové
+pokrytí, takže tento styl vyžaduje změnu dokumentu o texturách a jemnosti. Prototyp nic z toho nemění.</p>
+<p id="status" role="status">Načítám modely a vzorkuji barvy ze spritů…</p>
+<div id="rows"></div>
+<section class="row">
+<h2>Stromy · <span id="tree-count">0</span> trojúhelníků na celou skupinu</h2>
+<canvas id="trees" width="1600" height="470"></canvas>
+<p class="lead">Listnatý strom je ikosaedrová koruna na tenkém kmeni, jehličnan tři kužely. Barvy listí
+pocházejí ze spritů vzrostlých stromů 1628, 1642 a 1656, kmen ze spritu 1635.</p>
+</section>
+<section class="row">
+<h2>Původ barev</h2>
+<ul id="provenance"></ul>
+</section>
+</main>
+<script type="module" src="lowpoly-prototype.js"></script>
+</html>

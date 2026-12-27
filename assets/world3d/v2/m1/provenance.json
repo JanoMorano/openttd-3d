@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "pack_id": "m1",
+  "license": "GPL-2.0-only",
+  "source_path": "assets/world3d/v2/m1/menu.vox.json",
+  "source_sha256": "8f8b6f313cb7eec2776a92c924eb2ce1988a70e9fbb5bdf23ed7abb7d3b843e2",
+  "upstream": {
+    "repository": "https://github.com/OpenTTD/OpenGFX",
+    "version": "8.0",
+    "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+    "source_archive_sha256": "8dec4a30629464edc81c974f19d00c3c5b1943877d732414758c904634f76f46",
+    "source_archive_url": "https://codeload.github.com/OpenTTD/OpenGFX/tar.gz/e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+    "copyright": "Copyright (C) 2007-2016 by the OpenGFX team",
+    "notices": "Exact upstream README, credits, source mappings and GPLv2 text copied without changes."
+  },
+  "authoring": {
+    "date": "2026-10-18",
+    "authors": "New voxel volumes authored for OpenTTD-3D with Codex under the user's V2 instruction.",
+    "method": "Explicit hand-designed occupied cells; no sprite extrusion, sprite texture or billboard. Treat appearance adaptations as GPL-2.0-only.",
+    "palette": "New opaque sRGB selections visually referencing OpenGFX olive grass, leafy green, brown ground, blue shore water and cool-grey/gold GUI accents; not claimed to be exact sampled palette indices.",
+    "newgrf": "None adopted; no gameplay metadata modified."
+  },
+  "references": [
+    {
+      "path": "assets/world3d/v2/m1/reference/OpenGFX-LICENSE.txt",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "role": "license",
+      "upstream_path": "LICENSE",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/LICENSE"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/OpenGFX-README.md",
+      "sha256": "c3021f3fb1c9c0f5de501772d5fe099d4c483651f60ab253b2cb291b367de3d2",
+      "role": "credits",
+      "upstream_path": "README.md",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/README.md"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/OpenGFX-authoroverview.csv",
+      "sha256": "d912b345c5a772bc581b9999d8a68c4d2c8878c65e1028fb3ab3a66fdc1db924",
+      "role": "credits",
+      "upstream_path": "docs/authoroverview.csv",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/docs/authoroverview.csv"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/base-0674-gui.pnml",
+      "sha256": "fbbfeeb5817ce6061772da356ef38390d198c997297b5816e43dd6a6aa7ea8dc",
+      "role": "mapping",
+      "upstream_path": "sprites/base/base-0674-gui.pnml",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/sprites/base/base-0674-gui.pnml"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/base-1576-trees.pnml",
+      "sha256": "071a66c2c1023c3491f806084f4ada7df16fe0e22205e6f235f20fafe755a322",
+      "role": "mapping",
+      "upstream_path": "sprites/base/base-1576-trees.pnml",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/sprites/base/base-1576-trees.pnml"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/base-3924-terrain.pnml",
+      "sha256": "61ffe7ffdef8a34215f0e4797f15434d794564b1ca25fba6d2466d95f41879dd",
+      "role": "mapping",
+      "upstream_path": "sprites/base/base-3924-terrain.pnml",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/sprites/base/base-3924-terrain.pnml"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/base-4061-water.pnml",
+      "sha256": "f98bfae6034b83ec39dab099e8b6ee20045cced821db9bc71f258688d8194d07",
+      "role": "mapping",
+      "upstream_path": "sprites/base/base-4061-water.pnml",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/sprites/base/base-4061-water.pnml"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/grass-temperate.gimp.png",
+      "sha256": "f95feda5c6e53c6bc1bdbe6f085834a845a9ad003ed9f37f4668f87691865155",
+      "role": "artwork",
+      "upstream_path": "sprites/png/terrain/grass-temperate.gimp.png",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/sprites/png/terrain/grass-temperate.gimp.png"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/gui04.png",
+      "sha256": "113a1e1494a162155eb089fc6be2198a8748047e688467b590e6669c92605f9a",
+      "role": "artwork",
+      "upstream_path": "sprites/png/gui/gui04.png",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/sprites/png/gui/gui04.png"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/seashore_temperate.gimp.png",
+      "sha256": "ee1c957bf74b5edfc814baacb71a8e88f90530681d6698ac4cd69eb9dc20e882",
+      "role": "artwork",
+      "upstream_path": "sprites/png/terrain/waterfeatures/seashore_temperate.gimp.png",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/sprites/png/terrain/waterfeatures/seashore_temperate.gimp.png"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/tree_wide_01_leaf.gimp.png",
+      "sha256": "4f7dba0900152e8fc3389c03610928314188b34421cb99b81c0707e543a59518",
+      "role": "artwork",
+      "upstream_path": "sprites/png/trees/temperate/tree_wide_01_leaf.gimp.png",
+      "source_url": "https://github.com/OpenTTD/OpenGFX/blob/e68bd9b7cb60305aa98c687b6836e0e0b08e2847/sprites/png/trees/temperate/tree_wide_01_leaf.gimp.png"
+    }
+  ],
+  "models": [
+    {
+      "id": "menu_island",
+      "license": "GPL-2.0-only",
+      "reference_paths": [
+        "assets/world3d/v2/m1/reference/grass-temperate.gimp.png",
+        "assets/world3d/v2/m1/reference/seashore_temperate.gimp.png",
+        "assets/world3d/v2/m1/reference/base-3924-terrain.pnml",
+        "assets/world3d/v2/m1/reference/base-4061-water.pnml"
+      ],
+      "adaptation": "Tiered 15x4x9 grass/earth/rock island with a sloped green knoll and stepped blue-water shore; OpenGFX sprites3981-3999 and4061 supply appearance, not world state. Decorative menu sculpture, never a generated map."
+    },
+    {
+      "id": "menu_tree",
+      "license": "GPL-2.0-only",
+      "reference_paths": [
+        "assets/world3d/v2/m1/reference/tree_wide_01_leaf.gimp.png",
+        "assets/world3d/v2/m1/reference/base-1576-trees.pnml"
+      ],
+      "adaptation": "Five-cell-wide, seven-cell-high leafy crown with visible bark stem, multi-tier silhouette and lighter crown; reference sprite1576-1582, independent full-volume geometry visible from all sides."
+    },
+    {
+      "id": "panel",
+      "license": "GPL-2.0-only",
+      "reference_paths": [
+        "assets/world3d/v2/m1/reference/gui04.png",
+        "assets/world3d/v2/m1/reference/base-0674-gui.pnml"
+      ],
+      "adaptation": "New chamfered, fully closed volumetric control with cool-grey metallic faces, dark recesses and warm gold affordance details; OpenGFX GUI atlas supplies material/colour vocabulary, not a copied GUI framebuffer or exact original control silhouette."
+    },
+    {
+      "id": "button",
+      "license": "GPL-2.0-only",
+      "reference_paths": [
+        "assets/world3d/v2/m1/reference/gui04.png",
+        "assets/world3d/v2/m1/reference/base-0674-gui.pnml"
+      ],
+      "adaptation": "New chamfered, fully closed volumetric control with cool-grey metallic faces, dark recesses and warm gold affordance details; OpenGFX GUI atlas supplies material/colour vocabulary, not a copied GUI framebuffer or exact original control silhouette."
+    },
+    {
+      "id": "toggle",
+      "license": "GPL-2.0-only",
+      "reference_paths": [
+        "assets/world3d/v2/m1/reference/gui04.png",
+        "assets/world3d/v2/m1/reference/base-0674-gui.pnml"
+      ],
+      "adaptation": "New chamfered, fully closed volumetric control with cool-grey metallic faces, dark recesses and warm gold affordance details; OpenGFX GUI atlas supplies material/colour vocabulary, not a copied GUI framebuffer or exact original control silhouette."
+    },
+    {
+      "id": "slider_rail",
+      "license": "GPL-2.0-only",
+      "reference_paths": [
+        "assets/world3d/v2/m1/reference/gui04.png",
+        "assets/world3d/v2/m1/reference/base-0674-gui.pnml"
+      ],
+      "adaptation": "New chamfered, fully closed volumetric control with cool-grey metallic faces, dark recesses and warm gold affordance details; OpenGFX GUI atlas supplies material/colour vocabulary, not a copied GUI framebuffer or exact original control silhouette."
+    },
+    {
+      "id": "slider_thumb",
+      "license": "GPL-2.0-only",
+      "reference_paths": [
+        "assets/world3d/v2/m1/reference/gui04.png",
+        "assets/world3d/v2/m1/reference/base-0674-gui.pnml"
+      ],
+      "adaptation": "New chamfered, fully closed volumetric control with cool-grey metallic faces, dark recesses and warm gold affordance details; OpenGFX GUI atlas supplies material/colour vocabulary, not a copied GUI framebuffer or exact original control silhouette."
+    },
+    {
+      "id": "back_arrow",
+      "license": "GPL-2.0-only",
+      "reference_paths": [
+        "assets/world3d/v2/m1/reference/gui04.png",
+        "assets/world3d/v2/m1/reference/base-0674-gui.pnml"
+      ],
+      "adaptation": "New chamfered, fully closed volumetric control with cool-grey metallic faces, dark recesses and warm gold affordance details; OpenGFX GUI atlas supplies material/colour vocabulary, not a copied GUI framebuffer or exact original control silhouette."
+    }
+  ]
+}

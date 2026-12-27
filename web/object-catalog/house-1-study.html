@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="cs" data-study-base="/proposal-data/house-1/">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OFFICE BLOCK 1 · ruční 3D návrh</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="house-0-study.css">
+<header><a href="/" class="brand">OpenTTD<span> / 3D</span></a><a href="/house-0-study.html">← Předchozí model</a><a href="/">Zpět do katalogu</a></header>
+<main class="study">
+  <p class="eyebrow">HOUSE 1 · RUČNÍ STUDIE K POSOUZENÍ</p><h1>OFFICE BLOCK 1</h1>
+  <p class="lead">Vysoký světlý blok a nižší cihlové křídlo. Původní prostorový tvar nyní doplňuje kresba zdiva, omítky, skla a krytiny ze skutečných OpenGFX 8.0 pixelů, s jednotnou hustotou UV.</p>
+  <p class="study-note">Ruční prostorový návrh podle původních spritů, ve stylu house-0. Osm a čtyři podlaží, hloubka, střešní členění a skryté strany jsou autorská interpretace k posouzení. Herní model ani simulace se nemění.</p>
+  <p><a href="/segment-editor.html?id=house-1">Segmenty 1–4 · sestavit zadní stranu</a></p>
+  <section class="references"><div class="section-title"><h2>Předlohy</h2><span>Skutečné sprites · OpenGFX 8.0</span></div><div id="references"></div></section>
+  <section class="phases"><div class="section-title"><h2>Průběh stavby</h2><span>Stejná kamera, půdorys i měřítko všech fází</span></div><div class="study-controls"><label>Pořadí <select id="sequence"><option value="native">Původní OpenGFX · stavy 0–3</option><option value="proposal">Návrh · fáze 0–4</option></select></label><label><input id="show-texture" type="checkbox" checked> Zobrazit UV texturu</label></div><div id="phases"></div></section>
+  <p id="study-status" role="status">Načítám referenční pixely…</p>
+  <section class="phase-detail"><div class="section-title"><div><p class="eyebrow" id="phase-number"></p><h2 id="phase-name"></h2></div><span class="badge">Návrh · čeká na hodnocení</span></div><p id="phase-description"></p><p id="phase-reference" class="caption"></p><div id="study-views" class="views"></div></section>
+  <p class="export-links">Export vybraného stavu: <a id="mesh-download" download>OBJ s UV</a> · <a href="/proposal-data/house-1/house-1.mtl" download>MTL</a> · <a href="/proposal-data/house-1/atlas.png" download>atlas PNG</a> · <a href="/proposal-data/house-1/manifest.json" download>manifest</a></p>
+  <details class="study-provenance"><summary>Atlas, původ a návrhové předpoklady</summary><p>Původní stavy: 1426 → 1427 → 1428 → 1428; poslední mění podklad na 1429. Pět návrhových fází obsahuje doplněné mezikroky 1 a 3. Nižší křídlo je už vyzděné ve fázi vysokého skeletu, jako v předloze 1427.</p><p>Sloupy, římsy, zapuštěná skla a oba střešní objemy jsou skutečná geometrie; stavební otvory zůstávají otevřené. Šikmé střechy jsou zjednodušené na široké voxelové stupně. Zadní fasády opakují materiály předních stran, jejich původní kresba neexistuje.</p><p>UV vrstva používá větší materiálové výřezy opakované při 40 zdrojových texelech na jednotku modelu. Textura se už nenatahuje ze 2 × 2 pixelů přes celý sloup. Okenní, průhledné a cizí materiály ve výřezech jsou nahrazené nejbližším vhodným původním pixelem ze stejného výřezu; každé umístění má souřadnice zdroje v manifestu. Nevznikají nové barvy ani kopie celého spritu na kartě. Atlas je zvětšený 8× nejbližším sousedem, bez nové obrazové informace. Jde o statickou RGBA studii bez paletových animací a bez integrace do OGRE.</p><p id="source-proof"></p><img id="atlas-image" alt="Atlas skutečných OpenGFX pixelů a materiálových UV ploch zvětšených 8×"></details>
+</main>
+<dialog><button class="close" aria-label="Zavřít zvětšený náhled">Zavřít ×</button><div id="enlarged"></div></dialog>
+<script type="module" src="house-0-study.js"></script>
+</html>

@@ -1,0 +1,16 @@
+{"parts":[
+ {"name":"roof","type":"lean","lo":[4.4,10.833,8.4],"hi":[17.8,12.133,9.033],"side":"z0","ridge":12.8,"rear":[9,5],"free":true},
+ {"name":"roof","type":"lean","lo":[4.4,10.167,9.033],"hi":[17.8,11.467,9.667],"side":"z0","ridge":12.133,"rear":[9,5],"free":true},
+ {"name":"roof","type":"lean","lo":[4.4,9.5,9.667],"hi":[17.8,10.8,10.3],"side":"z0","ridge":11.467,"rear":[9,5],"free":true},
+ {"name":"roof","type":"lean","lo":[4.4,8.833,10.3],"hi":[17.8,10.133,10.933],"side":"z0","ridge":10.8,"rear":[9,5],"free":true},
+ {"name":"roof","type":"lean","lo":[4.4,8.167,10.933],"hi":[17.8,9.467,11.567],"side":"z0","ridge":10.133,"rear":[9,5],"free":true},
+ {"name":"roof","type":"lean","lo":[4.4,7.5,11.567],"hi":[17.8,8.8,12.2],"side":"z0","ridge":9.467,"rear":[9,5],"free":true},
+ {"name":"deck","type":"box","lo":[3.7,5,12.2],"hi":[17.8,7.5,15.6],"free":true},
+ {"name":"post","type":"box","lo":[4.68,0,15.030000000000001],"hi":[5.220000000000001,5,15.57],"free":true},
+ {"name":"post","type":"box","lo":[10.73,0,15.030000000000001],"hi":[11.27,5,15.57],"free":true},
+ {"name":"post","type":"box","lo":[15.73,0,15.030000000000001],"hi":[16.27,5,15.57],"free":true},
+ {"name":"post","type":"box","lo":[17.23,0,11.73],"hi":[17.77,5.1,12.27],"free":true},
+ {"name":"post","type":"box","lo":[17.13,0,8.63],"hi":[17.669999999999998,10.9,9.17],"free":true},
+ {"name":"post","type":"box","lo":[10.73,0,8.63],"hi":[11.27,10.9,9.17],"free":true},
+ {"name":"post","type":"box","lo":[4.68,0,8.63],"hi":[5.220000000000001,10.9,9.17],"free":true}
+]}

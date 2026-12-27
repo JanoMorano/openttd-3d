@@ -1,0 +1,298 @@
+add_test_files(
+    alternating_iterator.cpp
+    bitmath_func.cpp
+    enum_over_optimisation.cpp
+    flatset_type.cpp
+    history_func.cpp
+    landscape_partial_pixel_z.cpp
+    math_func.cpp
+    mock_environment.h
+    mock_fontcache.h
+    mock_spritecache.cpp
+    mock_spritecache.h
+    string_builder.cpp
+    string_consumer.cpp
+    string_inplace.cpp
+    string_func.cpp
+    test_main.cpp
+    test_network_crypto.cpp
+    test_script_admin.cpp
+    test_window_desc.cpp
+    tilearea.cpp
+    utf8.cpp
+    world3d_diagnostics.cpp
+)
+
+add_test_files(
+    fileio_cocoa.cpp
+    CONDITION APPLE
+)
+
+add_test_files(
+    world3d.cpp
+    world3d_mesh_descriptor.cpp
+    world3d_material_descriptor.cpp
+    world3d_render_transform.cpp
+    world3d_instance_batch_key.cpp
+    world3d_mesh_resources.cpp
+    world3d_material_resources.cpp
+    world3d_texture_resources.cpp
+    world3d_indexed_palette.cpp
+    world3d_native_part_palette.cpp
+    world3d_indexed_coverage.cpp
+    world3d_texture_bridge.cpp
+    world3d_instance_resources.cpp
+    world3d_object_resources.cpp
+    world3d_scene_registry.cpp
+    world3d_render_order.cpp
+    world3d_diagnostic_proxy.cpp
+    world3d_diagnostic_collector.cpp
+    world3d_work_queue.cpp
+    world3d_upload_scheduler.cpp
+    world3d_resource_retirement.cpp
+    world3d_scene_dump.cpp
+    world3d_semantic_ids.cpp
+    world3d_chunk_coordinates.cpp
+    world3d_chunk_visibility.cpp
+    world3d_predictive_streaming.cpp
+    world3d_cpu_chunk_cache.cpp
+    world3d_gpu_chunk_record.cpp
+    world3d_terrain_vertex.cpp
+    world3d_terrain_mesher.cpp
+    world3d_terrain_skirts.cpp
+    world3d_terrain_normals.cpp
+    world3d_terrain_material.cpp
+    world3d_terrain_uv.cpp
+    world3d_terrain_build.cpp
+    world3d_terrain_build_priority.cpp
+    world3d_terrain_chunk_presentation.cpp
+    world3d_terrain_semantics.cpp
+    world3d_terrain_topology.cpp
+    world3d_terrain_golden.cpp
+    world3d_terrain_benchmark.cpp
+    world3d_landscape_fixture.cpp
+    world3d_vs1_preview.cpp
+    world3d_landscape_chunk_input.cpp
+    world3d_water_proxy.cpp
+    world3d_road_proxy.cpp
+    world3d_tree_proxy.cpp
+    world3d_coverage_batches.cpp
+    world3d_landscape_scene.cpp
+    world3d_landscape_updates.cpp
+    world3d_pick_result.cpp
+    world3d_terrain_picker.cpp
+    world3d_terrain_inspection.cpp
+    world3d_inspection_proxy_scene.cpp
+    world3d_object_inspection.cpp
+    world3d_vehicle_inspection.cpp
+    world3d_selection_focus.cpp
+    world3d_pick_visibility.cpp
+    world3d_inspection_tooltip.cpp
+    world3d_selection_navigation.cpp
+    world3d_pick_properties.cpp
+    world3d_landscape_highlight.cpp
+    world3d_inspection_input.cpp
+    world3d_inspection_smoke.cpp
+    world3d_tool_state.cpp
+    world3d_v2_session.cpp
+    world3d_v2_generation_adapter.cpp
+    world3d_v2_original_ui.cpp
+    world3d_v2_generation_parity.cpp
+    world3d_v2_newgame_parity.cpp
+    world3d_v2_town_art.cpp
+    world3d_v2_catalog_art.cpp
+    world3d_geometry_detail_models.cpp
+    world3d_lowpoly_preview.cpp
+    world3d_geometry_detail_settings.cpp
+    world3d_geometry_detail_menu.cpp
+    world3d_picture_quality.cpp
+    toolbar_type_dropdown.cpp
+    world3d_generation_timing.cpp
+    world3d_generation_ready.cpp
+    world3d_generation_readiness.cpp
+    world3d_ready_to_play_timing.cpp
+    world3d_object_teardown_timing.cpp
+    world3d_scenery_allocation_timing.cpp
+    world3d_scenery_visibility.cpp
+    world3d_object_visibility.cpp
+    world3d_authored_terrain_lookup.cpp
+    world3d_authored_visibility.cpp
+    world3d_industry_visibility.cpp
+    world3d_generation_draw_pacing.cpp
+    world3d_geometry_detail_scene.cpp
+    world3d_v2_industry_art.cpp
+    world3d_v2_object_art.cpp
+    world3d_v2_scenery.cpp
+    world3d_v2_scenery_capacity.cpp
+    world3d_v2_m2.cpp
+    world3d_v2_generation_cancel.cpp
+    world3d_v2_world_publication.cpp
+    world3d_v2_terrain.cpp
+    world3d_native_grass_source.cpp
+    world3d_grass_terrain_parts.cpp
+    world3d_grass_landscape_scene.cpp
+    world3d_v2_water.cpp
+    world3d_v2_vegetation.cpp
+    world3d_v2_camera.cpp
+    world3d_v2_m1_roads.cpp
+    world3d_v2_road_coverage.cpp
+    world3d_v2_road_mesh.cpp
+    world3d_v2_road_commands.cpp
+    world3d_v2_road_toolbar.cpp
+    world3d_v2_road_updates.cpp
+    world3d_v2_rail_mesh.cpp
+    world3d_v2_rail_commands.cpp
+    world3d_v2_rail_preview.cpp
+    world3d_v2_rail_facilities.cpp
+    world3d_v2_road_facilities.cpp
+    world3d_v2_water_air_facilities.cpp
+    world3d_v2_facility_commands.cpp
+    world3d_v2_facility_selector.cpp
+    world3d_v2_signals.cpp
+    world3d_v2_bridges.cpp
+    world3d_v2_multilevel.cpp
+    world3d_v2_bridge_commands.cpp
+    world3d_v2_journey_probe.cpp
+    world3d_v2_m1_visual.cpp
+    world3d_v2_m1_lifecycle.cpp
+    world3d_v2_m1_recovery.cpp
+    world3d_v2_render_guard.cpp
+    world3d_v2_frontend_boot.cpp
+    world3d_v2_lifecycle.cpp
+    world3d_v2_launch_profile.cpp
+    world3d_v2_ui_scene.cpp
+    world3d_v2_ui_input.cpp
+    world3d_v2_world_input.cpp
+    world3d_v2_selection.cpp
+    world3d_v2_hover.cpp
+    world3d_v2_land_info.cpp
+    world3d_v2_facility_info.cpp
+    world3d_v2_facility_lifecycle.cpp
+    world3d_v2_structure_info.cpp
+    world3d_v2_construction_commands.cpp
+    world3d_v2_placement.cpp
+    world3d_v2_construction_preview.cpp
+    world3d_v2_terraform.cpp
+    world3d_v2_nature_tools.cpp
+    world3d_v2_landscape_toolbar.cpp
+    world3d_v2_menu.cpp
+    world3d_v2_menu_integration.cpp
+    world3d_v2_generation_form.cpp
+    world3d_v2_settings.cpp
+    world3d_v2_text_mesh.cpp
+    world3d_static_pick_index.cpp
+    world3d_dynamic_pick_index.cpp
+    world3d_pick_composition.cpp
+    world3d_pick_benchmark.cpp
+    world3d_hover_controller.cpp
+    world3d_hover_highlight.cpp
+    world3d_selection_controller.cpp
+    world3d_math_types.cpp
+    world3d_snapshot_keys.cpp
+    world3d_snapshot_schema.cpp
+    world3d_snapshot_conversion.cpp
+    world3d_world_source.cpp
+    world3d_openttd_world_source.cpp
+    world3d_dirty_event.cpp
+    world3d_tile_dirty_events.cpp
+    world3d_entity_dirty_events.cpp
+    world3d_presentation_events.cpp
+    world3d_snapshot_builder.cpp
+    world3d_snapshot_exchange.cpp
+    world3d_snapshot_timing.cpp
+    world3d_snapshot_interpolation.cpp
+    world3d_snapshot_hash.cpp
+    world3d_missing_dirty_verifier.cpp
+    world3d_snapshot_metrics.cpp
+    world3d_snapshot_tiles.cpp
+    world3d_snapshot_entities.cpp
+    world3d_snapshot_stress.cpp
+    world3d_transform.cpp
+    world3d_rebase.cpp
+    world3d_camera_state.cpp
+    world3d_camera_matrices.cpp
+    world3d_screen_ray.cpp
+    world3d_camera_pan.cpp
+    world3d_camera_zoom.cpp
+    world3d_camera_rotate.cpp
+    world3d_camera_keyboard.cpp
+    world3d_camera_animator.cpp
+    world3d_camera_navigation.cpp
+    world3d_camera_limits.cpp
+    world3d_camera_bookmarks.cpp
+    world3d_camera_modes.cpp
+    world3d_camera_properties.cpp
+    world3d_backend_capabilities.cpp
+    world3d_backend_capture_compatibility.cpp
+    world3d_backend_capture_menu.cpp
+    world3d_backend_capture_controller.cpp
+    world3d_backend_composite_metrics.cpp
+    world3d_backend_coordinates.cpp
+    world3d_backend_cursor_overlay.cpp
+    world3d_backend_facade.cpp
+    world3d_backend_factory.cpp
+    world3d_backend_frame_plan.cpp
+    world3d_backend_gui_composite.cpp
+    world3d_backend_handles.cpp
+    world3d_backend_keyboard_router.cpp
+    world3d_backend_lifecycle_events.cpp
+    world3d_backend_matrix.cpp
+    world3d_backend_messages.cpp
+    world3d_backend_metrics.cpp
+    world3d_backend_mode.cpp
+    world3d_backend_null.cpp
+    world3d_backend_ogre_shell.cpp
+    world3d_backend_pointer_router.cpp
+    world3d_backend_presentation.cpp
+    world3d_backend_resize.cpp
+    world3d_backend_overlay_buffer.cpp
+    world3d_backend_overlay_uploader.cpp
+    world3d_backend_recovery_ui.cpp
+    world3d_backend_result.cpp
+    world3d_backend_thread_guard.cpp
+    world3d_backend_transient_overlay.cpp
+    world3d_backend_viewport_hole.cpp
+    world3d_backend_screenshot.cpp
+    world3d_backend_surface_config.cpp
+    world3d_gui_composition_golden.cpp
+    world3d_palette_animation.cpp
+    world3d_palette_fixture.h
+    world3d_palette_overlay.cpp
+    world3d_resource_locator.cpp
+    world3d_viewport_eligibility.cpp
+    CONDITION WITH_WORLD3D AND NOT OPTION_DEDICATED
+)
+
+# W05-003's pixel test composes through the real matte observer, which only
+# exists with the engine: without it the file compiles and fails to link.
+add_test_files(
+    world3d_cocoa_surface.cpp
+    world3d_viewport_transparency.cpp
+    CONDITION WITH_WORLD3D AND WITH_WORLD3D_ENGINE AND NOT OPTION_DEDICATED AND APPLE
+)
+
+add_test_files(
+    world3d_opengl.cpp
+    CONDITION WITH_WORLD3D AND WITH_WORLD3D_LEGACY_GL AND NOT OPTION_DEDICATED AND APPLE AND OPENGL_FOUND
+)
+
+add_test_files(
+    world3d_camera_desktop.cpp
+    world3d_gui_frame_capture.cpp
+    world3d_native_palette_fanout.mm
+    world3d_graphics_slider_regression.cpp
+    world3d_opengfx_atlas.cpp
+    world3d_v2_base_textured_art.cpp
+    world3d_v2_title_world.cpp
+    world3d_grass_terrain_capacity.cpp
+    world3d_native_grass_pixels.cpp
+    world3d_object_catalog.cpp
+    world3d_production_cycle_probe.cpp
+    world3d_lifecycle_focus_probe.cpp
+    CONDITION APPLE AND WITH_WORLD3D_ENGINE
+)
+
+if(APPLE AND WITH_WORLD3D_ENGINE)
+    set_source_files_properties("${CMAKE_SOURCE_DIR}/src/tests/world3d_opengfx_atlas.cpp" TARGET_DIRECTORY openttd_test PROPERTIES COMPILE_DEFINITIONS "WORLD3D_OPENGFX_ATLAS_TEST_DIR=\"${CMAKE_SOURCE_DIR}/assets/world3d/v2/textures\"")
+    set_source_files_properties("${CMAKE_SOURCE_DIR}/src/tests/world3d_v2_base_textured_art.cpp" TARGET_DIRECTORY openttd_test PROPERTIES COMPILE_DEFINITIONS "WORLD3D_BASE_TEXTURED_ART_DIR=\"${CMAKE_SOURCE_DIR}/assets/world3d/v2/textures\"")
+endif()

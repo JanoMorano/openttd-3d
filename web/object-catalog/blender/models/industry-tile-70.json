@@ -1,0 +1,4 @@
+{"parts":[
+ {"name":"yard","type":"box","lo":[0,0,0],"hi":[16,0.3,16],"lock":true},
+ {"name":"shed","type":"lean","lo":[-0.4,0,4.5],"hi":[2.5,7.5,12.4],"side":"x0","ridge":10.5,"free":true}
+]}

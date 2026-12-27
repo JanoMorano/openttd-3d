@@ -1,0 +1,4821 @@
+{
+  "format": 1,
+  "license": "GPL-2.0-only",
+  "reference": "OpenGFX 8.0 ogfx1_base.grf; one draft per unique finished town sprite",
+  "authoring": "Automatic first drafts: footprint, height and eaves measured from the sprite and its native offset, shaped as a block under a hipped roof. Not authored, not reviewed.",
+  "review_status": "draft",
+  "models": {
+    "house-0": {
+      "name": "tall office block 1 · block-and-roof",
+      "measured": {
+        "sprite": 1423,
+        "width": 65,
+        "height": 76,
+        "offset": [
+          -32,
+          -45
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 44,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1423,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 25],
+            ["hip", -1.1, -1.1, 25, 17.2, 17.2, 19, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1423,
+          "ground_sprite": 1424,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 25],
+            ["hip", -1.1, -1.1, 25, 17.2, 17.2, 19, 2]
+          ]
+        }
+      ]
+    },
+    "house-1": {
+      "name": "office block 1 · block-and-roof",
+      "measured": {
+        "sprite": 1425,
+        "width": 65,
+        "height": 71,
+        "offset": [
+          -31,
+          -40
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 39,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1425,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 16],
+            ["hip", -1.35, -0.85, 16, 17.2, 17.2, 23, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1425,
+          "ground_sprite": 1424,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 16],
+            ["hip", -1.35, -0.85, 16, 17.2, 17.2, 23, 2]
+          ]
+        }
+      ]
+    },
+    "house-4": {
+      "name": "large office block 1 · block-and-roof",
+      "measured": {
+        "sprite": 1428,
+        "width": 66,
+        "height": 87,
+        "offset": [
+          -32,
+          -56
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 55,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1428,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 13],
+            ["hip", -1.1, -1.1, 13, 17.2, 17.2, 42, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1428,
+          "ground_sprite": 1429,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 13],
+            ["hip", -1.1, -1.1, 13, 17.2, 17.2, 42, 2]
+          ]
+        }
+      ]
+    },
+    "house-8": {
+      "name": "hotel 1 · block-and-roof",
+      "measured": {
+        "sprite": 1432,
+        "width": 35,
+        "height": 37,
+        "offset": [
+          -18,
+          -15
+        ],
+        "footprint": 8.75,
+        "origin": [
+          2.38,
+          2.13
+        ],
+        "world_height": 19.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1432,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 2.38, 2.13, 0, 8.75, 8.75, 8.5],
+            ["hip", 1.78, 1.53, 8.5, 9.95, 9.95, 11, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1432,
+          "ground_sprite": 1433,
+          "parts": [
+            ["box", 2.38, 2.13, 0, 8.75, 8.75, 8.5],
+            ["hip", 1.78, 1.53, 8.5, 9.95, 9.95, 11, 2]
+          ]
+        }
+      ]
+    },
+    "house-12": {
+      "name": "park 1 · block-and-roof",
+      "measured": {
+        "sprite": 1436,
+        "width": 38,
+        "height": 38,
+        "offset": [
+          -19,
+          -14
+        ],
+        "footprint": 9.5,
+        "origin": [
+          2.5,
+          2.5
+        ],
+        "world_height": 19,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1436,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 2.5, 2.5, 0, 9.5, 9.5, 1],
+            ["hip", 1.9, 1.9, 1, 10.7, 10.7, 18, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1436,
+          "ground_sprite": 1437,
+          "parts": [
+            ["box", 2.5, 2.5, 0, 9.5, 9.5, 1],
+            ["hip", 1.9, 1.9, 1, 10.7, 10.7, 18, 2]
+          ]
+        }
+      ]
+    },
+    "house-16": {
+      "name": "shops and offices 1 · block-and-roof",
+      "measured": {
+        "sprite": 1442,
+        "width": 60,
+        "height": 77,
+        "offset": [
+          -30,
+          -48
+        ],
+        "footprint": 15,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 47,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1442,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15, 15, 33],
+            ["hip", -1.1, -1.1, 33, 16.2, 16.2, 14, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1442,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15, 15, 33],
+            ["hip", -1.1, -1.1, 33, 16.2, 16.2, 14, 2]
+          ]
+        }
+      ]
+    },
+    "house-20": {
+      "name": "stadium 1 · block-and-roof",
+      "measured": {
+        "sprite": 4569,
+        "width": 60,
+        "height": 77,
+        "offset": [
+          -30,
+          -48
+        ],
+        "footprint": 15,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 47,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4569,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15, 15, 33],
+            ["hip", -1.1, -1.1, 33, 16.2, 16.2, 14, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4569,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15, 15, 33],
+            ["hip", -1.1, -1.1, 33, 16.2, 16.2, 14, 2]
+          ]
+        }
+      ]
+    },
+    "house-24": {
+      "name": "old houses 1 · block-and-roof",
+      "measured": {
+        "sprite": 1446,
+        "width": 26,
+        "height": 29,
+        "offset": [
+          -14,
+          -5
+        ],
+        "footprint": 6.5,
+        "origin": [
+          5.75,
+          5.25
+        ],
+        "world_height": 16,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1446,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 5.75, 5.25, 0, 6.5, 6.5, 3],
+            ["hip", 5.15, 4.65, 3, 7.7, 7.7, 13, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1446,
+          "ground_sprite": 1447,
+          "parts": [
+            ["box", 5.75, 5.25, 0, 6.5, 6.5, 3],
+            ["hip", 5.15, 4.65, 3, 7.7, 7.7, 13, 2]
+          ]
+        }
+      ]
+    },
+    "house-26": {
+      "name": "houses 1 · low",
+      "measured": {
+        "sprite": 1506,
+        "width": 38,
+        "height": 24,
+        "offset": [
+          -16,
+          -1
+        ],
+        "footprint": 9.5,
+        "origin": [
+          1.25,
+          2.75
+        ],
+        "world_height": 5,
+        "template": "low"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1506,
+          "ground_sprite": 1505,
+          "parts": [
+            ["box", 1.25, 2.75, 0, 9.5, 9.5, 5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1506,
+          "ground_sprite": 1505,
+          "parts": [
+            ["box", 1.25, 2.75, 0, 9.5, 9.5, 5]
+          ]
+        }
+      ]
+    },
+    "house-28": {
+      "name": "tall office block 2 · block-and-roof",
+      "measured": {
+        "sprite": 1450,
+        "width": 58,
+        "height": 74,
+        "offset": [
+          -25,
+          -43
+        ],
+        "footprint": 14.5,
+        "origin": [
+          0,
+          2
+        ],
+        "world_height": 45,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1450,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 2, 0, 14.5, 14.5, 27],
+            ["hip", -0.6, 1.4, 27, 15.7, 15.7, 18, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1450,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", 0, 2, 0, 14.5, 14.5, 27],
+            ["hip", -0.6, 1.4, 27, 15.7, 15.7, 18, 2]
+          ]
+        }
+      ]
+    },
+    "house-32": {
+      "name": "stadium 2 · block-and-roof",
+      "measured": {
+        "sprite": 1453,
+        "width": 62,
+        "height": 71,
+        "offset": [
+          -31,
+          -43
+        ],
+        "footprint": 15.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 40,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1453,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1, 0, 15.5, 15.5, 1],
+            ["hip", -1.6, -1.6, 1, 16.7, 16.7, 39, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1453,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -1, -1, 0, 15.5, 15.5, 1],
+            ["hip", -1.6, -1.6, 1, 16.7, 16.7, 39, 2]
+          ]
+        }
+      ]
+    },
+    "house-36": {
+      "name": "offices 1 · block-and-roof",
+      "measured": {
+        "sprite": 1454,
+        "width": 19,
+        "height": 23,
+        "offset": [
+          -7,
+          -13
+        ],
+        "footprint": 4.75,
+        "origin": [
+          -0.38,
+          0.88
+        ],
+        "world_height": 13.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1454,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.38, 0.88, 0, 4.75, 4.75, 1],
+            ["hip", -0.98, 0.28, 1, 5.95, 5.95, 12.5, 1.1875]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1454,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.38, 0.88, 0, 4.75, 4.75, 1],
+            ["hip", -0.98, 0.28, 1, 5.95, 5.95, 12.5, 1.1875]
+          ]
+        }
+      ]
+    },
+    "house-40": {
+      "name": "shopping mall 1 · block-and-roof",
+      "measured": {
+        "sprite": 1455,
+        "width": 30,
+        "height": 32,
+        "offset": [
+          -15,
+          -15
+        ],
+        "footprint": 7.5,
+        "origin": [
+          1,
+          1
+        ],
+        "world_height": 17,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1455,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", 1, 1, 0, 7.5, 7.5, 1],
+            ["hip", 0.4, 0.4, 1, 8.7, 8.7, 16, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1455,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", 1, 1, 0, 7.5, 7.5, 1],
+            ["hip", 0.4, 0.4, 1, 8.7, 8.7, 16, 2]
+          ]
+        }
+      ]
+    },
+    "house-44": {
+      "name": "flats 1 · block-and-roof",
+      "measured": {
+        "sprite": 1456,
+        "width": 64,
+        "height": 79,
+        "offset": [
+          -31,
+          -48
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 47,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1456,
+          "ground_sprite": 3981,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 46, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1456,
+          "ground_sprite": 3981,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 46, 2]
+          ]
+        }
+      ]
+    },
+    "house-48": {
+      "name": "houses 2 · block-and-roof",
+      "measured": {
+        "sprite": 1457,
+        "width": 64,
+        "height": 64,
+        "offset": [
+          -31,
+          -33
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 32,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1457,
+          "ground_sprite": 3981,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 31, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1457,
+          "ground_sprite": 3981,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 31, 2]
+          ]
+        }
+      ]
+    },
+    "house-52": {
+      "name": "tall office block 1 · block-and-roof",
+      "measured": {
+        "sprite": 1460,
+        "width": 52,
+        "height": 61,
+        "offset": [
+          -25,
+          -33
+        ],
+        "footprint": 13,
+        "origin": [
+          0.75,
+          1.25
+        ],
+        "world_height": 35,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1460,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 13, 13, 23],
+            ["hip", 0.15, 0.65, 23, 14.2, 14.2, 12, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1460,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 13, 13, 23],
+            ["hip", 0.15, 0.65, 23, 14.2, 14.2, 12, 2]
+          ]
+        }
+      ]
+    },
+    "house-56": {
+      "name": "houses 2 · block-and-roof",
+      "measured": {
+        "sprite": 1463,
+        "width": 64,
+        "height": 68,
+        "offset": [
+          -35,
+          -41
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 36,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1463,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1, 0, 16, 16, 17],
+            ["hip", -1.6, -1.6, 17, 17.2, 17.2, 19, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1463,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -1, -1, 0, 16, 16, 17],
+            ["hip", -1.6, -1.6, 17, 17.2, 17.2, 19, 2]
+          ]
+        }
+      ]
+    },
+    "house-60": {
+      "name": "church 1 · block-and-roof",
+      "measured": {
+        "sprite": 1466,
+        "width": 66,
+        "height": 68,
+        "offset": [
+          -28,
+          -41
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 36,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1466,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1, 0, 16, 16, 6],
+            ["hip", -1.6, -1.6, 6, 17.2, 17.2, 30, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1466,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -1, -1, 0, 16, 16, 6],
+            ["hip", -1.6, -1.6, 6, 17.2, 17.2, 30, 2]
+          ]
+        }
+      ]
+    },
+    "house-64": {
+      "name": "shops and offices 1 · block-and-roof",
+      "measured": {
+        "sprite": 1469,
+        "width": 66,
+        "height": 79,
+        "offset": [
+          -28,
+          -50
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -0.5
+        ],
+        "world_height": 47,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1469,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -0.5, 0, 16, 16, 1],
+            ["hip", -1.6, -1.1, 1, 17.2, 17.2, 46, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1469,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -1, -0.5, 0, 16, 16, 1],
+            ["hip", -1.6, -1.1, 1, 17.2, 17.2, 46, 2]
+          ]
+        }
+      ]
+    },
+    "house-68": {
+      "name": "hotel 1 · block-and-roof",
+      "measured": {
+        "sprite": 1472,
+        "width": 54,
+        "height": 115,
+        "offset": [
+          -25,
+          -88
+        ],
+        "footprint": 13.5,
+        "origin": [
+          -0.5,
+          0.5
+        ],
+        "world_height": 88,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1472,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, 0.5, 0, 13.5, 13.5, 6],
+            ["hip", -1.1, -0.1, 6, 14.7, 14.7, 82, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1472,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.5, 0.5, 0, 13.5, 13.5, 6],
+            ["hip", -1.1, -0.1, 6, 14.7, 14.7, 82, 2]
+          ]
+        }
+      ]
+    },
+    "house-72": {
+      "name": "tall office block 1 · block-and-roof",
+      "measured": {
+        "sprite": 1475,
+        "width": 48,
+        "height": 44,
+        "offset": [
+          -23,
+          -20
+        ],
+        "footprint": 12,
+        "origin": [
+          -0.25,
+          0.25
+        ],
+        "world_height": 20,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1475,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.25, 0.25, 0, 12, 12, 7],
+            ["hip", -0.85, -0.35, 7, 13.2, 13.2, 13, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1475,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.25, 0.25, 0, 12, 12, 7],
+            ["hip", -0.85, -0.35, 7, 13.2, 13.2, 13, 2]
+          ]
+        }
+      ]
+    },
+    "house-76": {
+      "name": "tall office block 1 · block-and-roof",
+      "measured": {
+        "sprite": 1478,
+        "width": 65,
+        "height": 76,
+        "offset": [
+          -28,
+          -47
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -0.5
+        ],
+        "world_height": 44,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1478,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -0.5, 0, 16, 16, 14],
+            ["hip", -1.6, -1.1, 14, 17.2, 17.2, 30, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1478,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -1, -0.5, 0, 16, 16, 14],
+            ["hip", -1.6, -1.1, 14, 17.2, 17.2, 30, 2]
+          ]
+        }
+      ]
+    },
+    "house-80": {
+      "name": "houses 2 · slab",
+      "measured": {
+        "sprite": 1483,
+        "width": 64,
+        "height": 23,
+        "offset": [
+          -31,
+          -2
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": -9,
+        "template": "slab"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1483,
+          "ground_sprite": 1479,
+          "parts": [
+            ["box", -1, -1, 0, 16, 16, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1483,
+          "ground_sprite": 1479,
+          "parts": [
+            ["box", -1, -1, 0, 16, 16, 1]
+          ]
+        }
+      ]
+    },
+    "house-84": {
+      "name": "houses 2 · block-and-roof",
+      "measured": {
+        "sprite": 1484,
+        "width": 38,
+        "height": 40,
+        "offset": [
+          -17,
+          -9
+        ],
+        "footprint": 9.5,
+        "origin": [
+          5.5,
+          6.5
+        ],
+        "world_height": 21,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1484,
+          "ground_sprite": 1480,
+          "parts": [
+            ["box", 5.5, 6.5, 0, 9.5, 9.5, 7],
+            ["hip", 4.9, 5.9, 7, 10.7, 10.7, 14, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1484,
+          "ground_sprite": 1480,
+          "parts": [
+            ["box", 5.5, 6.5, 0, 9.5, 9.5, 7],
+            ["hip", 4.9, 5.9, 7, 10.7, 10.7, 14, 2]
+          ]
+        }
+      ]
+    },
+    "house-88": {
+      "name": "tall office block 1 · block-and-roof",
+      "measured": {
+        "sprite": 1485,
+        "width": 32,
+        "height": 40,
+        "offset": [
+          -19,
+          -9
+        ],
+        "footprint": 8,
+        "origin": [
+          8.25,
+          6.75
+        ],
+        "world_height": 24,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1485,
+          "ground_sprite": 1481,
+          "parts": [
+            ["box", 8.25, 6.75, 0, 8, 8, 10],
+            ["hip", 7.65, 6.15, 10, 9.2, 9.2, 14, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1485,
+          "ground_sprite": 1481,
+          "parts": [
+            ["box", 8.25, 6.75, 0, 8, 8, 10],
+            ["hip", 7.65, 6.15, 10, 9.2, 9.2, 14, 2]
+          ]
+        }
+      ]
+    },
+    "house-92": {
+      "name": "houses 2 · slab",
+      "measured": {
+        "sprite": 1486,
+        "width": 62,
+        "height": 18,
+        "offset": [
+          -30,
+          7
+        ],
+        "footprint": 15.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": -13,
+        "template": "slab"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1486,
+          "ground_sprite": 1482,
+          "parts": [
+            ["box", -1, -1, 0, 15.5, 15.5, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1486,
+          "ground_sprite": 1482,
+          "parts": [
+            ["box", -1, -1, 0, 15.5, 15.5, 1]
+          ]
+        }
+      ]
+    },
+    "house-96": {
+      "name": "houses 2 · block-and-roof",
+      "measured": {
+        "sprite": 1492,
+        "width": 30,
+        "height": 28,
+        "offset": [
+          -17,
+          -5
+        ],
+        "footprint": 7.5,
+        "origin": [
+          4.5,
+          3.5
+        ],
+        "world_height": 13,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1492,
+          "ground_sprite": 1491,
+          "parts": [
+            ["box", 4.5, 3.5, 0, 7.5, 7.5, 1],
+            ["hip", 3.9, 2.9, 1, 8.7, 8.7, 12, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1492,
+          "ground_sprite": 1491,
+          "parts": [
+            ["box", 4.5, 3.5, 0, 7.5, 7.5, 1],
+            ["hip", 3.9, 2.9, 1, 8.7, 8.7, 12, 2]
+          ]
+        }
+      ]
+    },
+    "house-97": {
+      "name": "houses 2 · block-and-roof",
+      "measured": {
+        "sprite": 1494,
+        "width": 28,
+        "height": 27,
+        "offset": [
+          -14,
+          -7
+        ],
+        "footprint": 7,
+        "origin": [
+          3,
+          3
+        ],
+        "world_height": 13,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1494,
+          "ground_sprite": 1493,
+          "parts": [
+            ["box", 3, 3, 0, 7, 7, 2],
+            ["hip", 2.4, 2.4, 2, 8.2, 8.2, 11, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1494,
+          "ground_sprite": 1493,
+          "parts": [
+            ["box", 3, 3, 0, 7, 7, 2],
+            ["hip", 2.4, 2.4, 2, 8.2, 8.2, 11, 2]
+          ]
+        }
+      ]
+    },
+    "house-98": {
+      "name": "tall office block 1 · block-and-roof",
+      "measured": {
+        "sprite": 1488,
+        "width": 26,
+        "height": 28,
+        "offset": [
+          -18,
+          -5
+        ],
+        "footprint": 6.5,
+        "origin": [
+          6.25,
+          3.75
+        ],
+        "world_height": 15,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1488,
+          "ground_sprite": 1487,
+          "parts": [
+            ["box", 6.25, 3.75, 0, 6.5, 6.5, 3],
+            ["hip", 5.65, 3.15, 3, 7.7, 7.7, 12, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1488,
+          "ground_sprite": 1487,
+          "parts": [
+            ["box", 6.25, 3.75, 0, 6.5, 6.5, 3],
+            ["hip", 5.65, 3.15, 3, 7.7, 7.7, 12, 2]
+          ]
+        }
+      ]
+    },
+    "house-99": {
+      "name": "houses 2 · block-and-roof",
+      "measured": {
+        "sprite": 1490,
+        "width": 26,
+        "height": 28,
+        "offset": [
+          -8,
+          -4
+        ],
+        "footprint": 6.5,
+        "origin": [
+          4.25,
+          6.75
+        ],
+        "world_height": 15,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1490,
+          "ground_sprite": 1489,
+          "parts": [
+            ["box", 4.25, 6.75, 0, 6.5, 6.5, 3],
+            ["hip", 3.65, 6.15, 3, 7.7, 7.7, 12, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1490,
+          "ground_sprite": 1489,
+          "parts": [
+            ["box", 4.25, 6.75, 0, 6.5, 6.5, 3],
+            ["hip", 3.65, 6.15, 3, 7.7, 7.7, 12, 2]
+          ]
+        }
+      ]
+    },
+    "house-100": {
+      "name": "houses 2 · block-and-roof",
+      "measured": {
+        "sprite": 1496,
+        "width": 26,
+        "height": 29,
+        "offset": [
+          -14,
+          -10
+        ],
+        "footprint": 6.5,
+        "origin": [
+          3.25,
+          2.75
+        ],
+        "world_height": 16,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1496,
+          "ground_sprite": 1495,
+          "parts": [
+            ["box", 3.25, 2.75, 0, 6.5, 6.5, 3],
+            ["hip", 2.65, 2.15, 3, 7.7, 7.7, 13, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1496,
+          "ground_sprite": 1495,
+          "parts": [
+            ["box", 3.25, 2.75, 0, 6.5, 6.5, 3],
+            ["hip", 2.65, 2.15, 3, 7.7, 7.7, 13, 2]
+          ]
+        }
+      ]
+    },
+    "house-104": {
+      "name": "shops and offices 1 · block-and-roof",
+      "measured": {
+        "sprite": 1500,
+        "width": 36,
+        "height": 28,
+        "offset": [
+          -12,
+          -9
+        ],
+        "footprint": 9,
+        "origin": [
+          -1,
+          2
+        ],
+        "world_height": 10,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1500,
+          "ground_sprite": 1499,
+          "parts": [
+            ["box", -1, 2, 0, 9, 9, 1],
+            ["hip", -1.6, 1.4, 1, 10.2, 10.2, 9, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1500,
+          "ground_sprite": 1499,
+          "parts": [
+            ["box", -1, 2, 0, 9, 9, 1],
+            ["hip", -1.6, 1.4, 1, 10.2, 10.2, 9, 2]
+          ]
+        }
+      ]
+    },
+    "house-105": {
+      "name": "shops and offices 1 · block-and-roof",
+      "measured": {
+        "sprite": 1575,
+        "width": 32,
+        "height": 27,
+        "offset": [
+          -17,
+          -11
+        ],
+        "footprint": 8,
+        "origin": [
+          0.25,
+          -0.25
+        ],
+        "world_height": 11,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1575,
+          "ground_sprite": 1574,
+          "parts": [
+            ["box", 0.25, -0.25, 0, 8, 8, 1],
+            ["hip", -0.35, -0.85, 1, 9.2, 9.2, 10, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1575,
+          "ground_sprite": 1574,
+          "parts": [
+            ["box", 0.25, -0.25, 0, 8, 8, 1],
+            ["hip", -0.35, -0.85, 1, 9.2, 9.2, 10, 2]
+          ]
+        }
+      ]
+    },
+    "house-106": {
+      "name": "tall office block 1 · block-and-roof",
+      "measured": {
+        "sprite": 1512,
+        "width": 36,
+        "height": 28,
+        "offset": [
+          -18,
+          -8
+        ],
+        "footprint": 9,
+        "origin": [
+          1,
+          1
+        ],
+        "world_height": 10,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1512,
+          "ground_sprite": 1511,
+          "parts": [
+            ["box", 1, 1, 0, 9, 9, 1],
+            ["hip", 0.4, 0.4, 1, 10.2, 10.2, 9, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1512,
+          "ground_sprite": 1511,
+          "parts": [
+            ["box", 1, 1, 0, 9, 9, 1],
+            ["hip", 0.4, 0.4, 1, 10.2, 10.2, 9, 2]
+          ]
+        }
+      ]
+    },
+    "house-107": {
+      "name": "statue 1 · block-and-roof",
+      "measured": {
+        "sprite": 1518,
+        "width": 32,
+        "height": 27,
+        "offset": [
+          -12,
+          -9
+        ],
+        "footprint": 8,
+        "origin": [
+          0,
+          2
+        ],
+        "world_height": 11,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1518,
+          "ground_sprite": 1517,
+          "parts": [
+            ["box", 0, 2, 0, 8, 8, 1],
+            ["hip", -0.6, 1.4, 1, 9.2, 9.2, 10, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1518,
+          "ground_sprite": 1517,
+          "parts": [
+            ["box", 0, 2, 0, 8, 8, 1],
+            ["hip", -0.6, 1.4, 1, 9.2, 9.2, 10, 2]
+          ]
+        }
+      ]
+    },
+    "house-108": {
+      "name": "teapot house 1 · block-and-roof",
+      "measured": {
+        "sprite": 1523,
+        "width": 40,
+        "height": 38,
+        "offset": [
+          -19,
+          -18
+        ],
+        "footprint": 10,
+        "origin": [
+          -0.25,
+          0.25
+        ],
+        "world_height": 18,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1523,
+          "ground_sprite": 1522,
+          "parts": [
+            ["box", -0.25, 0.25, 0, 10, 10, 9],
+            ["hip", -0.85, -0.35, 9, 11.2, 11.2, 9, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1523,
+          "ground_sprite": 1522,
+          "parts": [
+            ["box", -0.25, 0.25, 0, 10, 10, 9],
+            ["hip", -0.85, -0.35, 9, 11.2, 11.2, 9, 2]
+          ]
+        }
+      ]
+    },
+    "house-110": {
+      "name": "house 110 · block-and-roof",
+      "measured": {
+        "sprite": 1529,
+        "width": 45,
+        "height": 46,
+        "offset": [
+          -22,
+          -20
+        ],
+        "footprint": 11.25,
+        "origin": [
+          1.63,
+          1.88
+        ],
+        "world_height": 23.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1529,
+          "ground_sprite": 1528,
+          "parts": [
+            ["box", 1.63, 1.88, 0, 11.25, 11.25, 11.5],
+            ["hip", 1.03, 1.28, 11.5, 12.45, 12.45, 12, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1529,
+          "ground_sprite": 1528,
+          "parts": [
+            ["box", 1.63, 1.88, 0, 11.25, 11.25, 11.5],
+            ["hip", 1.03, 1.28, 11.5, 12.45, 12.45, 12, 2]
+          ]
+        }
+      ]
+    },
+    "house-112": {
+      "name": "house 112 · block-and-roof",
+      "measured": {
+        "sprite": 1535,
+        "width": 53,
+        "height": 102,
+        "offset": [
+          -27,
+          -75
+        ],
+        "footprint": 13.25,
+        "origin": [
+          0.38,
+          0.13
+        ],
+        "world_height": 75.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1535,
+          "ground_sprite": 1534,
+          "parts": [
+            ["box", 0.38, 0.13, 0, 13.25, 13.25, 45.5],
+            ["hip", -0.22, -0.47, 45.5, 14.45, 14.45, 30, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1535,
+          "ground_sprite": 1534,
+          "parts": [
+            ["box", 0.38, 0.13, 0, 13.25, 13.25, 45.5],
+            ["hip", -0.22, -0.47, 45.5, 14.45, 14.45, 30, 2]
+          ]
+        }
+      ]
+    },
+    "house-114": {
+      "name": "house 114 · block-and-roof",
+      "measured": {
+        "sprite": 1551,
+        "width": 56,
+        "height": 97,
+        "offset": [
+          -25,
+          -69
+        ],
+        "footprint": 14,
+        "origin": [
+          -0.75,
+          0.75
+        ],
+        "world_height": 69,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1551,
+          "ground_sprite": 1550,
+          "parts": [
+            ["box", -0.75, 0.75, 0, 14, 14, 55],
+            ["hip", -1.35, 0.15, 55, 15.2, 15.2, 14, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1551,
+          "ground_sprite": 1550,
+          "parts": [
+            ["box", -0.75, 0.75, 0, 14, 14, 55],
+            ["hip", -1.35, 0.15, 55, 15.2, 15.2, 14, 2]
+          ]
+        }
+      ]
+    },
+    "house-116": {
+      "name": "house 116 · block-and-roof",
+      "measured": {
+        "sprite": 1537,
+        "width": 66,
+        "height": 71,
+        "offset": [
+          -32,
+          -40
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 39,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1537,
+          "ground_sprite": 1536,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 16],
+            ["hip", -1.1, -1.1, 16, 17.2, 17.2, 23, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1537,
+          "ground_sprite": 1536,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 16],
+            ["hip", -1.1, -1.1, 16, 17.2, 17.2, 23, 2]
+          ]
+        }
+      ]
+    },
+    "house-118": {
+      "name": "house 118 · block-and-roof",
+      "measured": {
+        "sprite": 1539,
+        "width": 66,
+        "height": 87,
+        "offset": [
+          -32,
+          -56
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 55,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1539,
+          "ground_sprite": 1538,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 16],
+            ["hip", -1.1, -1.1, 16, 17.2, 17.2, 39, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1539,
+          "ground_sprite": 1538,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 16],
+            ["hip", -1.1, -1.1, 16, 17.2, 17.2, 39, 2]
+          ]
+        }
+      ]
+    },
+    "house-120": {
+      "name": "house 120 · block-and-roof",
+      "measured": {
+        "sprite": 1545,
+        "width": 62,
+        "height": 83,
+        "offset": [
+          -30,
+          -55
+        ],
+        "footprint": 15.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 52,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1545,
+          "ground_sprite": 1544,
+          "parts": [
+            ["box", -1, -1, 0, 15.5, 15.5, 26],
+            ["hip", -1.6, -1.6, 26, 16.7, 16.7, 26, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1545,
+          "ground_sprite": 1544,
+          "parts": [
+            ["box", -1, -1, 0, 15.5, 15.5, 26],
+            ["hip", -1.6, -1.6, 26, 16.7, 16.7, 26, 2]
+          ]
+        }
+      ]
+    },
+    "house-124": {
+      "name": "house 124 · block-and-roof",
+      "measured": {
+        "sprite": 1553,
+        "width": 54,
+        "height": 53,
+        "offset": [
+          -25,
+          -24
+        ],
+        "footprint": 13.5,
+        "origin": [
+          0.5,
+          1.5
+        ],
+        "world_height": 26,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1553,
+          "ground_sprite": 1552,
+          "parts": [
+            ["box", 0.5, 1.5, 0, 13.5, 13.5, 7],
+            ["hip", -0.1, 0.9, 7, 14.7, 14.7, 19, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1553,
+          "ground_sprite": 1552,
+          "parts": [
+            ["box", 0.5, 1.5, 0, 13.5, 13.5, 7],
+            ["hip", -0.1, 0.9, 7, 14.7, 14.7, 19, 2]
+          ]
+        }
+      ]
+    },
+    "house-128": {
+      "name": "house 128 · block-and-roof",
+      "measured": {
+        "sprite": 1558,
+        "width": 64,
+        "height": 43,
+        "offset": [
+          -31,
+          -22
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 11,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1558,
+          "ground_sprite": 1554,
+          "parts": [
+            ["box", -1, -1, 0, 16, 16, 1],
+            ["hip", -1.6, -1.6, 1, 17.2, 17.2, 10, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1558,
+          "ground_sprite": 1554,
+          "parts": [
+            ["box", -1, -1, 0, 16, 16, 1],
+            ["hip", -1.6, -1.6, 1, 17.2, 17.2, 10, 2]
+          ]
+        }
+      ]
+    },
+    "house-132": {
+      "name": "house 132 · block-and-roof",
+      "measured": {
+        "sprite": 1559,
+        "width": 41,
+        "height": 50,
+        "offset": [
+          -10,
+          -23
+        ],
+        "footprint": 10.25,
+        "origin": [
+          0.63,
+          5.88
+        ],
+        "world_height": 29.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1559,
+          "ground_sprite": 1555,
+          "parts": [
+            ["box", 0.63, 5.88, 0, 10.25, 10.25, 1.5],
+            ["hip", 0.03, 5.28, 1.5, 11.45, 11.45, 28, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1559,
+          "ground_sprite": 1555,
+          "parts": [
+            ["box", 0.63, 5.88, 0, 10.25, 10.25, 1.5],
+            ["hip", 0.03, 5.28, 1.5, 11.45, 11.45, 28, 2]
+          ]
+        }
+      ]
+    },
+    "house-136": {
+      "name": "house 136 · block-and-roof",
+      "measured": {
+        "sprite": 1560,
+        "width": 56,
+        "height": 46,
+        "offset": [
+          -29,
+          -15
+        ],
+        "footprint": 14,
+        "origin": [
+          1.75,
+          1.25
+        ],
+        "world_height": 18,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1560,
+          "ground_sprite": 1556,
+          "parts": [
+            ["box", 1.75, 1.25, 0, 14, 14, 1],
+            ["hip", 1.15, 0.65, 1, 15.2, 15.2, 17, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1560,
+          "ground_sprite": 1556,
+          "parts": [
+            ["box", 1.75, 1.25, 0, 14, 14, 1],
+            ["hip", 1.15, 0.65, 1, 15.2, 15.2, 17, 2]
+          ]
+        }
+      ]
+    },
+    "house-140": {
+      "name": "house 140 · low",
+      "measured": {
+        "sprite": 1561,
+        "width": 54,
+        "height": 28,
+        "offset": [
+          -30,
+          2
+        ],
+        "footprint": 13.5,
+        "origin": [
+          2.25,
+          0.75
+        ],
+        "world_height": 1,
+        "template": "low"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1561,
+          "ground_sprite": 1557,
+          "parts": [
+            ["box", 2.25, 0.75, 0, 13.5, 13.5, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1561,
+          "ground_sprite": 1557,
+          "parts": [
+            ["box", 2.25, 0.75, 0, 13.5, 13.5, 1]
+          ]
+        }
+      ]
+    },
+    "house-144": {
+      "name": "house 144 · block-and-roof",
+      "measured": {
+        "sprite": 1563,
+        "width": 37,
+        "height": 132,
+        "offset": [
+          -18,
+          -108
+        ],
+        "footprint": 9.25,
+        "origin": [
+          2.63,
+          2.88
+        ],
+        "world_height": 113.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1563,
+          "ground_sprite": 1562,
+          "parts": [
+            ["box", 2.63, 2.88, 0, 9.25, 9.25, 39.5],
+            ["hip", 2.03, 2.28, 39.5, 10.45, 10.45, 74, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1563,
+          "ground_sprite": 1564,
+          "parts": [
+            ["box", 2.63, 2.88, 0, 9.25, 9.25, 39.5],
+            ["hip", 2.03, 2.28, 39.5, 10.45, 10.45, 74, 2]
+          ]
+        }
+      ]
+    },
+    "house-148": {
+      "name": "house 148 · block-and-roof",
+      "measured": {
+        "sprite": 1567,
+        "width": 36,
+        "height": 28,
+        "offset": [
+          -12,
+          -9
+        ],
+        "footprint": 9,
+        "origin": [
+          -1,
+          2
+        ],
+        "world_height": 10,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1567,
+          "ground_sprite": 1566,
+          "parts": [
+            ["box", -1, 2, 0, 9, 9, 1],
+            ["hip", -1.6, 1.4, 1, 10.2, 10.2, 9, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1567,
+          "ground_sprite": 1566,
+          "parts": [
+            ["box", -1, 2, 0, 9, 9, 1],
+            ["hip", -1.6, 1.4, 1, 10.2, 10.2, 9, 2]
+          ]
+        }
+      ]
+    },
+    "house-150": {
+      "name": "house 150 · block-and-roof",
+      "measured": {
+        "sprite": 1569,
+        "width": 26,
+        "height": 29,
+        "offset": [
+          -14,
+          -10
+        ],
+        "footprint": 6.5,
+        "origin": [
+          3.25,
+          2.75
+        ],
+        "world_height": 16,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1569,
+          "ground_sprite": 1568,
+          "parts": [
+            ["box", 3.25, 2.75, 0, 6.5, 6.5, 3],
+            ["hip", 2.65, 2.15, 3, 7.7, 7.7, 13, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1569,
+          "ground_sprite": 1568,
+          "parts": [
+            ["box", 3.25, 2.75, 0, 6.5, 6.5, 3],
+            ["hip", 2.65, 2.15, 3, 7.7, 7.7, 13, 2]
+          ]
+        }
+      ]
+    },
+    "house-152": {
+      "name": "house 152 · block-and-roof",
+      "measured": {
+        "sprite": 4571,
+        "width": 36,
+        "height": 28,
+        "offset": [
+          -12,
+          -9
+        ],
+        "footprint": 9,
+        "origin": [
+          -1,
+          2
+        ],
+        "world_height": 10,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4571,
+          "ground_sprite": 4570,
+          "parts": [
+            ["box", -1, 2, 0, 9, 9, 1],
+            ["hip", -1.6, 1.4, 1, 10.2, 10.2, 9, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4571,
+          "ground_sprite": 4570,
+          "parts": [
+            ["box", -1, 2, 0, 9, 9, 1],
+            ["hip", -1.6, 1.4, 1, 10.2, 10.2, 9, 2]
+          ]
+        }
+      ]
+    },
+    "house-154": {
+      "name": "house 154 · block-and-roof",
+      "measured": {
+        "sprite": 4573,
+        "width": 26,
+        "height": 29,
+        "offset": [
+          -14,
+          -10
+        ],
+        "footprint": 6.5,
+        "origin": [
+          3.25,
+          2.75
+        ],
+        "world_height": 16,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4573,
+          "ground_sprite": 4572,
+          "parts": [
+            ["box", 3.25, 2.75, 0, 6.5, 6.5, 3],
+            ["hip", 2.65, 2.15, 3, 7.7, 7.7, 13, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4573,
+          "ground_sprite": 4572,
+          "parts": [
+            ["box", 3.25, 2.75, 0, 6.5, 6.5, 3],
+            ["hip", 2.65, 2.15, 3, 7.7, 7.7, 13, 2]
+          ]
+        }
+      ]
+    },
+    "house-156": {
+      "name": "house 156 · block-and-roof",
+      "measured": {
+        "sprite": 4405,
+        "width": 49,
+        "height": 45,
+        "offset": [
+          -28,
+          -18
+        ],
+        "footprint": 12.25,
+        "origin": [
+          2.13,
+          0.38
+        ],
+        "world_height": 20.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4405,
+          "ground_sprite": 4404,
+          "parts": [
+            ["box", 2.13, 0.38, 0, 12.25, 12.25, 1],
+            ["hip", 1.53, -0.22, 1, 13.45, 13.45, 19.5, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4405,
+          "ground_sprite": 4404,
+          "parts": [
+            ["box", 2.13, 0.38, 0, 12.25, 12.25, 1],
+            ["hip", 1.53, -0.22, 1, 13.45, 13.45, 19.5, 2]
+          ]
+        }
+      ]
+    },
+    "house-160": {
+      "name": "house 160 · slab",
+      "measured": {
+        "sprite": 4412,
+        "width": 64,
+        "height": 21,
+        "offset": [
+          -31,
+          -6
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": -11,
+        "template": "slab"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4412,
+          "ground_sprite": 4411,
+          "parts": [
+            ["box", -1, -1, 0, 16, 16, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4412,
+          "ground_sprite": 4411,
+          "parts": [
+            ["box", -1, -1, 0, 16, 16, 1]
+          ]
+        }
+      ]
+    },
+    "house-164": {
+      "name": "house 164 · block-and-roof",
+      "measured": {
+        "sprite": 4414,
+        "width": 30,
+        "height": 28,
+        "offset": [
+          1,
+          -15
+        ],
+        "footprint": 7.5,
+        "origin": [
+          -1,
+          3
+        ],
+        "world_height": 13,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4414,
+          "ground_sprite": 4413,
+          "parts": [
+            ["box", -1, 3, 0, 7.5, 7.5, 1],
+            ["hip", -1.6, 2.4, 1, 8.7, 8.7, 12, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4414,
+          "ground_sprite": 4413,
+          "parts": [
+            ["box", -1, 3, 0, 7.5, 7.5, 1],
+            ["hip", -1.6, 2.4, 1, 8.7, 8.7, 12, 2]
+          ]
+        }
+      ]
+    },
+    "house-168": {
+      "name": "house 168 · low",
+      "measured": {
+        "sprite": 4416,
+        "width": 29,
+        "height": 19,
+        "offset": [
+          -28,
+          -6
+        ],
+        "footprint": 7.25,
+        "origin": [
+          2.63,
+          -1
+        ],
+        "world_height": 4.5,
+        "template": "low"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4416,
+          "ground_sprite": 4415,
+          "parts": [
+            ["box", 2.63, -1, 0, 7.25, 7.25, 4.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4416,
+          "ground_sprite": 4415,
+          "parts": [
+            ["box", 2.63, -1, 0, 7.25, 7.25, 4.5]
+          ]
+        }
+      ]
+    },
+    "house-176": {
+      "name": "house 176 · low",
+      "measured": {
+        "sprite": 4422,
+        "width": 38,
+        "height": 24,
+        "offset": [
+          -18,
+          -3
+        ],
+        "footprint": 9.5,
+        "origin": [
+          0.75,
+          1.25
+        ],
+        "world_height": 5,
+        "template": "low"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4422,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 9.5, 9.5, 5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4422,
+          "ground_sprite": 4418,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 9.5, 9.5, 5]
+          ]
+        }
+      ]
+    },
+    "house-184": {
+      "name": "house 184 · low",
+      "measured": {
+        "sprite": 4426,
+        "width": 38,
+        "height": 24,
+        "offset": [
+          -18,
+          -3
+        ],
+        "footprint": 9.5,
+        "origin": [
+          0.75,
+          1.25
+        ],
+        "world_height": 5,
+        "template": "low"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4426,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 9.5, 9.5, 5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4426,
+          "ground_sprite": 4418,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 9.5, 9.5, 5]
+          ]
+        }
+      ]
+    },
+    "house-192": {
+      "name": "house 192 · block-and-roof",
+      "measured": {
+        "sprite": 4432,
+        "width": 36,
+        "height": 25,
+        "offset": [
+          -17,
+          -4
+        ],
+        "footprint": 9,
+        "origin": [
+          1.25,
+          1.75
+        ],
+        "world_height": 7,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4432,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 1.25, 1.75, 0, 9, 9, 1],
+            ["hip", 0.65, 1.15, 1, 10.2, 10.2, 6, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4432,
+          "ground_sprite": 4428,
+          "parts": [
+            ["box", 1.25, 1.75, 0, 9, 9, 1],
+            ["hip", 0.65, 1.15, 1, 10.2, 10.2, 6, 2]
+          ]
+        }
+      ]
+    },
+    "house-200": {
+      "name": "house 200 · block-and-roof",
+      "measured": {
+        "sprite": 4437,
+        "width": 56,
+        "height": 93,
+        "offset": [
+          -26,
+          -64
+        ],
+        "footprint": 14,
+        "origin": [
+          0,
+          1
+        ],
+        "world_height": 65,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4437,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 1, 0, 14, 14, 19],
+            ["hip", -0.6, 0.4, 19, 15.2, 15.2, 46, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4437,
+          "ground_sprite": 4434,
+          "parts": [
+            ["box", 0, 1, 0, 14, 14, 19],
+            ["hip", -0.6, 0.4, 19, 15.2, 15.2, 46, 2]
+          ]
+        }
+      ]
+    },
+    "house-204": {
+      "name": "house 204 · block-and-roof",
+      "measured": {
+        "sprite": 4574,
+        "width": 56,
+        "height": 93,
+        "offset": [
+          -26,
+          -64
+        ],
+        "footprint": 14,
+        "origin": [
+          0,
+          1
+        ],
+        "world_height": 65,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4574,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 1, 0, 14, 14, 19],
+            ["hip", -0.6, 0.4, 19, 15.2, 15.2, 46, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4574,
+          "ground_sprite": 4434,
+          "parts": [
+            ["box", 0, 1, 0, 14, 14, 19],
+            ["hip", -0.6, 0.4, 19, 15.2, 15.2, 46, 2]
+          ]
+        }
+      ]
+    },
+    "house-208": {
+      "name": "house 208 · block-and-roof",
+      "measured": {
+        "sprite": 4441,
+        "width": 53,
+        "height": 92,
+        "offset": [
+          -25,
+          -64
+        ],
+        "footprint": 13.25,
+        "origin": [
+          0.38,
+          1.13
+        ],
+        "world_height": 65.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4441,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.38, 1.13, 0, 13.25, 13.25, 20.5],
+            ["hip", -0.22, 0.53, 20.5, 14.45, 14.45, 45, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4441,
+          "ground_sprite": 4438,
+          "parts": [
+            ["box", 0.38, 1.13, 0, 13.25, 13.25, 20.5],
+            ["hip", -0.22, 0.53, 20.5, 14.45, 14.45, 45, 2]
+          ]
+        }
+      ]
+    },
+    "house-212": {
+      "name": "house 212 · block-and-roof",
+      "measured": {
+        "sprite": 4575,
+        "width": 53,
+        "height": 92,
+        "offset": [
+          -25,
+          -64
+        ],
+        "footprint": 13.25,
+        "origin": [
+          0.38,
+          1.13
+        ],
+        "world_height": 65.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4575,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.38, 1.13, 0, 13.25, 13.25, 21.5],
+            ["hip", -0.22, 0.53, 21.5, 14.45, 14.45, 44, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4575,
+          "ground_sprite": 4438,
+          "parts": [
+            ["box", 0.38, 1.13, 0, 13.25, 13.25, 21.5],
+            ["hip", -0.22, 0.53, 21.5, 14.45, 14.45, 44, 2]
+          ]
+        }
+      ]
+    },
+    "house-216": {
+      "name": "house 216 · block-and-roof",
+      "measured": {
+        "sprite": 4445,
+        "width": 60,
+        "height": 117,
+        "offset": [
+          -31,
+          -87
+        ],
+        "footprint": 15,
+        "origin": [
+          0.25,
+          -0.25
+        ],
+        "world_height": 87,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4445,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.25, -0.25, 0, 15, 15, 1],
+            ["hip", -0.35, -0.85, 1, 16.2, 16.2, 86, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4445,
+          "ground_sprite": 4442,
+          "parts": [
+            ["box", 0.25, -0.25, 0, 15, 15, 1],
+            ["hip", -0.35, -0.85, 1, 16.2, 16.2, 86, 2]
+          ]
+        }
+      ]
+    },
+    "house-220": {
+      "name": "house 220 · block-and-roof",
+      "measured": {
+        "sprite": 4576,
+        "width": 59,
+        "height": 117,
+        "offset": [
+          -31,
+          -87
+        ],
+        "footprint": 14.75,
+        "origin": [
+          0.63,
+          -0.13
+        ],
+        "world_height": 87.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4576,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.63, -0.13, 0, 14.75, 14.75, 1],
+            ["hip", 0.03, -0.73, 1, 15.95, 15.95, 86.5, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4576,
+          "ground_sprite": 4442,
+          "parts": [
+            ["box", 0.63, -0.13, 0, 14.75, 14.75, 1],
+            ["hip", 0.03, -0.73, 1, 15.95, 15.95, 86.5, 2]
+          ]
+        }
+      ]
+    },
+    "house-224": {
+      "name": "house 224 · block-and-roof",
+      "measured": {
+        "sprite": 4450,
+        "width": 30,
+        "height": 28,
+        "offset": [
+          -8,
+          -3
+        ],
+        "footprint": 7.5,
+        "origin": [
+          3.25,
+          6.75
+        ],
+        "world_height": 13,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4450,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 3.25, 6.75, 0, 7.5, 7.5, 1],
+            ["hip", 2.65, 6.15, 1, 8.7, 8.7, 12, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4450,
+          "ground_sprite": 4446,
+          "parts": [
+            ["box", 3.25, 6.75, 0, 7.5, 7.5, 1],
+            ["hip", 2.65, 6.15, 1, 8.7, 8.7, 12, 2]
+          ]
+        }
+      ]
+    },
+    "house-226": {
+      "name": "house 226 · block-and-roof",
+      "measured": {
+        "sprite": 4456,
+        "width": 28,
+        "height": 27,
+        "offset": [
+          -8,
+          -9
+        ],
+        "footprint": 7,
+        "origin": [
+          0.5,
+          3.5
+        ],
+        "world_height": 13,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4456,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.5, 3.5, 0, 7, 7, 2],
+            ["hip", -0.1, 2.9, 2, 8.2, 8.2, 11, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4456,
+          "ground_sprite": 4452,
+          "parts": [
+            ["box", 0.5, 3.5, 0, 7, 7, 2],
+            ["hip", -0.1, 2.9, 2, 8.2, 8.2, 11, 2]
+          ]
+        }
+      ]
+    },
+    "house-232": {
+      "name": "house 232 · block-and-roof",
+      "measured": {
+        "sprite": 4461,
+        "width": 66,
+        "height": 68,
+        "offset": [
+          -31,
+          -37
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 36,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4461,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 35, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4461,
+          "ground_sprite": 4458,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 35, 2]
+          ]
+        }
+      ]
+    },
+    "house-236": {
+      "name": "house 236 · block-and-roof",
+      "measured": {
+        "sprite": 4578,
+        "width": 66,
+        "height": 68,
+        "offset": [
+          -31,
+          -37
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 36,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4578,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 35, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4578,
+          "ground_sprite": 4458,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 35, 2]
+          ]
+        }
+      ]
+    },
+    "house-240": {
+      "name": "house 240 · block-and-roof",
+      "measured": {
+        "sprite": 4465,
+        "width": 53,
+        "height": 49,
+        "offset": [
+          -20,
+          -18
+        ],
+        "footprint": 13.25,
+        "origin": [
+          0.63,
+          3.75
+        ],
+        "world_height": 22.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4465,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.63, 3.75, 0, 13.25, 13.25, 5.5],
+            ["hip", 0.03, 3.15, 5.5, 14.45, 14.45, 17, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4465,
+          "ground_sprite": 4462,
+          "parts": [
+            ["box", 0.63, 3.75, 0, 13.25, 13.25, 5.5],
+            ["hip", 0.03, 3.15, 5.5, 14.45, 14.45, 17, 2]
+          ]
+        }
+      ]
+    },
+    "house-244": {
+      "name": "house 244 · block-and-roof",
+      "measured": {
+        "sprite": 4579,
+        "width": 54,
+        "height": 49,
+        "offset": [
+          -21,
+          -18
+        ],
+        "footprint": 13.5,
+        "origin": [
+          0.5,
+          3.5
+        ],
+        "world_height": 22,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4579,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.5, 3.5, 0, 13.5, 13.5, 4],
+            ["hip", -0.1, 2.9, 4, 14.7, 14.7, 18, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4579,
+          "ground_sprite": 4462,
+          "parts": [
+            ["box", 0.5, 3.5, 0, 13.5, 13.5, 4],
+            ["hip", -0.1, 2.9, 4, 14.7, 14.7, 18, 2]
+          ]
+        }
+      ]
+    },
+    "house-248": {
+      "name": "house 248 · block-and-roof",
+      "measured": {
+        "sprite": 4469,
+        "width": 36,
+        "height": 25,
+        "offset": [
+          -16,
+          -2
+        ],
+        "footprint": 9,
+        "origin": [
+          2,
+          3
+        ],
+        "world_height": 7,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4469,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 2, 3, 0, 9, 9, 1],
+            ["hip", 1.4, 2.4, 1, 10.2, 10.2, 6, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4469,
+          "ground_sprite": 4466,
+          "parts": [
+            ["box", 2, 3, 0, 9, 9, 1],
+            ["hip", 1.4, 2.4, 1, 10.2, 10.2, 6, 2]
+          ]
+        }
+      ]
+    },
+    "house-256": {
+      "name": "house 256 · block-and-roof",
+      "measured": {
+        "sprite": 4470,
+        "width": 65,
+        "height": 60,
+        "offset": [
+          -31,
+          -29
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 28,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4470,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 6],
+            ["hip", -1.35, -0.85, 6, 17.2, 17.2, 22, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4470,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 6],
+            ["hip", -1.35, -0.85, 6, 17.2, 17.2, 22, 2]
+          ]
+        }
+      ]
+    },
+    "house-260": {
+      "name": "house 260 · block-and-roof",
+      "measured": {
+        "sprite": 4582,
+        "width": 65,
+        "height": 60,
+        "offset": [
+          -31,
+          -29
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 28,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4582,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 6],
+            ["hip", -1.35, -0.85, 6, 17.2, 17.2, 22, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4582,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 6],
+            ["hip", -1.35, -0.85, 6, 17.2, 17.2, 22, 2]
+          ]
+        }
+      ]
+    },
+    "house-264": {
+      "name": "house 264 · block-and-roof",
+      "measured": {
+        "sprite": 4475,
+        "width": 32,
+        "height": 42,
+        "offset": [
+          -31,
+          -11
+        ],
+        "footprint": 8,
+        "origin": [
+          9,
+          3.75
+        ],
+        "world_height": 26,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4475,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 9, 3.75, 0, 8, 8, 1],
+            ["hip", 8.4, 3.15, 1, 9.2, 9.2, 25, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4475,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 9, 3.75, 0, 8, 8, 1],
+            ["hip", 8.4, 3.15, 1, 9.2, 9.2, 25, 2]
+          ]
+        }
+      ]
+    },
+    "house-268": {
+      "name": "house 268 · block-and-roof",
+      "measured": {
+        "sprite": 4476,
+        "width": 64,
+        "height": 58,
+        "offset": [
+          -31,
+          -27
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 26,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4476,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 25, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4476,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 25, 2]
+          ]
+        }
+      ]
+    },
+    "house-272": {
+      "name": "house 272 · block-and-roof",
+      "measured": {
+        "sprite": 4583,
+        "width": 32,
+        "height": 42,
+        "offset": [
+          -31,
+          -11
+        ],
+        "footprint": 8,
+        "origin": [
+          9,
+          3.75
+        ],
+        "world_height": 26,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4583,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 9, 3.75, 0, 8, 8, 1],
+            ["hip", 8.4, 3.15, 1, 9.2, 9.2, 25, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4583,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 9, 3.75, 0, 8, 8, 1],
+            ["hip", 8.4, 3.15, 1, 9.2, 9.2, 25, 2]
+          ]
+        }
+      ]
+    },
+    "house-276": {
+      "name": "house 276 · block-and-roof",
+      "measured": {
+        "sprite": 4584,
+        "width": 64,
+        "height": 58,
+        "offset": [
+          -31,
+          -27
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 26,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4584,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 25, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4584,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 25, 2]
+          ]
+        }
+      ]
+    },
+    "house-280": {
+      "name": "house 280 · block-and-roof",
+      "measured": {
+        "sprite": 4479,
+        "width": 65,
+        "height": 71,
+        "offset": [
+          -32,
+          -40
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 39,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4479,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 15],
+            ["hip", -1.1, -1.1, 15, 17.2, 17.2, 24, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4479,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 15],
+            ["hip", -1.1, -1.1, 15, 17.2, 17.2, 24, 2]
+          ]
+        }
+      ]
+    },
+    "house-284": {
+      "name": "house 284 · block-and-roof",
+      "measured": {
+        "sprite": 4577,
+        "width": 65,
+        "height": 71,
+        "offset": [
+          -32,
+          -40
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 39,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4577,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 15],
+            ["hip", -1.1, -1.1, 15, 17.2, 17.2, 24, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4577,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16, 15],
+            ["hip", -1.1, -1.1, 15, 17.2, 17.2, 24, 2]
+          ]
+        }
+      ]
+    },
+    "house-288": {
+      "name": "house 288 · block-and-roof",
+      "measured": {
+        "sprite": 4482,
+        "width": 48,
+        "height": 81,
+        "offset": [
+          -24,
+          -53
+        ],
+        "footprint": 12,
+        "origin": [
+          2,
+          2
+        ],
+        "world_height": 57,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4482,
+          "ground_sprite": 4483,
+          "parts": [
+            ["box", 2, 2, 0, 12, 12, 1],
+            ["hip", 1.4, 1.4, 1, 13.2, 13.2, 56, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4482,
+          "ground_sprite": 4483,
+          "parts": [
+            ["box", 2, 2, 0, 12, 12, 1],
+            ["hip", 1.4, 1.4, 1, 13.2, 13.2, 56, 2]
+          ]
+        }
+      ]
+    },
+    "house-296": {
+      "name": "house 296 · block-and-roof",
+      "measured": {
+        "sprite": 4489,
+        "width": 56,
+        "height": 111,
+        "offset": [
+          -31,
+          -80
+        ],
+        "footprint": 14,
+        "origin": [
+          2.25,
+          0.75
+        ],
+        "world_height": 83,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4489,
+          "ground_sprite": 4485,
+          "parts": [
+            ["box", 2.25, 0.75, 0, 14, 14, 69],
+            ["hip", 1.65, 0.15, 69, 15.2, 15.2, 14, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4489,
+          "ground_sprite": 4485,
+          "parts": [
+            ["box", 2.25, 0.75, 0, 14, 14, 69],
+            ["hip", 1.65, 0.15, 69, 15.2, 15.2, 14, 2]
+          ]
+        }
+      ]
+    },
+    "house-300": {
+      "name": "house 300 · block-and-roof",
+      "measured": {
+        "sprite": 4490,
+        "width": 46,
+        "height": 104,
+        "offset": [
+          -15,
+          -83
+        ],
+        "footprint": 11.5,
+        "origin": [
+          -1,
+          1
+        ],
+        "world_height": 81,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4490,
+          "ground_sprite": 4486,
+          "parts": [
+            ["box", -1, 1, 0, 11.5, 11.5, 28],
+            ["hip", -1.6, 0.4, 28, 12.7, 12.7, 53, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4490,
+          "ground_sprite": 4486,
+          "parts": [
+            ["box", -1, 1, 0, 11.5, 11.5, 28],
+            ["hip", -1.6, 0.4, 28, 12.7, 12.7, 53, 2]
+          ]
+        }
+      ]
+    },
+    "house-312": {
+      "name": "house 312 · block-and-roof",
+      "measured": {
+        "sprite": 4589,
+        "width": 64,
+        "height": 45,
+        "offset": [
+          -31,
+          -14
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 13,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4589,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 12, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4589,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 12, 2]
+          ]
+        }
+      ]
+    },
+    "house-316": {
+      "name": "house 316 · block-and-roof",
+      "measured": {
+        "sprite": 4592,
+        "width": 64,
+        "height": 39,
+        "offset": [
+          -31,
+          -8
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 7,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4592,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 6, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4592,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 6, 2]
+          ]
+        }
+      ]
+    },
+    "house-320": {
+      "name": "house 320 · low",
+      "measured": {
+        "sprite": 4595,
+        "width": 64,
+        "height": 33,
+        "offset": [
+          -31,
+          -2
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 1,
+        "template": "low"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4595,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4595,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1]
+          ]
+        }
+      ]
+    },
+    "house-324": {
+      "name": "house 324 · slab",
+      "measured": {
+        "sprite": 4597,
+        "width": 64,
+        "height": 32,
+        "offset": [
+          -31,
+          -1
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 0,
+        "template": "slab"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4597,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4597,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1]
+          ]
+        }
+      ]
+    },
+    "house-325": {
+      "name": "house 325 · slab",
+      "measured": {
+        "sprite": 4598,
+        "width": 64,
+        "height": 31,
+        "offset": [
+          -31,
+          0
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": -1,
+        "template": "slab"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4598,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4598,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1]
+          ]
+        }
+      ]
+    },
+    "house-326": {
+      "name": "house 326 · low",
+      "measured": {
+        "sprite": 4599,
+        "width": 64,
+        "height": 37,
+        "offset": [
+          -31,
+          -6
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 5,
+        "template": "low"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4599,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4599,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 5]
+          ]
+        }
+      ]
+    },
+    "house-327": {
+      "name": "house 327 · low",
+      "measured": {
+        "sprite": 4600,
+        "width": 64,
+        "height": 36,
+        "offset": [
+          -31,
+          -5
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 4,
+        "template": "low"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4600,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 4]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4600,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 4]
+          ]
+        }
+      ]
+    },
+    "house-328": {
+      "name": "house 328 · block-and-roof",
+      "measured": {
+        "sprite": 4602,
+        "width": 64,
+        "height": 104,
+        "offset": [
+          -31,
+          -73
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 72,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4602,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 71, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4602,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 71, 2]
+          ]
+        }
+      ]
+    },
+    "house-332": {
+      "name": "house 332 · block-and-roof",
+      "measured": {
+        "sprite": 4604,
+        "width": 64,
+        "height": 55,
+        "offset": [
+          -31,
+          -24
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 23,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4604,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 22, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4604,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 22, 2]
+          ]
+        }
+      ]
+    },
+    "house-336": {
+      "name": "house 336 · block-and-roof",
+      "measured": {
+        "sprite": 4606,
+        "width": 64,
+        "height": 47,
+        "offset": [
+          -31,
+          -16
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 15,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4606,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 14, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4606,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 14, 2]
+          ]
+        }
+      ]
+    },
+    "house-340": {
+      "name": "house 340 · block-and-roof",
+      "measured": {
+        "sprite": 4609,
+        "width": 64,
+        "height": 72,
+        "offset": [
+          -31,
+          -41
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 40,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4609,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 39, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4609,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 39, 2]
+          ]
+        }
+      ]
+    },
+    "house-344": {
+      "name": "house 344 · block-and-roof",
+      "measured": {
+        "sprite": 4612,
+        "width": 64,
+        "height": 66,
+        "offset": [
+          -31,
+          -35
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 34,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4612,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 12],
+            ["hip", -1.35, -0.85, 12, 17.2, 17.2, 22, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4612,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 12],
+            ["hip", -1.35, -0.85, 12, 17.2, 17.2, 22, 2]
+          ]
+        }
+      ]
+    },
+    "house-348": {
+      "name": "house 348 · block-and-roof",
+      "measured": {
+        "sprite": 4616,
+        "width": 32,
+        "height": 96,
+        "offset": [
+          1,
+          -65
+        ],
+        "footprint": 8,
+        "origin": [
+          3.25,
+          9
+        ],
+        "world_height": 80,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4616,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 3.25, 9, 0, 8, 8, 1],
+            ["hip", 2.65, 8.4, 1, 9.2, 9.2, 79, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4616,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 3.25, 9, 0, 8, 8, 1],
+            ["hip", 2.65, 8.4, 1, 9.2, 9.2, 79, 2]
+          ]
+        }
+      ]
+    },
+    "house-352": {
+      "name": "house 352 · block-and-roof",
+      "measured": {
+        "sprite": 4617,
+        "width": 64,
+        "height": 120,
+        "offset": [
+          -31,
+          -89
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 88,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4617,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 87, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4617,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 87, 2]
+          ]
+        }
+      ]
+    },
+    "house-356": {
+      "name": "house 356 · block-and-roof",
+      "measured": {
+        "sprite": 4621,
+        "width": 64,
+        "height": 66,
+        "offset": [
+          -31,
+          -35
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 34,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4621,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 33, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4621,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 33, 2]
+          ]
+        }
+      ]
+    },
+    "house-360": {
+      "name": "house 360 · block-and-roof",
+      "measured": {
+        "sprite": 4624,
+        "width": 64,
+        "height": 63,
+        "offset": [
+          -30,
+          -32
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          0
+        ],
+        "world_height": 31,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4624,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, 0, 0, 16, 16, 1],
+            ["hip", -1.6, -0.6, 1, 17.2, 17.2, 30, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4624,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, 0, 0, 16, 16, 1],
+            ["hip", -1.6, -0.6, 1, 17.2, 17.2, 30, 2]
+          ]
+        }
+      ]
+    },
+    "house-364": {
+      "name": "house 364 · block-and-roof",
+      "measured": {
+        "sprite": 4628,
+        "width": 64,
+        "height": 95,
+        "offset": [
+          -31,
+          -64
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 63,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4628,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 25],
+            ["hip", -1.35, -0.85, 25, 17.2, 17.2, 38, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4628,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 25],
+            ["hip", -1.35, -0.85, 25, 17.2, 17.2, 38, 2]
+          ]
+        }
+      ]
+    },
+    "house-368": {
+      "name": "house 368 · block-and-roof",
+      "measured": {
+        "sprite": 4631,
+        "width": 64,
+        "height": 93,
+        "offset": [
+          -31,
+          -62
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 61,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4631,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 12],
+            ["hip", -1.35, -0.85, 12, 17.2, 17.2, 49, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4631,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 12],
+            ["hip", -1.35, -0.85, 12, 17.2, 17.2, 49, 2]
+          ]
+        }
+      ]
+    },
+    "house-372": {
+      "name": "house 372 · block-and-roof",
+      "measured": {
+        "sprite": 4634,
+        "width": 64,
+        "height": 53,
+        "offset": [
+          -31,
+          -22
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 21,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4634,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 20, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4634,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 20, 2]
+          ]
+        }
+      ]
+    },
+    "house-376": {
+      "name": "house 376 · block-and-roof",
+      "measured": {
+        "sprite": 4637,
+        "width": 64,
+        "height": 85,
+        "offset": [
+          -31,
+          -54
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 53,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4637,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 17],
+            ["hip", -1.35, -0.85, 17, 17.2, 17.2, 36, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4637,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 17],
+            ["hip", -1.35, -0.85, 17, 17.2, 17.2, 36, 2]
+          ]
+        }
+      ]
+    },
+    "house-380": {
+      "name": "house 380 · block-and-roof",
+      "measured": {
+        "sprite": 4640,
+        "width": 64,
+        "height": 61,
+        "offset": [
+          -31,
+          -30
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 29,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4640,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 8],
+            ["hip", -1.35, -0.85, 8, 17.2, 17.2, 21, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4640,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 8],
+            ["hip", -1.35, -0.85, 8, 17.2, 17.2, 21, 2]
+          ]
+        }
+      ]
+    },
+    "house-384": {
+      "name": "house 384 · block-and-roof",
+      "measured": {
+        "sprite": 4643,
+        "width": 64,
+        "height": 77,
+        "offset": [
+          -31,
+          -46
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 45,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4643,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 22],
+            ["hip", -1.35, -0.85, 22, 17.2, 17.2, 23, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4643,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 22],
+            ["hip", -1.35, -0.85, 22, 17.2, 17.2, 23, 2]
+          ]
+        }
+      ]
+    },
+    "house-388": {
+      "name": "house 388 · block-and-roof",
+      "measured": {
+        "sprite": 4646,
+        "width": 64,
+        "height": 58,
+        "offset": [
+          -31,
+          -27
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 26,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4646,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 8],
+            ["hip", -1.35, -0.85, 8, 17.2, 17.2, 18, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4646,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 8],
+            ["hip", -1.35, -0.85, 8, 17.2, 17.2, 18, 2]
+          ]
+        }
+      ]
+    },
+    "house-392": {
+      "name": "house 392 · block-and-roof",
+      "measured": {
+        "sprite": 4649,
+        "width": 64,
+        "height": 98,
+        "offset": [
+          -31,
+          -67
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 66,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4649,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 28],
+            ["hip", -1.35, -0.85, 28, 17.2, 17.2, 38, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4649,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 28],
+            ["hip", -1.35, -0.85, 28, 17.2, 17.2, 38, 2]
+          ]
+        }
+      ]
+    },
+    "house-396": {
+      "name": "house 396 · block-and-roof",
+      "measured": {
+        "sprite": 4653,
+        "width": 32,
+        "height": 86,
+        "offset": [
+          -31,
+          -55
+        ],
+        "footprint": 8,
+        "origin": [
+          9,
+          3.75
+        ],
+        "world_height": 70,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4653,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 9, 3.75, 0, 8, 8, 41],
+            ["hip", 8.4, 3.15, 41, 9.2, 9.2, 29, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4653,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 9, 3.75, 0, 8, 8, 41],
+            ["hip", 8.4, 3.15, 41, 9.2, 9.2, 29, 2]
+          ]
+        }
+      ]
+    },
+    "house-400": {
+      "name": "house 400 · block-and-roof",
+      "measured": {
+        "sprite": 4654,
+        "width": 64,
+        "height": 96,
+        "offset": [
+          -31,
+          -65
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 64,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4654,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 23],
+            ["hip", -1.35, -0.85, 23, 17.2, 17.2, 41, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4654,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 23],
+            ["hip", -1.35, -0.85, 23, 17.2, 17.2, 41, 2]
+          ]
+        }
+      ]
+    },
+    "house-404": {
+      "name": "house 404 · block-and-roof",
+      "measured": {
+        "sprite": 4658,
+        "width": 56,
+        "height": 92,
+        "offset": [
+          -27,
+          -62
+        ],
+        "footprint": 14,
+        "origin": [
+          0.75,
+          1.25
+        ],
+        "world_height": 64,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4658,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 14, 14, 26],
+            ["hip", 0.15, 0.65, 26, 15.2, 15.2, 38, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4658,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 14, 14, 26],
+            ["hip", 0.15, 0.65, 26, 15.2, 15.2, 38, 2]
+          ]
+        }
+      ]
+    },
+    "house-408": {
+      "name": "house 408 · block-and-roof",
+      "measured": {
+        "sprite": 4661,
+        "width": 64,
+        "height": 41,
+        "offset": [
+          -31,
+          -10
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 9,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4661,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 8, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4661,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 8, 2]
+          ]
+        }
+      ]
+    },
+    "house-412": {
+      "name": "house 412 · block-and-roof",
+      "measured": {
+        "sprite": 4664,
+        "width": 64,
+        "height": 70,
+        "offset": [
+          -31,
+          -39
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 38,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4664,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 7],
+            ["hip", -1.35, -0.85, 7, 17.2, 17.2, 31, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4664,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 7],
+            ["hip", -1.35, -0.85, 7, 17.2, 17.2, 31, 2]
+          ]
+        }
+      ]
+    },
+    "house-416": {
+      "name": "house 416 · block-and-roof",
+      "measured": {
+        "sprite": 4667,
+        "width": 64,
+        "height": 80,
+        "offset": [
+          -31,
+          -49
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 48,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4667,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 15],
+            ["hip", -1.35, -0.85, 15, 17.2, 17.2, 33, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4667,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 15],
+            ["hip", -1.35, -0.85, 15, 17.2, 17.2, 33, 2]
+          ]
+        }
+      ]
+    },
+    "house-420": {
+      "name": "house 420 · block-and-roof",
+      "measured": {
+        "sprite": 4670,
+        "width": 64,
+        "height": 85,
+        "offset": [
+          -31,
+          -54
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 53,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4670,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 18],
+            ["hip", -1.35, -0.85, 18, 17.2, 17.2, 35, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4670,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 18],
+            ["hip", -1.35, -0.85, 18, 17.2, 17.2, 35, 2]
+          ]
+        }
+      ]
+    },
+    "house-424": {
+      "name": "house 424 · block-and-roof",
+      "measured": {
+        "sprite": 4673,
+        "width": 64,
+        "height": 96,
+        "offset": [
+          -31,
+          -65
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 64,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4673,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 33],
+            ["hip", -1.35, -0.85, 33, 17.2, 17.2, 31, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4673,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 33],
+            ["hip", -1.35, -0.85, 33, 17.2, 17.2, 31, 2]
+          ]
+        }
+      ]
+    },
+    "house-428": {
+      "name": "house 428 · block-and-roof",
+      "measured": {
+        "sprite": 4694,
+        "width": 31,
+        "height": 72,
+        "offset": [
+          -15,
+          -50
+        ],
+        "footprint": 7.75,
+        "origin": [
+          3.13,
+          3.38
+        ],
+        "world_height": 56.5,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4694,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", 3.13, 3.38, 0, 7.75, 7.75, 4.5],
+            ["hip", 2.53, 2.78, 4.5, 8.95, 8.95, 52, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4694,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", 3.13, 3.38, 0, 7.75, 7.75, 4.5],
+            ["hip", 2.53, 2.78, 4.5, 8.95, 8.95, 52, 2]
+          ]
+        }
+      ]
+    },
+    "house-432": {
+      "name": "house 432 · block-and-roof",
+      "measured": {
+        "sprite": 4696,
+        "width": 64,
+        "height": 47,
+        "offset": [
+          -31,
+          -16
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 15,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4696,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 14, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4696,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 1],
+            ["hip", -1.35, -0.85, 1, 17.2, 17.2, 14, 2]
+          ]
+        }
+      ]
+    },
+    "house-436": {
+      "name": "house 436 · block-and-roof",
+      "measured": {
+        "sprite": 4698,
+        "width": 26,
+        "height": 31,
+        "offset": [
+          -12,
+          -9
+        ],
+        "footprint": 6.5,
+        "origin": [
+          4.25,
+          4.75
+        ],
+        "world_height": 18,
+        "template": "block-and-roof"
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4698,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 4.25, 4.75, 0, 6.5, 6.5, 12],
+            ["hip", 3.65, 4.15, 12, 7.7, 7.7, 6, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4698,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 4.25, 4.75, 0, 6.5, 6.5, 12],
+            ["hip", 3.65, 4.15, 12, 7.7, 7.7, 6, 2]
+          ]
+        }
+      ]
+    }
+  }
+}

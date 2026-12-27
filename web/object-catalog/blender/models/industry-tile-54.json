@@ -1,0 +1,11 @@
+{"parts":[
+ {"name":"floor","type":"box","lo":[0,0,0],"hi":[10,0.3,16],"rear":[8,31],"fill":[8,31]},
+ {"name":"floor","type":"box","lo":[10,0,6],"hi":[16,0.3,16],"rear":[8,31],"fill":[8,31]},
+ {"name":"pit","type":"box","lo":[10,0,0],"hi":[16,0.3,6],"rear":[48,31],"fill":[48,31]},
+ {"name":"barn","type":"box","lo":[5,0,8],"hi":[16,6,14],"id":"b","rear":[27,40],"fill":[27,40]},
+ {"name":"barnroof","type":"gable","on":"b","axis":"x","rise":2.6,"count":1,"over":0,"rear":[27,40],"fill":[27,40]},
+ {"name":"chimney","type":"cyl","a":[5.75,0,6.5],"b":[5.75,29,6.5],"r":0.95,"n":12},
+ {"name":"shaft","type":"cyl","a":[7.85,0,6.4],"b":[7.85,13,6.4],"r":0.95,"n":12},
+ {"name":"shaft","type":"cyl","a":[9.95,0,6.4],"b":[9.95,13,6.4],"r":0.95,"n":12},
+ {"name":"column","type":"box","lo":[16.45,0,4.25],"hi":[17.35,9.8,5.15],"free":true}
+]}

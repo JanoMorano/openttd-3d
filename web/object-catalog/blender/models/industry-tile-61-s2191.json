@@ -1,0 +1,17 @@
+{"parts":[
+ {"name":"yard","type":"box","lo":[0,0,0],"hi":[16,0.3,16],"lock":true,"rear":[39,10],"fill":[39,10]},
+ {"name":"hall-back","type":"box","lo":[-0.2,0,12.4],"hi":[0.3,8,13.2],"free":true,"rear":[34,14],"fill":[34,14]},
+ {"name":"hall-back","type":"box","lo":[-0.2,0,11.4],"hi":[0.3,4.5,12.4],"free":true,"rear":[34,14],"fill":[34,14]},
+ {"name":"hall-back","type":"lean","lo":[-0.2,0,6.5],"hi":[0.3,4.5,11.4],"side":"z1","ridge":7.4,"free":true,"rear":[34,14],"fill":[34,14]},
+ {"name":"hall-back","type":"box","lo":[-0.2,0,0],"hi":[0.3,4,6.5],"free":true,"rear":[34,14],"fill":[34,14]},
+ {"name":"back","type":"lean","lo":[-0.2,0,-0.5],"hi":[6.9,3.2,0],"side":"x1","ridge":4.6,"free":true,"rear":[34,14],"fill":[34,14]},
+ {"name":"back","type":"box","lo":[8.4,0,-0.5],"hi":[10.9,5.6,0],"free":true,"rear":[34,14],"fill":[34,14]},
+ {"name":"hall-front","type":"box","lo":[-0.2,0,13.2],"hi":[4.2,7.6,13.7],"free":true,"rear":[34,14],"fill":[34,14]},
+ {"name":"hall-side","type":"box","lo":[3.7,0,12.2],"hi":[4.2,7.6,13.2],"free":true,"rear":[40,14],"fill":[40,14]},
+ {"name":"hall-side","type":"box","lo":[3.7,0,5.8],"hi":[4.2,4.6,8.7],"free":true,"rear":[40,14],"fill":[40,14]},
+ {"name":"annex-front","type":"box","lo":[4.2,0,5.8],"hi":[5.9,3.4,6.3],"free":true,"rear":[34,14],"fill":[34,14]},
+ {"name":"annex-front","type":"lean","lo":[7.5,0,5.8],"hi":[10.9,3.8,6.3],"side":"x1","ridge":5.8,"free":true,"rear":[34,14],"fill":[34,14]},
+ {"name":"annex-side","type":"lean","lo":[10.4,0,2.7],"hi":[10.9,3.6,5.8],"side":"z1","ridge":5.8,"free":true,"rear":[40,14],"fill":[40,14]},
+ {"name":"annex-side","type":"box","lo":[10.4,0,0],"hi":[10.9,5,1.1],"free":true,"rear":[40,14],"fill":[40,14]},
+ {"name":"bricks","type":"box","lo":[12.2,0.3,0.8],"hi":[14.7,5,4],"rear":[40,14]}
+]}

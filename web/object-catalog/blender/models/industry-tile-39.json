@@ -1,0 +1,11 @@
+{"parts":[
+ {"name":"wall","type":"box","lo":[1.5,0,7.9],"hi":[10.9,22,16],"id":"a","rear":[31,38]},
+ {"name":"wall-b","type":"box","lo":[10.9,0,0],"hi":[16,22,7.9],"id":"b","rear":[31,38]},
+ {"name":"roof","type":"gable","on":"a","axis":"z","rise":3.8,"over":0,"rear":[17,32]},
+ {"name":"roof-b","type":"gable","on":"b","axis":"x","rise":3.8,"over":0,"rear":[40,28]},
+ {"name":"boiler","type":"box","lo":[1.5,0,0],"hi":[10.9,4.5,7.9],"rear":[31,38]},
+ {"name":"boiler-link","type":"box","lo":[5.8,4.5,2.3],"hi":[10.9,10.5,7.9],"rear":[31,38]},
+ {"name":"chimney","type":"cyl","a":[4.2,4.5,5.7],"b":[4.2,41.5,5.7],"r":1.06,"n":12,"rear":[23,15]},
+ {"name":"chimney","type":"cyl","a":[7,10.5,6],"b":[7,34.5,6],"r":1.06,"n":12,"rear":[23,15]},
+ {"name":"chimney","type":"cyl","a":[9,10.5,3.5],"b":[9,48.1,3.5],"r":1.06,"n":12,"rear":[23,15]}
+]}

@@ -1,0 +1,16 @@
+{"parts":[
+ {"type":"cyl","name":"trunk","a":[3,0,6],"b":[3,12,6],"r":0.9,"r2":0.7,"n":8,"rear":[10,28],"fill":[10,28]},
+ {"type":"sphere","name":"crown","c":[3.2,18,5.8],"r":3.75,"sy":2.45,"n":10,"rear":[17,18]},
+ {"type":"sphere","name":"crown","c":[3.2,27.3,5.7],"r":3.3,"sy":2.6,"n":10,"rear":[17,18]},
+ {"type":"box","name":"house-wall","lo":[6.05,0,4.8],"hi":[14,8.6,9.25],"rear":[8,44]},
+ {"type":"box","name":"house-wall","lo":[6.05,0,9.1],"hi":[11,8.6,14.450000000000001],"rear":[8,44]},
+ {"type":"gable","name":"house-wall","axis":"z","lo":[6.05,8.6,7.949999999999999],"hi":[11,8.6,14.450000000000001],"ridge":14.5,"rear":[8,44]},
+ {"type":"gable","name":"house-wall","axis":"x","lo":[9.625,8.6,4.8],"hi":[14,8.6,9.25],"ridge":14.5,"rear":[8,44]},
+ {"type":"gable","name":"house-wall","axis":"x","lo":[8.625,7.6,10.7],"hi":[11.15,7.6,13.6],"ridge":12.6,"rear":[8,44]},
+ {"type":"hip","name":"house-roof","lo":[5.85,8.6,4.6],"hi":[11.2,8.6,9.45],"ridge":14.9,"inset":[9,9],"rear":[17,31]},
+ {"type":"gable","name":"house-roof","axis":"z","lo":[5.85,8.6,6.949999999999999],"hi":[11.2,8.6,14.4],"ridge":14.9,"rear":[17,31]},
+ {"type":"gable","name":"house-roof","axis":"x","lo":[8.625,8.6,4.6],"hi":[13.95,8.6,9.45],"ridge":14.9,"rear":[17,31]},
+ {"type":"gable","name":"house-roof","axis":"x","lo":[8.625,7.699999999999999,10.55],"hi":[11.1,7.699999999999999,13.75],"ridge":13.1,"rear":[17,31]},
+ {"type":"box","name":"chimney","lo":[7.2,10,7.95],"hi":[8.1,16.1,8.85],"rear":[8,44]},
+ {"type":"box","name":"garden-wall","lo":[11,0,13.9],"hi":[21.4,2.8,14.4],"free":true}
+]}

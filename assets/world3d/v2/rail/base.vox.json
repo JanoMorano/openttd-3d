@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "voxel-base-rail",
+  "tile_size": 1,
+  "height_step": 0.25,
+  "voxel_size": 0.03125,
+  "colours": [
+    [[105,103,92,255],[91,65,41,255],[164,171,178,255]],
+    [[105,103,92,255],[78,85,90,255],[164,171,178,255]],
+    [[154,148,125,255],[94,92,85,255],[188,181,157,255]],
+    [[111,116,119,255],[66,72,77,255],[158,170,180,255]]
+  ],
+  "provenance": {
+    "license": "GPL-2.0-only",
+    "native_authority": "src/table/railtypes.h",
+    "families": ["RAIL","ELRL","MONO","MGLV"],
+    "repository": "https://github.com/OpenTTD/OpenGFX",
+    "version": "8.0",
+    "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+    "copyright": "Copyright (C) 2007-2016 by the OpenGFX team",
+    "credits": "Rail and monorail: Zephyris; maglev: Zephyris, 2006TTD, planetmaker. Full original credits: m1/reference/OpenGFX-authoroverview.csv.",
+    "license_path": "assets/world3d/v2/m1/reference/OpenGFX-LICENSE.txt",
+    "references": [
+      {"path":"sprites/base/base-1005-rail-infra.pnml","sha256":"669a9448e26ccc1484c6126881b3d55fcd15676bec209035d1c70a14f1a286ea"},
+      {"path":"sprites/png/infrastructure/infra06.png","sha256":"d09a27740f128b1d904b7234cd0fe9edef25434f7b970328fe9df0e3b23b0300"},
+      {"path":"sprites/png/infrastructure/rail/monorail_tracks_temperate.png","sha256":"16da624b8ba1598797cf07eba7e06213f6005e1d459058cfd2c549ef2c7e7e2b"},
+      {"path":"sprites/png/infrastructure/rail/maglev_tracks_temperate.png","sha256":"fa403157fb5da7ed2444cfaf49ed46dfe0754f3ce97c2cbbb264911bf80a8ca7"}
+    ],
+    "authoring": "OpenTTD-3D with Codex, 2026-10-23: original solid voxel geometry adapting pinned reference palette, sleepers, metal rails, catenary, central monorail beam and maglev guideway. No runtime sprite or exact palette-index claim.",
+    "newgrf": null
+  }
+}

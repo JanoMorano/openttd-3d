@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Návrh objektu · OpenTTD 3D</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="house-0-study.css">
+<header><a href="/" class="brand">OpenTTD<span> / 3D</span></a><a href="/">← Zpět do katalogu</a></header>
+<main class="study"><p class="eyebrow" id="identity"></p><h1 id="name">Návrh objektu</h1><p id="kind" class="badge"></p><p class="lead" id="description"></p>
+<p class="study-note">Automatický výchozí návrh k posouzení. Prostorový tvar vychází ze současného modelu; UV materiály jsou přiřazené automaticky ze skutečných OpenGFX výřezů. Přesnost povrchů a vzhledu není schválená. Varianty jsou původní exportované stavy/layouty, nikoli nově vymyšlené fáze stavby.</p>
+<section><h2>Originální podklady · OpenGFX 8.0</h2><div class="sprite-strip" id="originals"></div></section>
+<section class="phase-detail"><h2>Návrh · čtyři pohledy</h2><div class="study-controls"><label>Varianta <select id="variant" aria-label="Varianta návrhu"></select></label><label><input type="checkbox" id="texture" checked> UV textura</label></div><p id="status" role="status">Načítám…</p><div class="views" id="draft-views"></div></section>
+<details class="study-provenance"><summary>Původ materiálů a export</summary><p id="proof"></p><p><a id="model-link" download>Model JSON</a> · <a id="atlas-link" download>Atlas PNG</a> · <a id="manifest-link" download>Manifest objektu</a></p></details>
+</main><dialog><button class="close" aria-label="Zavřít zvětšený náhled">Zavřít ×</button><div id="enlarged"></div></dialog><script type="module" src="object-study.js"></script></html>

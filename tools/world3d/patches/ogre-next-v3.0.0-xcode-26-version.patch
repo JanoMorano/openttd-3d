@@ -1,0 +1,27 @@
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -325,8 +325,10 @@ if (OGRE_BUILD_PLATFORM_APPLE_IOS)
+   # Set build variables
+   set(XCODE_ATTRIBUTE_SDKROOT iphoneos)
+   if(CMAKE_GENERATOR STREQUAL "Unix Makefiles")
+-    execute_process(COMMAND xcodebuild -version -sdk "${XCODE_ATTRIBUTE_SDKROOT}" Path | head -n 1 OUTPUT_VARIABLE CMAKE_OSX_SYSROOT)
+-    string(REGEX REPLACE "(\r?\n)+$" "" CMAKE_OSX_SYSROOT "${CMAKE_OSX_SYSROOT}")
++    execute_process(
++      COMMAND xcrun --sdk "${XCODE_ATTRIBUTE_SDKROOT}" --show-sdk-path
++      OUTPUT_VARIABLE CMAKE_OSX_SYSROOT
++      OUTPUT_STRIP_TRAILING_WHITESPACE)
+   else()
+     set(CMAKE_OSX_SYSROOT iphoneos)
+   endif()
+@@ -389,7 +391,9 @@ elseif (APPLE AND NOT OGRE_BUILD_PLATFORM_APPLE_IOS)
+   set(XCODE_ATTRIBUTE_SDKROOT macosx)
+   if(CMAKE_GENERATOR STREQUAL "Unix Makefiles")
+-    execute_process(COMMAND xcodebuild -version -sdk "${XCODE_ATTRIBUTE_SDKROOT}" Path | head -n 1 OUTPUT_VARIABLE CMAKE_OSX_SYSROOT)
+-    string(REGEX REPLACE "(\r?\n)+$" "" CMAKE_OSX_SYSROOT "${CMAKE_OSX_SYSROOT}")
++    execute_process(
++      COMMAND xcrun --sdk "${XCODE_ATTRIBUTE_SDKROOT}" --show-sdk-path
++      OUTPUT_VARIABLE CMAKE_OSX_SYSROOT
++      OUTPUT_STRIP_TRAILING_WHITESPACE)
+   else()
+     set(CMAKE_OSX_SYSROOT macosx)
+   endif()

@@ -1,0 +1,11 @@
+{"parts":[
+ {"name":"yard","type":"box","lo":[0,0,0],"hi":[16,0.3,16],"lock":true,"rear":[27,21],"fill":[27,21]},
+ {"name":"chimney","type":"box","lo":[0.8,0,14],"hi":[3.8,26.2,14.6],"free":true},
+ {"name":"chimney","type":"box","lo":[0.8,0,11.6],"hi":[3.8,26.2,12.2],"free":true},
+ {"name":"chimney","type":"box","lo":[0.8,0,12.2],"hi":[1.4,26.2,14],"free":true},
+ {"name":"chimney","type":"box","lo":[3.1999999999999997,0,12.2],"hi":[3.8,26.2,14],"free":true},
+ {"name":"chimney-small","type":"box","lo":[0.8,0,9.65],"hi":[3.8,24,10.25],"free":true},
+ {"name":"chimney-small","type":"box","lo":[0.8,0,7.25],"hi":[3.8,24,7.85],"free":true},
+ {"name":"chimney-small","type":"box","lo":[0.8,0,7.85],"hi":[1.4,24,9.65],"free":true},
+ {"name":"chimney-small","type":"box","lo":[3.1999999999999997,0,7.85],"hi":[3.8,24,9.65],"free":true}
+]}

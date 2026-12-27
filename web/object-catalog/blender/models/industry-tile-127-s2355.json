@@ -1,0 +1,9 @@
+{"parts":[
+ {"name":"yard","type":"box","lo":[0,0,0],"hi":[16,0.3,16],"fill":[16,8]},
+ {"name":"post","type":"box","lo":[5.7,0,11.2],"hi":[6.7,5.5,12.2],"rear":[28,10],"free":true},
+ {"name":"post","type":"box","lo":[5.7,0,6.2],"hi":[6.7,5.5,7.2],"rear":[28,10],"free":true},
+ {"name":"post","type":"box","lo":[15.8,0,11.2],"hi":[16.8,5.5,12.2],"rear":[28,10],"free":true},
+ {"name":"post","type":"box","lo":[15.8,0,6.2],"hi":[16.8,5.5,7.2],"rear":[28,10],"free":true},
+ {"name":"hall-floor","type":"box","lo":[14.9,0,0],"hi":[16,0.35,1.65]},
+ {"name":"hall-foot","type":"box","lo":[14.2,0,0],"hi":[14.9,3.6,1.75],"rear":[28,10]}
+]}

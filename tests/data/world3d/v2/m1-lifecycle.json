@@ -1,0 +1,12 @@
+{
+  "schema": "openttd-v2-m1-lifecycle-1",
+  "cycles_per_profile": 5,
+  "backing_profiles": [1, 2],
+  "seed": 202512,
+  "map_log2": 6,
+  "incremental_rss_limit_bytes": 805306368,
+  "metal_limit_bytes": 536870912,
+  "memory_reference_logical": [1920, 1080],
+  "timeout_seconds": 180,
+  "required": ["native-progress-cancel", "restart", "settled-world", "focus-during-held-input", "resize-during-pan", "fullscreen-during-pan", "return-menu-live-baseline", "zero-classic-since-boot"]
+}

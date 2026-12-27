@@ -1,0 +1,967 @@
+{
+  "schema": 1,
+  "task": "W38-002",
+  "spec": "V2",
+  "result": "pass",
+  "date": "2026-10-21",
+  "baseline_origin": "first-reviewed-M1-native-matrix",
+  "climates": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "yaws": [
+    45,
+    135,
+    225,
+    315
+  ],
+  "seed": 202512,
+  "map": [
+    64,
+    64
+  ],
+  "metric": "8x8-box-linear-RGB-SSIM-semantic-foreground",
+  "threshold": 0.995,
+  "min_ssim": 0.9999866377487688,
+  "id_oracle": {
+    "world": "full native owner key, layer and epoch",
+    "ui": "control and layer plus exact own presented scene revision; process revision counts may differ",
+    "ties": "canonical full-key order in diagnostic pass only"
+  },
+  "review": {
+    "status": "reviewed",
+    "method": "primary agent checks captured output as foreign output",
+    "user_gate": "pending-W38-GATE",
+    "notes": [
+      "Reviewed actual menu, generation form, native progress, settings and four world yaws for all climates.",
+      "Geometry, palettes and source simulation unchanged. Snow, desert and Toyland palette/vegetation differ; tree volume, slopes, shore and bevelled text remain genuine geometry.",
+      "No changed baseline or automatic replacement on RED; prior failed run/comparison retained.",
+      "Not final lighting polish, performance, offline installed app or end-user acceptance."
+    ]
+  },
+  "runs": [
+    {
+      "report": "build/v2/W38-002/matrix-4/result.json",
+      "executable_sha256": "459fa2cd60add7dcde0221764fadfb5e15b512b173a1c45e432e019dc16f54df",
+      "exit": {
+        "code": 0,
+        "signal": null,
+        "timedOut": false
+      },
+      "elapsed_ms": 8997
+    },
+    {
+      "report": "build/v2/W38-002/matrix-5/result.json",
+      "executable_sha256": "459fa2cd60add7dcde0221764fadfb5e15b512b173a1c45e432e019dc16f54df",
+      "exit": {
+        "code": 0,
+        "signal": null,
+        "timedOut": false
+      },
+      "elapsed_ms": 8462
+    }
+  ],
+  "captures": [
+    {
+      "name": "menu",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "cc6c471ef595b64f3ed69e4a1a1c155db1457b610d82ca456b6a3b8589b8813e",
+      "colour_sha256": "cf71aef39514a73c98afc0ef1b6ff5ea3621c0b0347ac9719eedab799cfd3f22",
+      "ids_sha256": "fec6ab5c5eda2a85c302a2c1cc21a0d19da11d5763479369710d8e3a343e2446",
+      "depth_sha256": "5e8c27b36dfb073537dcbd51d458cddc7c54081f5f4c02a04549d19b6ea4ead3",
+      "keys_sha256": "c7559d0b8e15997e473a716abf515d224c7ce58fee374d3ee8d1d32eecbb1af8",
+      "key_count": 17,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "generation-form-c0",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "2aba121550225656f53cb167e6daadc68f034c79701432112cf0da936aa585a9",
+      "colour_sha256": "b974a6d70a5d5cc927c7e3610ec0da392a35596f8721a9610b7df19d0a117e63",
+      "ids_sha256": "c890b8ed2321cabe2073098c7b283b8572e960fc636df0bd909f428de5f0185f",
+      "depth_sha256": "e518222a996378633d6652cc5d1a592221d0605f1771399dfb4295bf5c210d84",
+      "keys_sha256": "0221686312646693f4ab600c06775b9a2e2b5d88c1a77d5a8453fbed65800cea",
+      "key_count": 24,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "progress-c0",
+      "phase": 2,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "4f01c4b49b2b84a35e2216ec59dab822e634799534e13995d17f6e43bf3d348b",
+      "colour_sha256": "c72f09fcda4d33dc639b2a9e4a0c0e0f679942db32e852b54b0eff5ec16ff449",
+      "ids_sha256": "51fbc69b5e40ef927c80886f49ea3df0fba0f552ff0b40d83d986c0df742443f",
+      "depth_sha256": "5ee2111f45aab5208989037b822aee9d18805e574dc5e86a2627a06f1d136c96",
+      "keys_sha256": "c06508a04e2173640a63b6a4bcd2d3b9e5042d65e479ee2c41701f5c69a99de2",
+      "key_count": 6,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c0-y0",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          18.521446228027344,
+          26.462865829467773,
+          18.521446228027344
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "af628f1e79f45676522492b20861fa2a9b7709143a3f3919782c5c9e720a1cc5",
+      "colour_sha256": "280f82011d732988f592d12d442514d2c1c608231bd63cc123ebbc0f0746408d",
+      "ids_sha256": "51de1192eea1fd9a07b42727cb284f4a5f85be0b7ec1743153c917009e253cbf",
+      "depth_sha256": "be9ecb25205f9946eecaf554bcd57c5324ff9c73ad258a4868af8b570d92ccd9",
+      "keys_sha256": "9e91e5309771cbde12e7996c12dad6da71c97e43a59989a84ad7ab560da62216",
+      "key_count": 326,
+      "ssim": 0.9999985604273459,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c0-y1",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          44.478553771972656,
+          26.462865829467773,
+          18.521446228027344
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "2eec2cba1f69d75885c5c306d3d2998d75ea70814bb4c7cf92a7a4d6ecd211a8",
+      "colour_sha256": "4afdb6d667478d07840f56e03f8384e4046645ae5506cf39b28f8bfb90cad062",
+      "ids_sha256": "a403de930c8df7752fb4f81de421a4ba364b76396ace0b6ac14e2bd5e29a7721",
+      "depth_sha256": "e8a5e642fe4470e57a0d5a58c796e42d228821da463899773148c357c4149c26",
+      "keys_sha256": "9e91e5309771cbde12e7996c12dad6da71c97e43a59989a84ad7ab560da62216",
+      "key_count": 326,
+      "ssim": 0.9999996713544907,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c0-y2",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          44.478553771972656,
+          26.462865829467773,
+          44.478553771972656
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "5d1e3e01692ec0e370b47e1959fd312a06072c48522734006140519c4823c096",
+      "colour_sha256": "117fae4a15488e1b539652d56c82448de23366e602caab27723b400d6f3ea7fa",
+      "ids_sha256": "e9697de8ba80a3c5c6d8aca749cb63232c57b87a08d08b99cfe316e29ca5dd8c",
+      "depth_sha256": "41150965ba20aeb4de8411a43fb8c744df6fbf8d47ef7736bd0a2311904fb699",
+      "keys_sha256": "9e91e5309771cbde12e7996c12dad6da71c97e43a59989a84ad7ab560da62216",
+      "key_count": 326,
+      "ssim": 0.9999992839742328,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c0-y3",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          18.521446228027344,
+          26.462865829467773,
+          44.478553771972656
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "c95eecee12964c4d561fcafc1c917db92cbf1710a6f3da042e260217bc6f57aa",
+      "colour_sha256": "85ebe950120e8afaaca292bdcbd2c27201771a9dca7bcc1ff2f6774e10d6870a",
+      "ids_sha256": "dc4c79a878a1ff3d193637e0b441cb79665447d091e9dff02e4af435b3dd5cb8",
+      "depth_sha256": "333ade5baf64fe48eea080c209068df9c94ca32243ef1c1b20922f5ca220d1bb",
+      "keys_sha256": "9e91e5309771cbde12e7996c12dad6da71c97e43a59989a84ad7ab560da62216",
+      "key_count": 326,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "returned-menu-c0",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "15930f33e24daf4d3a103536324d79eb0a2cff502abebf7c315a60bc184dd032",
+      "colour_sha256": "4fd1416c982a3b226a543457637074fc5f9374a12911983fd41de1bded9fe11d",
+      "ids_sha256": "3ae855f8be772632c5772bb68cebc67f7498bebe0ecc02bd6475cbaca22b0fd8",
+      "depth_sha256": "2113ba62695a0421b848c2f10aee8749a6ac6ef7ffb398584d6c1ba8d22a8031",
+      "keys_sha256": "987caa662b3002ec88deebce3aa445218707e2db7ee91363971dc225d3425980",
+      "key_count": 17,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "generation-form-c1",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "5a6eaf1a5ef662cc283cc94fdc2c71af47e9de9c5693ff0ffd636d61a775cc76",
+      "colour_sha256": "d62f1c24d4a21ffc4351b6137967b3908b19d4e6e55cd1f0b237b13f8c4c2461",
+      "ids_sha256": "7a8c02ec1fd76418d4feeadcb55c5d1cb3ec9c39d29003ac46628298f0f74584",
+      "depth_sha256": "e278bfb97de61fe41f6f3d947d0b33b6eb41969176dbcdbffbc445051ea2446c",
+      "keys_sha256": "5ea267226f2fd7fad0cd7a37c0b7cae4c74042ab3cdc44f8ee65cdcff477e2cf",
+      "key_count": 24,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "progress-c1",
+      "phase": 2,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "4f01c4b49b2b84a35e2216ec59dab822e634799534e13995d17f6e43bf3d348b",
+      "colour_sha256": "c72f09fcda4d33dc639b2a9e4a0c0e0f679942db32e852b54b0eff5ec16ff449",
+      "ids_sha256": "51fbc69b5e40ef927c80886f49ea3df0fba0f552ff0b40d83d986c0df742443f",
+      "depth_sha256": "5ee2111f45aab5208989037b822aee9d18805e574dc5e86a2627a06f1d136c96",
+      "keys_sha256": "3ccc316f9f21efc31e1f40240e410d1065dfb4972582076a77328dae64d560a0",
+      "key_count": 6,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c1-y0",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          18.521446228027344,
+          26.462865829467773,
+          18.521446228027344
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "1235ad063697fb3704b79bce58699749b4531dba118bb5f3f0666402aa828494",
+      "colour_sha256": "fde5af8d71c5876ea83426b5a0856e20a981d2a3911b147a3aa725b2ff849adb",
+      "ids_sha256": "3c93ca3bd14ec729b9a31763db9e104d1b8f8d5bdda8e59200ab2a97c4256f73",
+      "depth_sha256": "c55c192d9e9ea5d59e2477802d6bac74f318a03d61ef092612cc9ea256eae1ae",
+      "keys_sha256": "d4ae19b7ba6cb4b97de556dd3b197ec1ab27e2f67c796420baf96d763eb5cd15",
+      "key_count": 219,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c1-y1",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          44.478553771972656,
+          26.462865829467773,
+          18.521446228027344
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "c3cb4518276261cc413ea45a39d5b1c3bddba41cfc31f002688acc15c589b066",
+      "colour_sha256": "81cb492a60b1983839ff8b74ea3c9906a3cffc84d5ea2d826dc3b59657e4b9df",
+      "ids_sha256": "13a06fa5dd10be1b454e7251b69cddff82ae6e791692594ef3b8d79d80320af6",
+      "depth_sha256": "77d1b1a5c9bd0f48fe26f730bf333945bcb367c347421dc84d07daa05252da38",
+      "keys_sha256": "d4ae19b7ba6cb4b97de556dd3b197ec1ab27e2f67c796420baf96d763eb5cd15",
+      "key_count": 219,
+      "ssim": 0.9999996674206784,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c1-y2",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          44.478553771972656,
+          26.462865829467773,
+          44.478553771972656
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "1019fa439ab99cd72a018fb8348b364210270d49692ac0262ea346ff92a3a995",
+      "colour_sha256": "febe871b51b7dbb3b7bb237160b82a5ca812f7a5344b52355f2d7a2fa1ff4cbf",
+      "ids_sha256": "60095d617fff916e9a183f32a742917c9a2531bf382daa7552b1af32c1442a42",
+      "depth_sha256": "59fb0844cc578099ad9c2234113db4622f1e0fa1015c7d9524e4903f2ebd713b",
+      "keys_sha256": "d4ae19b7ba6cb4b97de556dd3b197ec1ab27e2f67c796420baf96d763eb5cd15",
+      "key_count": 219,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c1-y3",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          18.521446228027344,
+          26.462865829467773,
+          44.478553771972656
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "d26198426e0e84a49fe04a64b67a7d4031d1840da38893d43d3846926afe0c7a",
+      "colour_sha256": "4ea28a0fd391f403fd64e28a4833608af963be582653a9829cae5b3702eefdc2",
+      "ids_sha256": "4b4cd51e5710e33ba125a6d4a18308528d448aa8ed2f880a6aa819c7ed53f0f2",
+      "depth_sha256": "148dabdb585471aa11c6c1026ae36f727dbcb0fbc819c99070a33d2181e4bad0",
+      "keys_sha256": "d4ae19b7ba6cb4b97de556dd3b197ec1ab27e2f67c796420baf96d763eb5cd15",
+      "key_count": 219,
+      "ssim": 0.9999990702948354,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "returned-menu-c1",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "15930f33e24daf4d3a103536324d79eb0a2cff502abebf7c315a60bc184dd032",
+      "colour_sha256": "4fd1416c982a3b226a543457637074fc5f9374a12911983fd41de1bded9fe11d",
+      "ids_sha256": "3ae855f8be772632c5772bb68cebc67f7498bebe0ecc02bd6475cbaca22b0fd8",
+      "depth_sha256": "2113ba62695a0421b848c2f10aee8749a6ac6ef7ffb398584d6c1ba8d22a8031",
+      "keys_sha256": "2d7340a2d847258f5704200bea94f0050d2d660ecea298ea55ae918fae654c5c",
+      "key_count": 17,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "generation-form-c2",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "c2e5856f4549f777e0a4d8d9179ad2911d1fe17f0183e2ab3f90ae1262819bea",
+      "colour_sha256": "b8bf0c984974d9f88e1d268ad5f9bc6c049384e2adc0e73014ef528ac2af18ef",
+      "ids_sha256": "46ea04bed4576d018d9573e62e9ac7edabd8d7ec8a7e1a14d997a303d46c1b86",
+      "depth_sha256": "f4744e2d7fbad978544ae587e67f4a2b0a603ad3d0820f2c02cc11f33ec1c848",
+      "keys_sha256": "5b7efd2583fa08325c0cf1474deb908667639e040787dfb17ef5dab5e4e979e8",
+      "key_count": 24,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "progress-c2",
+      "phase": 2,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "940fb594852eabe0fac2bd6d57e57c81c550e8a4c7144a38deeef9bb480e0a94",
+      "colour_sha256": "84ab4c70c8fb7c42e9bd6ced115a59b3de11774826f024c75982ec0abd0a2459",
+      "ids_sha256": "18423a7890a6604556f89c218cbb9a05fbcf2f0a737148de6f523b62c7a13876",
+      "depth_sha256": "99fe1a8a7803ef12dec8ea6b689f999297fb0086d40a1695ebedadf2183d2990",
+      "keys_sha256": "4d65ffdca1e3bf09eb84beefc12df6b9b19e9b179569f7990a15346e0d60abac",
+      "key_count": 6,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c2-y0",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          18.521446228027344,
+          26.462865829467773,
+          18.521446228027344
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "435cb5412af039d7b4d8c1134beeea9f4f11e5fff20cf1e471a93ec21c60a7e0",
+      "colour_sha256": "9a26770e86a6061f5acf40f19619588cf9ff0795805e8e653fcd940f047c36cd",
+      "ids_sha256": "f17fcfa9cc8aeee31876287137c6b4d58464d4618c18162892307ddcd57bf05c",
+      "depth_sha256": "b4e59ade59d480e1af779320b2c4edc8e4248703e81b40c02a4e8a9dd8891145",
+      "keys_sha256": "632bcb1daf6d236bd557819bee44fd82ec743ee39e61d299a6165563db991d95",
+      "key_count": 193,
+      "ssim": 0.9999994660311616,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c2-y1",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          44.478553771972656,
+          26.462865829467773,
+          18.521446228027344
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "df23dfba717dfc7e810665c029029c6809424bf3042f827bdfc58927007dcb6a",
+      "colour_sha256": "0db3c2ae043d1730ec60ac6b67b96904497f783eb7b801c3c74131b54ff78308",
+      "ids_sha256": "55b90960ad2a361e98b23db93392dd94a28b1197863e31cbce9468a24c18f0a6",
+      "depth_sha256": "3c80665d27a2e9b909268a14ea246adb2e2635059205f302c3143fb5054b5e44",
+      "keys_sha256": "632bcb1daf6d236bd557819bee44fd82ec743ee39e61d299a6165563db991d95",
+      "key_count": 193,
+      "ssim": 0.9999993024624617,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c2-y2",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          44.478553771972656,
+          26.462865829467773,
+          44.478553771972656
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "4ec9ca81e47a569af64fc74491edb709ec8df37fd5397ac578e4c6db8de3feab",
+      "colour_sha256": "f68cdbf5509893a83d2c1c298f6ecfcf2bcbe193fa8670c83103f904d389c029",
+      "ids_sha256": "fe76f871ce854b85cde14ed3e899e1bcffc70eef03ff1531f81506b6660f51bd",
+      "depth_sha256": "3871a7a4892edf02e18801ed90c9c78144b5e8dddb427aa3bfd541fb4c662994",
+      "keys_sha256": "632bcb1daf6d236bd557819bee44fd82ec743ee39e61d299a6165563db991d95",
+      "key_count": 193,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c2-y3",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          18.521446228027344,
+          26.462865829467773,
+          44.478553771972656
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "d707413db3357be7244400a9dbefcfe78279836c3c8ca93b72cf785625f9ba30",
+      "colour_sha256": "c3ce74edc9b711596043d0ba6e14ecb962e22cbfec44fc9f7ab0576241db8ce7",
+      "ids_sha256": "18f6517366d7638e98992931b3e98fb5004a38c57fec5da4a69657b912ce26f8",
+      "depth_sha256": "a82ed64c0eeb091e88edd998f361e7012eb020cf373d2682999fc70eeaca3732",
+      "keys_sha256": "632bcb1daf6d236bd557819bee44fd82ec743ee39e61d299a6165563db991d95",
+      "key_count": 193,
+      "ssim": 0.9999958125388003,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "returned-menu-c2",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "15930f33e24daf4d3a103536324d79eb0a2cff502abebf7c315a60bc184dd032",
+      "colour_sha256": "4fd1416c982a3b226a543457637074fc5f9374a12911983fd41de1bded9fe11d",
+      "ids_sha256": "3ae855f8be772632c5772bb68cebc67f7498bebe0ecc02bd6475cbaca22b0fd8",
+      "depth_sha256": "2113ba62695a0421b848c2f10aee8749a6ac6ef7ffb398584d6c1ba8d22a8031",
+      "keys_sha256": "789c6aa1680f8151a3854e6c134631256bc42be33729397b43d6b2121461551b",
+      "key_count": 17,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "generation-form-c3",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "83be773b4014bf43ebb2e3f835ad9c781ca165f523751c9c5a5ef89e636c8f72",
+      "colour_sha256": "6b347904d327ce97a41964f5c75ac0e545a265a560edc41635583691faa0c193",
+      "ids_sha256": "df4aa9ce681c996705343ca3ae792a894b4bcc0733139c9deb814253264e0064",
+      "depth_sha256": "9399f127fc225083899286c7de10a7f63e5ba2b23e554ec6ce0688e08ee79300",
+      "keys_sha256": "c9446bbbe270dedf08766f7d61b4f2d12bbd58182d71f8326c386f87f236433e",
+      "key_count": 24,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "progress-c3",
+      "phase": 2,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "4f01c4b49b2b84a35e2216ec59dab822e634799534e13995d17f6e43bf3d348b",
+      "colour_sha256": "c72f09fcda4d33dc639b2a9e4a0c0e0f679942db32e852b54b0eff5ec16ff449",
+      "ids_sha256": "51fbc69b5e40ef927c80886f49ea3df0fba0f552ff0b40d83d986c0df742443f",
+      "depth_sha256": "5ee2111f45aab5208989037b822aee9d18805e574dc5e86a2627a06f1d136c96",
+      "keys_sha256": "b6610985f9e38e5c1f74f356d4b3b0039bace9e97ce686b920c0aadee44a4b19",
+      "key_count": 6,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c3-y0",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          18.521446228027344,
+          26.462865829467773,
+          18.521446228027344
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "e388d7f5118067a5a76bf16cad01c9d707dabd491a8848b0971fe00a03f518e2",
+      "colour_sha256": "d3b9b8cdaed45ab085be135c22a081c8d60f33ccd0d986bdbcaea8f6ec9cb3aa",
+      "ids_sha256": "d6df9b6020901266b28880459a2b66a71fe97bb6240772a481236916d03b7b77",
+      "depth_sha256": "412e4368eaec8b7f282bd275aa9489d1f8ab7d71f03cd76fff020f349bbf89e6",
+      "keys_sha256": "c36fa365609553fda380012b5ffbae3e24c0032c825823cef34b43cbb58f987d",
+      "key_count": 61,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c3-y1",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          44.478553771972656,
+          26.462865829467773,
+          18.521446228027344
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "ba656e5d7f461b8268b2921b23846b89ebb51858b1b074bc741618ee6cfffa8f",
+      "colour_sha256": "cf7fbd83e53550b8ca78893cb3da05f388a0b1c59e2f376b86c43ffda935d535",
+      "ids_sha256": "ffa14534e057a3937aba9fb06cab5c52749a42056978ed5270aeba550a7f809f",
+      "depth_sha256": "e1040853d4e9302032c851be19853f67362a25622c613d964316f65546d62f75",
+      "keys_sha256": "c36fa365609553fda380012b5ffbae3e24c0032c825823cef34b43cbb58f987d",
+      "key_count": 61,
+      "ssim": 0.9999866377487688,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c3-y2",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          44.478553771972656,
+          26.462865829467773,
+          44.478553771972656
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "76c00f7ed3fd285e5fb10946dbb5083c7f04a5d03bafe528b3313a22ebab5f2e",
+      "colour_sha256": "b4d5ba518b96ca6b68ed8df94559ff1a10447816f588d5705ba76076641c8566",
+      "ids_sha256": "bd34f37c725c45549f500fe72191588c64474a55ac6f433186f4ae3fb10bc539",
+      "depth_sha256": "9798b75e5ae77b3ac925eb9cb98db4abf70e30da8088abd5c8995eb45d34a7c3",
+      "keys_sha256": "c36fa365609553fda380012b5ffbae3e24c0032c825823cef34b43cbb58f987d",
+      "key_count": 61,
+      "ssim": 0.9999968296117506,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "world-c3-y3",
+      "phase": 3,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          18.521446228027344,
+          26.462865829467773,
+          44.478553771972656
+        ],
+        "target": [
+          31.5,
+          0.25,
+          31.5
+        ]
+      },
+      "sha256": "85b1b5573a86d81569cef0992311c563bd3f9366c508f6adfe7280c766c27ae7",
+      "colour_sha256": "d11c49766977f715b4ee5dce9f35e7dd61a1a6026767373a62e71caa84cfa1db",
+      "ids_sha256": "382177628734930617271b3ea70bb2d283bfb51eacf57a9e0bb29ecd0eb42a13",
+      "depth_sha256": "c84d0eeebed834662efa32813fed032b9d9387faae66752afff822e3206fe118",
+      "keys_sha256": "c36fa365609553fda380012b5ffbae3e24c0032c825823cef34b43cbb58f987d",
+      "key_count": 61,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "exact-full-world-key",
+      "exact_depth": true
+    },
+    {
+      "name": "returned-menu-c3",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "15930f33e24daf4d3a103536324d79eb0a2cff502abebf7c315a60bc184dd032",
+      "colour_sha256": "4fd1416c982a3b226a543457637074fc5f9374a12911983fd41de1bded9fe11d",
+      "ids_sha256": "3ae855f8be772632c5772bb68cebc67f7498bebe0ecc02bd6475cbaca22b0fd8",
+      "depth_sha256": "2113ba62695a0421b848c2f10aee8749a6ac6ef7ffb398584d6c1ba8d22a8031",
+      "keys_sha256": "8ab6297d411b357160889d26352396ec41f1702927d369dced5e4c70b33f824d",
+      "key_count": 17,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "settings",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "be1e080adff41b3e7754902c4673e69f0941d5484434de6df7da60c290525e48",
+      "colour_sha256": "5ccd563d875962d5a6467f9cd36726ac12a5192cf04e3fc21a9bab63d0d50d09",
+      "ids_sha256": "b365efbaa2a258e018deb6b673b32ba6827fffd4680eaaa8e2dca75656fefde8",
+      "depth_sha256": "39f32184543121df96ba7ba2822bbbcaaa299c0baa3406c2f2bd0715b54295ff",
+      "keys_sha256": "7d5009c75b29beaa5c053f0ce47077540c2d9ffa014d36373b355fefc2e75320",
+      "key_count": 21,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    },
+    {
+      "name": "final-menu",
+      "phase": 1,
+      "width": 1600,
+      "height": 1200,
+      "camera": {
+        "fov": 45,
+        "position": [
+          400,
+          300,
+          724.2640380859375
+        ],
+        "target": [
+          400,
+          300,
+          0
+        ]
+      },
+      "sha256": "65bcb8a44087306b900ccede29a2fb2bdc7e77877674c6ad685440c65a950f68",
+      "colour_sha256": "986f7f5b35652ccf5a13c1c92917426afb7781d5660402d91664e8eff5deb1e1",
+      "ids_sha256": "1465de5525ad387cef478628d3cb7b9c4dccf7ba91b06f7b97b565674b4fb120",
+      "depth_sha256": "4e4d34196257d33317eb4f55865f3fcdbc16a05f559c3fbd4c91170a5366d17c",
+      "keys_sha256": "4afef4ad21c039048ea30859bda364be8d509b8176001a2a8f3fae22e574e171",
+      "key_count": 17,
+      "ssim": 1,
+      "ids_pass": true,
+      "id_oracle": "control-layer-and-exact-own-presented-revision",
+      "exact_depth": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "scope": "additional generated OpenTTD runtime baseset files allowed beside the pinned OpenGFX 8.0 closure in a macOS W02 engine package",
+  "not_open_gfx": true,
+  "files": [
+    "OpenTTD-Mono.ttf", "OpenTTD-Sans.ttf", "OpenTTD-Serif.ttf", "OpenTTD-Small.ttf",
+    "no_music.obm", "no_sound.obs", "openttd.32.bmp", "openttd.grf", "opntitle.dat",
+    "orig_dos.obg", "orig_dos.obm", "orig_dos.obs", "orig_dos_de.obg", "orig_extra.grf",
+    "orig_tto.obm", "orig_win.obg", "orig_win.obm", "orig_win.obs"
+  ]
+}

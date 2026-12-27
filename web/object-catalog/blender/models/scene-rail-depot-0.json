@@ -1,0 +1,20 @@
+{"parts":[
+ {"type":"box","name":"wall","source":"a","lo":[13.6,0,1.65],"hi":[14,11.6,14.5]},
+ {"type":"box","name":"wall","source":"a","lo":[2,0,1.65],"hi":[2.4,11.6,14.5]},
+ {"type":"box","name":"gable","source":"a","lo":[2.4,0,14.1],"hi":[13.6,11.6,14.5],"rear":[4,18],"fill":[4,18]},
+ {"type":"box","name":"gable","source":"a","lo":[12,0,1.25],"hi":[14,11.6,1.65],"rear":[4,18],"fill":[4,18]},
+ {"type":"box","name":"gable","source":"a","lo":[2,0,1.25],"hi":[4,11.6,1.65],"rear":[4,18],"fill":[4,18]},
+ {"type":"box","name":"gable","source":"a","lo":[4,10.2,1.25],"hi":[12,11.6,1.65],"rear":[4,18],"fill":[4,18]},
+ {"type":"gable","name":"gable","source":"a","lo":[2.5,11.6,14.3],"hi":[13.5,11.6,14.53],"axis":"z","ridge":17.1,"rear":[4,18],"fill":[4,18]},
+ {"type":"gable","name":"gable","source":"a","lo":[6.35,15.4,14.3],"hi":[9.65,16.7,14.53],"axis":"z","ridge":18.5,"rear":[4,18],"fill":[4,18]},
+ {"type":"gable","name":"gable","source":"a","lo":[2.5,11.6,1.22],"hi":[13.5,11.6,1.45],"axis":"z","ridge":17.1,"rear":[4,18],"fill":[4,18]},
+ {"type":"gable","name":"gable","source":"a","lo":[6.35,15.4,1.22],"hi":[9.65,16.7,1.45],"axis":"z","ridge":18.5,"rear":[4,18],"fill":[4,18]},
+ {"type":"lean","name":"roof","source":"a","lo":[8,11.6,1.25],"hi":[14,11.6,14.5],"ridge":17.6,"side":"x0","rear":[28,13],"fill":[28,13]},
+ {"type":"lean","name":"roof-far","source":"a","lo":[2,11.6,1.25],"hi":[8,11.6,14.5],"ridge":17.6,"side":"x1","rear":[15,9],"fill":[15,9]},
+ {"type":"box","name":"lantern","source":"a","lo":[6.3,15.9,1.25],"hi":[9.7,17.2,14.5]},
+ {"type":"lean","name":"lantern-roof","source":"a","lo":[8,17.2,1.25],"hi":[9.7,17.2,14.5],"ridge":19,"side":"x0","rear":[28,13],"fill":[28,13]},
+ {"type":"lean","name":"lantern-roof-far","source":"a","lo":[6.3,17.2,1.25],"hi":[8,17.2,14.5],"ridge":19,"side":"x1","rear":[15,9],"fill":[15,9]},
+ {"type":"box","name":"pane","source":"a","lo":[14,4.5,11.4],"hi":[14.03,8.5,12.4]},
+ {"type":"box","name":"pane","source":"a","lo":[7.25,12.8,1.17],"hi":[8.75,15.2,1.25]},
+ {"type":"box","name":"sill","source":"a","lo":[7,12.3,1.05],"hi":[9,12.8,1.25],"rear":[20,28]}
+]}

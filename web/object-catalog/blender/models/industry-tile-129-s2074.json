@@ -1,0 +1,14 @@
+{"parts":[
+ {"name":"stem","type":"box","lo":[4.34,0,1.14],"hi":[5.06,17,1.86],"rear":[43,46,3,4],"fill":[43,46,3,4]},
+ {"name":"floss","type":"sphere","c":[3.9,29.1,1.5],"r":3.9,"sy":2.8,"n":12,"free":true,"rear":[10,26],"fill":[10,26]},
+ {"name":"floss","type":"sphere","c":[5.5,29.15,1.75],"r":3.7,"sy":2.8,"n":12,"free":true,"rear":[10,26],"fill":[10,26]},
+ {"name":"stem","type":"box","lo":[2.74,0,10.54],"hi":[3.46,17,11.26],"rear":[43,46,3,4],"fill":[43,46,3,4]},
+ {"name":"floss","type":"sphere","c":[2.3,28.35,11.15],"r":3.9,"sy":2.8,"n":12,"free":true,"rear":[10,26],"fill":[10,26]},
+ {"name":"floss","type":"sphere","c":[3.9,27.65,10.9],"r":3.9,"sy":2.8,"n":12,"free":true,"rear":[10,26],"fill":[10,26]},
+ {"name":"stem","type":"box","lo":[13.24,0,5.04],"hi":[13.96,17,5.76],"rear":[43,46,3,4],"fill":[43,46,3,4]},
+ {"name":"floss","type":"sphere","c":[12.8,29.1,5.4],"r":3.9,"sy":2.8,"n":12,"free":true,"rear":[10,26],"fill":[10,26]},
+ {"name":"floss","type":"sphere","c":[13.9,27.4,5.4],"r":4,"sy":2.8,"n":12,"free":true,"rear":[10,26],"fill":[10,26]},
+ {"name":"stem","type":"box","lo":[11.44,0,12.74],"hi":[12.16,17,13.46],"rear":[43,46,3,4],"fill":[43,46,3,4]},
+ {"name":"floss","type":"sphere","c":[11,28.85,13.1],"r":3.9,"sy":2.8,"n":12,"free":true,"rear":[10,26],"fill":[10,26]},
+ {"name":"floss","type":"sphere","c":[12.1,26.9,12.85],"r":3.9,"sy":2.8,"n":12,"free":true,"rear":[10,26],"fill":[10,26]}
+]}

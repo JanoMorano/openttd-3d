@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "task": "W43-006",
+  "authority": "native OpenTTD commands, pools and settled snapshot publication",
+  "modes": ["rail", "road", "air", "water"],
+  "facilities": ["rail-station", "bus-stop", "airport", "dock", "rail-depot", "road-depot", "ship-depot", "buoy", "lock"],
+  "state": ["waiting", "status", "rating", "link-graph", "node", "packet-next-hop-amounts", "sparse-catchment", "nearby-industries"],
+  "lifecycle": ["build", "query-update", "partial-joined-removal", "demolition", "depot-reincarnation", "world-epoch-change"],
+  "physical_input": "deferred by user, not acceptance",
+  "world_raster": 0
+}

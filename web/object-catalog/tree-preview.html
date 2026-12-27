@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stromy ve hře · low-poly · OpenTTD-3D</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.proto{max-width:1500px;margin:0 auto;padding:24px 20px 60px}
+.proto .lead{max-width:72ch;color:#44433f}
+.row{margin:30px 0 0}
+.row h2{font-size:1.02rem;letter-spacing:.02em;margin:0 0 10px}
+.pair{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.pair figure{margin:0;background:#eceae6;border:1px solid #d8d5cf;border-radius:10px;overflow:hidden}
+.pair canvas{display:block;width:100%;height:auto}
+.pair figcaption{padding:8px 12px;font-size:.82rem;color:#4a4842;border-top:1px solid #d8d5cf;background:#f4f2ee}
+.note{background:#fbf6e7;border:1px solid #e6dcbc;border-radius:8px;padding:10px 14px;max-width:80ch;font-size:.88rem}
+@media(max-width:900px){.pair{grid-template-columns:1fr}}
+</style>
+<header><a href="/models.html" class="brand">OpenTTD<span> / 3D</span></a><span class="mode">Stromy</span></header>
+<main class="proto">
+<p class="eyebrow">SKUTEČNÁ HERNÍ GEOMETRIE · K POSOUZENÍ</p>
+<h1>Stromy ve hře po přepnutí na low-poly</h1>
+<p class="lead">Tyto tvary nekreslí tato stránka. Jsou to zkompilované balíky <code>trees-lod0/1/2.pack.json</code>,
+tedy přesně ta data, ze kterých hra stromy staví. Barvy jsou paleta z <code>trees.vox.json</code>.</p>
+<p class="note">Koruna listnáče je dvacetistěn, na nejjemnější úrovni jednou dělený. Jehličnan je kužel,
+kmen a větve jsou tenké kuželové hranoly. Jedna plochá barva na plochu, žádné textury.</p>
+<p id="status" role="status">Načítám geometrii…</p>
+<div id="rows"></div>
+</main>
+<script type="module" src="tree-preview.js"></script>
+</html>

@@ -1,0 +1,19 @@
+{"parts":[
+ {"type":"box","name":"wall","source":"b","lo":[1.75,0,13.1],"hi":[14.6,11.6,13.5]},
+ {"type":"box","name":"wall","source":"b","lo":[1.75,0,1.5],"hi":[14.6,11.6,1.9]},
+ {"type":"box","name":"inner","source":"a","lo":[2.15,0,1.9],"hi":[14.6,11.6,2.9],"rear":[4,1],"fill":[4,1]},
+ {"type":"box","name":"gable","source":"b","lo":[1.75,0,1.9],"hi":[2.15,11.6,13.1],"rear":[26,28],"fill":[26,28]},
+ {"type":"box","name":"gable","source":"b","lo":[14.6,0,11.5],"hi":[15,11.6,13.5],"rear":[26,28],"fill":[26,28]},
+ {"type":"box","name":"post","source":"a","lo":[14.6,0,1.5],"hi":[15,6.6,3.5],"rear":[8,0],"fill":[8,0]},
+ {"type":"box","name":"gable","source":"b","lo":[14.6,6.6,1.5],"hi":[15,11.6,3.5],"rear":[26,28],"fill":[26,28]},
+ {"type":"box","name":"gable","source":"b","lo":[14.6,10.2,3.5],"hi":[15,11.6,11.5],"rear":[26,28],"fill":[26,28]},
+ {"type":"gable","name":"gable","source":"b","lo":[1.72,11.6,2],"hi":[1.95,11.6,13],"axis":"x","ridge":17.1,"rear":[26,28],"fill":[26,28]},
+ {"type":"gable","name":"gable","source":"b","lo":[1.72,15.4,5.85],"hi":[1.95,16.7,9.15],"axis":"x","ridge":18.5,"rear":[26,28],"fill":[26,28]},
+ {"type":"gable","name":"gable","source":"b","lo":[14.8,11.6,2],"hi":[15.03,11.6,13],"axis":"x","ridge":17.1,"rear":[26,28],"fill":[26,28]},
+ {"type":"gable","name":"gable","source":"b","lo":[14.8,15.4,5.85],"hi":[15.03,16.7,9.15],"axis":"x","ridge":18.5,"rear":[26,28],"fill":[26,28]},
+ {"type":"lean","name":"roof","source":"b","lo":[1.75,11.6,7.5],"hi":[15,11.6,13.5],"ridge":17.6,"side":"z0","rear":[14,14],"fill":[14,14]},
+ {"type":"lean","name":"roof-far","source":"b","lo":[1.75,11.6,1.5],"hi":[15,11.6,7.5],"ridge":17.6,"side":"z1","rear":[32,8],"fill":[32,8]},
+ {"type":"box","name":"lantern","source":"b","lo":[1.75,15.9,5.8],"hi":[15,17.2,9.2]},
+ {"type":"lean","name":"lantern-roof","source":"b","lo":[1.75,17.2,7.5],"hi":[15,17.2,9.2],"ridge":19,"side":"z0","rear":[14,14],"fill":[14,14]},
+ {"type":"lean","name":"lantern-roof-far","source":"b","lo":[1.75,17.2,5.8],"hi":[15,17.2,7.5],"ridge":19,"side":"z1","rear":[32,8],"fill":[32,8]}
+]}

@@ -1,0 +1,8 @@
+{"parts":[
+ {"name":"wall-back","type":"box","lo":[0.8,0,2.05],"hi":[1.3,14.7,7.8],"rear":[17,16],"fill":[13,6]},
+ {"name":"wall-rear","type":"box","lo":[1.3,0,2.05],"hi":[8,14.7,2.55],"rear":[17,16],"fill":[13,6]},
+ {"name":"wall-right","type":"box","lo":[7.5,0,2.55],"hi":[8,14.7,7.8],"rear":[13,6],"fill":[17,16]},
+ {"name":"wall-left","type":"box","lo":[1.3,0,7.3],"hi":[3.2,14.7,7.8],"rear":[13,6]},
+ {"name":"wall-left","type":"box","lo":[3.2,9.5,7.3],"hi":[5.8,14.7,7.8],"rear":[13,6]},
+ {"name":"wall-left","type":"box","lo":[5.8,0,7.3],"hi":[7.5,14.7,7.8],"rear":[13,6]}
+]}

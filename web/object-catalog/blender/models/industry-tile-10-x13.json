@@ -1,0 +1,1 @@
+{"insulators": {"x": [5.5, 9.0, 11.5, 14.5], "z": [3.75, 14.75], "height": 14, "core": 0.5, "disc": 0.85, "disc_t": 0.3, "pitch": 2, "cap": 0.9}, "gantry": {"levels": [20], "top": 31, "post": 0.45, "beam": 0.6, "brace": 0.18, "wire": 0.25, "loops": [[5.5, 9, 14.75, 6]]}, "transformers": {"x": 8.0, "z": [6.5, 13], "size": [3, 2.6], "height": 9, "dome": 1.5}}

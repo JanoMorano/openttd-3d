@@ -1,0 +1,22 @@
+{"parts":[
+ {"type":"hip","name":"piling-0","source":"a","lo":[0.25,0,0.85],"hi":[15.4,0,3.8],"ridge":10.9,"inset":[0,0]},
+ {"type":"hip","name":"piling-0","source":"a","lo":[0.25,0,12.6],"hi":[15.4,0,12.95],"ridge":10.9,"inset":[0,0]},
+ {"type":"hip","name":"stone","source":"b","lo":[0.25,0,12.95],"hi":[15.4,0,16],"ridge":10.9,"inset":[0,0],"fill":[13,19]},
+ {"type":"hip","name":"stone","source":"b","lo":[0.25,0,0.5],"hi":[15.4,0,0.85],"ridge":10.9,"inset":[0,0],"fill":[13,19]},
+ {"type":"box","name":"seal","source":"a","lo":[0.05,0,0.5],"hi":[0.25,10.9,3.8],"rear":[18,24],"fill":[18,24]},
+ {"type":"box","name":"end-rear","source":"b","lo":[0,0,0.5],"hi":[0.05,10.9,3.8],"rear":[13,19],"fill":[13,19]},
+ {"type":"box","name":"end-front","source":"b","lo":[0,0,12.6],"hi":[0.25,10.9,16],"rear":[13,19],"fill":[13,19]},
+ {"type":"lean","name":"head-rear","source":"a","lo":[15.4,0,0.5],"hi":[16,0,3.8],"side":"x0","ridge":10.9,"rear":[32,27],"fill":[32,27]},
+ {"type":"lean","name":"head-front","source":"b","lo":[15.4,0,12.6],"hi":[16,0,16],"side":"x0","ridge":10.9,"rear":[32,28],"fill":[32,28]},
+ {"type":"box","name":"coping-rear","source":"a","lo":[0,10.9,0.38],"hi":[15.4,12,3.92],"rear":[19,14],"fill":[19,14]},
+ {"type":"box","name":"coping-front","source":"b","lo":[0,10.9,12.48],"hi":[15.4,12,16],"rear":[9,10],"fill":[9,10]},
+ {"type":"box","name":"lamp-post-b","source":"b","lo":[2.485,12,13.235],"hi":[2.765,21,13.515]},
+ {"type":"box","name":"lamp-head-b","source":"b","lo":[2.425,19.4,11.925],"hi":[2.825,21,13.235]},
+ {"type":"box","name":"beam","source":"a","lo":[7.475,12,1.725],"hi":[8.275,27,2.525]},
+ {"type":"box","name":"beam","source":"a","lo":[7.475,24.2,2.525],"hi":[8.275,26.2,3.525]},
+ {"type":"box","name":"beam","source":"a","lo":[7.475,12,2.525],"hi":[8.275,13.2,2.925]},
+ {"type":"box","name":"signal-post","source":"a","lo":[14.985,12,1.735],"hi":[15.265,15.2,2.015]},
+ {"type":"box","name":"signal","source":"a","lo":[14.725,15.2,1.475],"hi":[15.525,18.4,2.275]},
+ {"type":"hip","name":"house","source":"b","lo":[10,8.5,14],"hi":[14.5,8.5,16.1],"ridge":17.4,"inset":[0,0]},
+ {"type":"box","name":"house-roof","source":"b","lo":[9.9,17.4,13.9],"hi":[14.6,18,16.2],"rear":[21,12],"fill":[21,12]}
+]}

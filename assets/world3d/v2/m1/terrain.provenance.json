@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "license": "GPL-2.0-only",
+  "source_path": "assets/world3d/v2/m1/terrain.vox.json",
+  "source_sha256": "8dda53f31e2341bb6532c80380d5435abf03445e9e9eb5271c03d4585f93a02f",
+  "upstream": {
+    "repository": "https://github.com/OpenTTD/OpenGFX",
+    "version": "8.0",
+    "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+    "copyright": "Copyright (C) 2007-2016 by the OpenGFX team",
+    "license_path": "assets/world3d/v2/m1/reference/OpenGFX-LICENSE.txt",
+    "credits_path": "assets/world3d/v2/m1/reference/OpenGFX-authoroverview.csv"
+  },
+  "authoring": {
+    "date": "2026-10-20",
+    "authors": "OpenTTD-3D with Codex under the user's V2 instruction",
+    "method": "Original solid terrain-volume recipe. Native slopes, heights, foundations and joins are authoritative. Palette is newly authored sRGB visually referencing OpenGFX, not exact sampled palette indices. Original artwork is not textured onto the world or extruded into a sprite card.",
+    "volume": "Half-unit lower solid base, outward map/void-edge walls and downward closed bottom. Palette adapts grass, soil, rocks, fields, shore, desert and snow across all four original climates.",
+    "newgrf": "None adopted; no native terrain or gameplay records changed.",
+    "field_alias": "W44-005: native field states8/9 both reference pinned OpenGFX4259/4278 field-78-temperate.png and share the visible floor colour; native field_type/signature remain distinct."
+  },
+  "references": [
+    {
+      "path": "assets/world3d/v2/m1/reference/grass-temperate.gimp.png",
+      "sha256": "f95feda5c6e53c6bc1bdbe6f085834a845a9ad003ed9f37f4668f87691865155",
+      "role": "visual grass palette reference; inspected, never runtime texture"
+    },
+    {
+      "path": "assets/world3d/v2/m1/reference/base-3924-terrain.pnml",
+      "sha256": "61ffe7ffdef8a34215f0e4797f15434d794564b1ca25fba6d2466d95f41879dd",
+      "role": "native surface category/source mapping"
+    }
+  ]
+}

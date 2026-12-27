@@ -1,0 +1,7 @@
+{"parts":[
+ {"name":"wall-back","type":"box","lo":[3.3,0,-0.6],"hi":[3.8,15,7.5],"rear":[6,12],"fill":[6,12]},
+ {"name":"wall-rear","type":"box","lo":[3.8,0,-0.6],"hi":[14.8,15,-0.1],"rear":[6,12],"fill":[21,8]},
+ {"name":"wall-front","type":"box","lo":[3.8,0,7],"hi":[14.8,15,7.5],"rear":[21,8]},
+ {"name":"jamb-near","type":"box","lo":[14.3,0,4.9],"hi":[14.8,15,7],"rear":[6,12]},
+ {"name":"jamb-far","type":"box","lo":[14.3,0,-0.1],"hi":[14.8,15,1.2],"rear":[6,12]}
+]}

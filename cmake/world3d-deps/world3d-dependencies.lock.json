@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "decision": "docs/architecture/adr-009-world3d-dependency-acquisition.md",
+  "license_ledger": "docs/legal/world3d-dependencies.md",
+  "dependencies": [
+    {
+      "name": "ogre-next",
+      "project": "OGRE-Next",
+      "version": "3.0.0",
+      "repository": "https://github.com/OGRECave/ogre-next.git",
+      "tag": "v3.0.0",
+      "revision": "75643c3997f5b6d2aa1d7bd8400b9be6736d9908",
+      "url": "https://github.com/OGRECave/ogre-next/archive/refs/tags/v3.0.0.tar.gz",
+      "archive": "ogre-next-v3.0.0.tar.gz",
+      "size": 182496005,
+      "sha256": "7818085243018178730bdbe85a84d358e49b3b19e3ff65e02d33b008e778210d",
+      "archive_root": "ogre-next-3.0.0",
+      "license": "MIT",
+      "provenance": {
+        "task": "W02-001",
+        "lock": "docs/architecture/evidence/tasks/W02-001/ogre-next-v3.0.0.lock.json"
+      },
+      "patches": [
+        {
+          "path": "tools/world3d/patches/ogre-next-v3.0.0-xcode-26-version.patch",
+          "sha256": "89136be49325c090898b585a3316ff37c8a97c7336cb86cec52dbd6de90180ae",
+          "strip": 1,
+          "provenance": "W02-004",
+          "reason": "Resolve the Apple SDK path through xcrun so OGRE configures with Xcode 26."
+        },
+        {
+          "path": "tools/world3d/patches/ogre-next-v3.0.0-metal-only-closure.patch",
+          "sha256": "0b639b129200f11a6ab774b7c2d877d82916a3f91bd6de99c152158b04485eb6",
+          "strip": 1,
+          "provenance": "W02-004",
+          "reason": "Gate the NULL render system, drop the Metal-only OpenGL link and apply prefix-map hardening to OgreMain, PBS, Unlit and Metal."
+        }
+      ],
+      "build_profile": {
+        "path": "tools/world3d/ogre-next-v3.0.0-metal-minimal.json",
+        "sha256": "a7ef2e3c88f9b246757469b3fae19fcfb5935cf333505b09fa20edc67018f8a9",
+        "provenance": "W02-004"
+      }
+    },
+    {
+      "name": "rapidjson",
+      "project": "RapidJSON",
+      "version": "1.1.0",
+      "repository": "https://github.com/Tencent/rapidjson.git",
+      "tag": "v1.1.0",
+      "revision": "f54b0e47a08782a6131cc3d60f94d038fa6e0a51",
+      "url": "https://github.com/Tencent/rapidjson/archive/refs/tags/v1.1.0.tar.gz",
+      "archive": "rapidjson-v1.1.0.tar.gz",
+      "size": 1019402,
+      "sha256": "bf7ced29704a1e696fbccf2a2b4ea068e7774fa37f6d7dd4039d0787f8bed98e",
+      "archive_root": "rapidjson-1.1.0",
+      "license": "MIT",
+      "provenance": {
+        "task": "W02-002",
+        "lock": "docs/architecture/evidence/tasks/W02-002/rapidjson-v1.1.0.lock.json"
+      },
+      "patches": []
+    }
+  ]
+}

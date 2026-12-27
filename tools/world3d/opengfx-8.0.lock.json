@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "component": "OpenGFX",
+  "version": "8.0",
+  "descriptor_version": 9499,
+  "source_directory": "build/stage0-baseset/opengfx-8.0",
+  "license": {
+    "spdx": "GPL-2.0-only",
+    "evidence_file": "license.txt",
+    "evidence_text": "GNU GENERAL PUBLIC LICENSE, Version 2, June 1991",
+    "compatibility": "OpenTTD is distributed under GPL-2.0-only; this separately distributed baseset carries GPL-2.0-only text. This is provenance evidence, not legal advice."
+  },
+  "files": [
+    {"path": "changelog.txt", "bytes": 26753, "sha256": "809876a1746a2802634689efdb1f3a3c39e5497cbd962b1e17a2bb154370fce7"},
+    {"path": "license.txt", "bytes": 18092, "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"},
+    {"path": "ogfx1_base.grf", "bytes": 2693610, "sha256": "f8201e87c7210493aaf525993013dc94dd4b7a801c4bb27df47544786bf8eaa9"},
+    {"path": "ogfxc_arctic.grf", "bytes": 287331, "sha256": "17cf3be5a9410d6807347a13b5655cf534f3b10f19d1bb7a43080f7c226817ce"},
+    {"path": "ogfxe_extra.grf", "bytes": 988215, "sha256": "6472d934f15210dc4ad03acaad12d1e2717f4f5f836495cdd78bfc45fcbb0adb"},
+    {"path": "ogfxh_tropical.grf", "bytes": 472020, "sha256": "b9aa39877daccd417ee1b248010bc8891648accf1680d1443f58a8589189238c"},
+    {"path": "ogfxi_logos.grf", "bytes": 249673, "sha256": "20644db32d97b2e1d7d7d9b73b0484b904a86f9e91752d9fc5f86bebb7706e5a"},
+    {"path": "ogfxt_toyland.grf", "bytes": 622079, "sha256": "d01320fdcfc94cf4ef637ec72e892314dc5dc682b949e6957c3fb72cb9385986"},
+    {"path": "opengfx.obg", "bytes": 10737, "sha256": "e3ce8169ea9cf0fab624ad8b9b940684f3dfdf189f88bc79bbe62064fd3496d0"},
+    {"path": "readme.txt", "bytes": 15140, "sha256": "c3021f3fb1c9c0f5de501772d5fe099d4c483651f60ab253b2cb291b367de3d2"}
+  ]
+}

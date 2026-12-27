@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "sequence": ["Editor", "GWM_RANDOM", "GenerateTrees"],
+  "cases": [
+    {"id": "climate-0-seed-1-size-64", "climate": 0, "seed": 1, "side": 64},
+    {"id": "climate-0-seed-1-size-128", "climate": 0, "seed": 1, "side": 128},
+    {"id": "climate-0-seed-202512-size-64", "climate": 0, "seed": 202512, "side": 64},
+    {"id": "climate-0-seed-202512-size-128", "climate": 0, "seed": 202512, "side": 128},
+    {"id": "climate-1-seed-1-size-64", "climate": 1, "seed": 1, "side": 64},
+    {"id": "climate-1-seed-1-size-128", "climate": 1, "seed": 1, "side": 128},
+    {"id": "climate-1-seed-202512-size-64", "climate": 1, "seed": 202512, "side": 64},
+    {"id": "climate-1-seed-202512-size-128", "climate": 1, "seed": 202512, "side": 128},
+    {"id": "climate-2-seed-1-size-64", "climate": 2, "seed": 1, "side": 64},
+    {"id": "climate-2-seed-1-size-128", "climate": 2, "seed": 1, "side": 128},
+    {"id": "climate-2-seed-202512-size-64", "climate": 2, "seed": 202512, "side": 64},
+    {"id": "climate-2-seed-202512-size-128", "climate": 2, "seed": 202512, "side": 128},
+    {"id": "climate-3-seed-1-size-64", "climate": 3, "seed": 1, "side": 64},
+    {"id": "climate-3-seed-1-size-128", "climate": 3, "seed": 1, "side": 128},
+    {"id": "climate-3-seed-202512-size-64", "climate": 3, "seed": 202512, "side": 64},
+    {"id": "climate-3-seed-202512-size-128", "climate": 3, "seed": 202512, "side": 128}
+  ]
+}

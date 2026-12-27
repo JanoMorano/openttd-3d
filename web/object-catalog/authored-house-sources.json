@@ -1,0 +1,2453 @@
+{
+  "2": {
+    "climate": 0,
+    "sources": [
+      {
+        "id": 1430,
+        "file": "sprites/0/1430.png",
+        "sha256": "a68a7d189db7c7d1e8b765f6d9f73bdf763eef1a82b87357ec83451e4d48f401",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1431,
+        "file": "sprites/0/1431.png",
+        "sha256": "6570b884887896dd94049dd02203b78f9a56053ff7060fd401587bfbad635f49",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1432,
+        "file": "sprites/0/1432.png",
+        "sha256": "fcd7c1146be67b3e15c8d7202edaf1fc057dce2e9319aa34d1b01e52f580748b",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1433,
+        "file": "sprites/0/1433.png",
+        "sha256": "0bdb8d59427a849e550eceb960fb1d6bbc3567c5c11a484db25cd8982d66b1c6",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "3": {
+    "climate": 0,
+    "sources": [
+      {
+        "id": 1434,
+        "file": "sprites/0/1434.png",
+        "sha256": "55fd0e4a4e3af6d02abfb86d5b2361089048f5e0cb159154d73fbc04153c065a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1435,
+        "file": "sprites/0/1435.png",
+        "sha256": "46670fafcf44dc8bc87ef355a3b5e9149e6322320833ba485bdbf3c1b413bdf7",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1436,
+        "file": "sprites/0/1436.png",
+        "sha256": "911b3cc6515c9c8d9f2a574bce44360dddee3cae130784e4a48d57f338cd26b3",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1437,
+        "file": "sprites/0/1437.png",
+        "sha256": "e6f77b562d935942de718478c98b0342e946fc5e14962cd9e1d96fba943e7222",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "4": {
+    "climate": 0,
+    "sources": [
+      {
+        "id": 1440,
+        "file": "sprites/0/1440.png",
+        "sha256": "2493ddb0674c22d3c0942a1dcee1dd7a3d53b8d224588a974421f6d512faf1ce",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1441,
+        "file": "sprites/0/1441.png",
+        "sha256": "ac3bf42fab2e2cb8083435b62fc6c332e424c58b322c476789147011f88cbaaa",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1442,
+        "file": "sprites/0/1442.png",
+        "sha256": "d9bf346e1f984923f5abaebfd4588f17780b28a1f02b3f9ea93fb5846f864207",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "5": {
+    "climate": 1,
+    "sources": [
+      {
+        "id": 1440,
+        "file": "sprites/1/1440.png",
+        "sha256": "2493ddb0674c22d3c0942a1dcee1dd7a3d53b8d224588a974421f6d512faf1ce",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1441,
+        "file": "sprites/1/1441.png",
+        "sha256": "ac3bf42fab2e2cb8083435b62fc6c332e424c58b322c476789147011f88cbaaa",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 4569,
+        "file": "sprites/1/4569.png",
+        "sha256": "f83d7b29f786fac9f34d3689b158bce54c29d51face890d4f934ba8a118ade87",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/1/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/1/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "6": {
+    "climate": 0,
+    "sources": [
+      {
+        "id": 1444,
+        "file": "sprites/0/1444.png",
+        "sha256": "1df63804d80488ed5cda1c848708b8d9fbfabaf95e06a399c31261fcd592d952",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1445,
+        "file": "sprites/0/1445.png",
+        "sha256": "d27e8b26e852fb7a70541a0808a422217191bf8d843de4296aa0dd35946a756a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1446,
+        "file": "sprites/0/1446.png",
+        "sha256": "e7ec18272daa1fc5faf5e9999e5a1fafe6cc9f3e75e53c59669349cd91c6a489",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1502,
+        "file": "sprites/0/1502.png",
+        "sha256": "c8b32fdeda8836c06de45ae9b1be42fb3f7fb3ac9e9d40e9b39cb81fe7b51b6f",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1504,
+        "file": "sprites/0/1504.png",
+        "sha256": "74461e7933de59f8871e671eb709f48b3e506aa7036546c012dbba5107c2e895",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1506,
+        "file": "sprites/0/1506.png",
+        "sha256": "10073b8419392bdd1fbc0de61c037236c993415caac0c6557408870a027edbb6",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1447,
+        "file": "sprites/0/1447.png",
+        "sha256": "e3ef62eca4a9f2c106df4b6cc96d3f5d77ad057fd434ac2773840c79b8160709",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "7": {
+    "climate": 0,
+    "materials": {"foundation":"stone","wall":"brick","trim":"stone","slab":"stone","water":"water","glass":"roof-dark"},
+    "material_sources": {"water":1453},
+    "material_rects": {"water":[32,16,17,14]},
+    "sources": [
+      {
+        "id": 1448,
+        "file": "sprites/0/1448.png",
+        "sha256": "598e52c6e42c09e2a466aad319ae9ca9794d40fab3bf08b8d68bd4994bbd0ac2",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1449,
+        "file": "sprites/0/1449.png",
+        "sha256": "743a62e26535a46697240f6342bbe713cae7d8e58206b9b56da2453c05d2f4a1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1450,
+        "file": "sprites/0/1450.png",
+        "sha256": "e540af3594f84be00171613a181eb6d442d0fb1b167a9f083d54400e28ea97dc",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1451,
+        "file": "sprites/0/1451.png",
+        "sha256": "da4cca750f25e7a3678d7f954d10e347c87b4cada060a2f9a2dbfb04a091fd96",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1452,
+        "file": "sprites/0/1452.png",
+        "sha256": "3446ae4c234800b23e63f0b7ddc89af847e0bcdb841ce7f57733aeb69bf5999a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1453,
+        "file": "sprites/0/1453.png",
+        "sha256": "705fae4cb634985ed44b9ff64691c9a208d8d09874ad7d4808d0ef95a0c6f518",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "8": {
+    "climate": 0,
+    "materials": {"foundation":"stone","wall":"brick","trim":"stone","slab":"stone","water":"water","glass":"roof-dark"},
+    "material_sources": {"water":1453},
+    "material_source_aliases": {"1451":1448,"1452":1449,"1453":1450},
+    "material_rects": {"water":[32,16,17,14]},
+    "sources": [
+      {
+        "id": 1448,
+        "file": "sprites/0/1448.png",
+        "sha256": "598e52c6e42c09e2a466aad319ae9ca9794d40fab3bf08b8d68bd4994bbd0ac2",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1449,
+        "file": "sprites/0/1449.png",
+        "sha256": "743a62e26535a46697240f6342bbe713cae7d8e58206b9b56da2453c05d2f4a1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1450,
+        "file": "sprites/0/1450.png",
+        "sha256": "e540af3594f84be00171613a181eb6d442d0fb1b167a9f083d54400e28ea97dc",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1451,
+        "file": "sprites/0/1451.png",
+        "sha256": "da4cca750f25e7a3678d7f954d10e347c87b4cada060a2f9a2dbfb04a091fd96",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1452,
+        "file": "sprites/0/1452.png",
+        "sha256": "3446ae4c234800b23e63f0b7ddc89af847e0bcdb841ce7f57733aeb69bf5999a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1453,
+        "file": "sprites/0/1453.png",
+        "sha256": "705fae4cb634985ed44b9ff64691c9a208d8d09874ad7d4808d0ef95a0c6f518",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "9": {
+    "climate": 0,
+    "sources": [
+      {
+        "id": 1454,
+        "file": "sprites/0/1454.png",
+        "sha256": "6763ec8f96f73c8ab571d576bdf249f2fb0ea204eb8b0b8223e3c201dd8cbf55",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "10": {
+    "climate": 0,
+    "materials": {
+      "wall": "stone",
+      "trim": "cream",
+      "foundation": "cream",
+      "water": "water"
+    },
+    "material_rects": {"trim": [0,12,30,20]},
+    "sources": [
+      {
+        "id": 1455,
+        "file": "sprites/0/1455.png",
+        "sha256": "c172604fef2d9c80be567acb01d51021a0119304da98b62cd76dccd53cf0e1d3",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "11": {
+    "climate": 0,
+    "materials": {
+      "leaf": "leaf",
+      "wood": "wood",
+      "grass": "grass",
+      "water": "water"
+    },
+    "material_rects": {"water": [23,57,13,16]},
+    "sources": [
+      {
+        "id": 1456,
+        "file": "sprites/0/1456.png",
+        "sha256": "0c484d87e258e5dd550c6c7066b3f0029efe7309a1834af0383b17d307f53a54",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3981,
+        "file": "sprites/0/3981.png",
+        "sha256": "5a58e7d10904cccc0a908a9061826df95e00f1d6687aeb5bd1477dc0814e34ba",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "12": {
+    "climate": 0,
+    "materials": {
+      "leaf": "leaf",
+      "redleaf": "redleaf",
+      "wood": "wood",
+      "grass": "grass",
+      "trim": "stone"
+    },
+    "material_rects": {"trim": [28,55,15,7]},
+    "sources": [
+      {
+        "id": 1457,
+        "file": "sprites/0/1457.png",
+        "sha256": "cefe7e85e11f53d4451acd13e01110d11e61ddd8e2ab029853ab1102698f81f1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3981,
+        "file": "sprites/0/3981.png",
+        "sha256": "5a58e7d10904cccc0a908a9061826df95e00f1d6687aeb5bd1477dc0814e34ba",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "13": {
+    "climate": 0,
+    "materials": {
+      "wall": "brick",
+      "trim": "stone",
+      "roof": "roof-dark"
+    },
+    "sources": [
+      {
+        "id": 1458,
+        "file": "sprites/0/1458.png",
+        "sha256": "01f61344f312be9f7abbfff7101b22fac5c95f6ad3da18ed0466a57a17f7a467",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1459,
+        "file": "sprites/0/1459.png",
+        "sha256": "2191254e994dacf6e48f2cc9d46273f05b4739d76d8aa76918f24993ee4dfac5",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1460,
+        "file": "sprites/0/1460.png",
+        "sha256": "1419a671683134e8465cc9e83aa2654a0ea3fc8e4005a920b6577ad32ca19fa9",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "14": {
+    "climate": 0,
+    "materials": {
+      "wall": "brick",
+      "trim": "cream",
+      "cream": "cream",
+      "roof": "roof-dark"
+    },
+    "sources": [
+      {
+        "id": 1461,
+        "file": "sprites/0/1461.png",
+        "sha256": "483b381c86c0901e59d0772d7af114c45f0f4026daabc59c39673201fbc8a316",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1462,
+        "file": "sprites/0/1462.png",
+        "sha256": "01e6f6525dc317fcd51e9233216b7bf6e58f04c9f8bad59c3f737565b4a3570b",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1463,
+        "file": "sprites/0/1463.png",
+        "sha256": "4d6ca76fc7949e7a000358fad93cb63eef0b739d8a4a19fa25d71516d9e7ae04",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "15": {
+    "climate": 0,
+    "materials": {
+      "wall": "cream",
+      "trim": "cream",
+      "brick": "brick",
+      "redroof": "opaque",
+      "roof": "roof-dark"
+    },
+    "material_rects": {"redroof": [8,26,13,8], "wall": [34,15,25,27]},
+    "sources": [
+      {
+        "id": 1464,
+        "file": "sprites/0/1464.png",
+        "sha256": "81adea0f4f935cc8a07aa7660207bba2d3b77e414058733b0746502ce85f858e",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1465,
+        "file": "sprites/0/1465.png",
+        "sha256": "039b88c5ff1367ca72b5361c157c5b3b697568f1d632b6cc40ea0e513ba807c2",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1466,
+        "file": "sprites/0/1466.png",
+        "sha256": "fea5fa9a053a58bad2771ed67edb0dff44a9d3ca49e253b698b941ec5783b356",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "16": {
+    "climate": 0,
+    "materials": {
+      "wall": "cream",
+      "trim": "cream",
+      "cream": "cream",
+      "brick": "brick",
+      "redroof": "roof-red",
+      "roof": "stone"
+    },
+    "sources": [
+      {
+        "id": 1467,
+        "file": "sprites/0/1467.png",
+        "sha256": "9dc461ae2cfa3baf2a7840e0c8341bc597579109e76c5e89445eeb9b475f7e3e",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1468,
+        "file": "sprites/0/1468.png",
+        "sha256": "7e0f008e6f8534e698c2c942199af8ae846633a9f4e18447ed982b2a93f4b727",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1469,
+        "file": "sprites/0/1469.png",
+        "sha256": "b47ba478545aef82d36209121727e4798fe20b1674b55e16299c6ab7717c4430",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "17": {
+    "climate": 0,
+    "project_visible_faces": true,
+    "materials": {
+      "foundation": "white",
+      "wall": "white",
+      "trim": "stone",
+      "slab": "white",
+      "white": "white",
+      "blue": "water",
+      "cabin-blue": "water",
+      "cabin-shadow": "water",
+      "cabin-roof": "water",
+      "mast-stone": "stone",
+      "mast-light": "stone",
+      "mast-shadow": "stone",
+      "bay-stone": "stone",
+      "glass": "glass",
+      "roof": "water"
+    },
+    "material_rects": {"dark": [6,61,22,15], "trim": [0,81,54,34], "cabin-blue": [10,35,13,10], "cabin-shadow": [26,56,8,5], "cabin-roof": [33,30,9,5], "mast-stone": [28,17,7,8], "mast-light": [31,18,4,9], "mast-shadow": [28,17,3,8], "bay-stone": [17,65,10,14]},
+    "sources": [
+      {
+        "id": 1470,
+        "file": "sprites/0/1470.png",
+        "sha256": "153f34f440e7147a7a30c3a368371cddac55b63efc6880df3609aa7c9d66ad94",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1471,
+        "file": "sprites/0/1471.png",
+        "sha256": "4ef0d7a28ce0641395d1fc8211a10e24381a500dbc62295a4151000df3772fa1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1472,
+        "file": "sprites/0/1472.png",
+        "sha256": "36a39cdd0f5ee83fcc9fb8093c25e09590a4ef781e97994bb0b39ffd1fddeb4a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "18": {
+    "climate": 0,
+    "materials": {
+      "wall": "wood",
+      "trim": "wood",
+      "wood": "wood",
+      "roof": "roof-dark"
+    },
+    "sources": [
+      {
+        "id": 1473,
+        "file": "sprites/0/1473.png",
+        "sha256": "d42878e879d792c303550cde0f2d2258e77a083d5370fe248248739110dbab34",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1474,
+        "file": "sprites/0/1474.png",
+        "sha256": "c95fe5ec67939df846dd92f3fd30155ae5c23e1fee6e4f19c8695b4a84c12ca1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1475,
+        "file": "sprites/0/1475.png",
+        "sha256": "327bf776e7388d647e305d1888681bd6e81b6ec77762e9dbe463a1567091b257",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "19": {
+    "climate": 0,
+    "materials": {
+      "wall": "stone",
+      "trim": "stone",
+      "brick": "brick",
+      "redroof": "roof-red",
+      "roof": "roof-dark",
+      "cream": "cream",
+      "wood": "wood"
+    },
+    "sources": [
+      {
+        "id": 1476,
+        "file": "sprites/0/1476.png",
+        "sha256": "063966ff0e9f9786ddf68c4a41455001123bab27b26b16da1f36f3d5a328c3f4",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1477,
+        "file": "sprites/0/1477.png",
+        "sha256": "a2ad0a3888b686aa845b2738682c86f1b6eec34882df65302a71df4abe8ee185",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1478,
+        "file": "sprites/0/1478.png",
+        "sha256": "6d6844a6f3f7dbf7ad711d20db0433de2e76114f80a05ef21af83d808228ed3d",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1420,
+        "file": "sprites/0/1420.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "20": {
+    "climate": 0,
+    "root_object": "house-20",
+    "footprint": [
+      2,
+      2
+    ],
+    "material_sources": {
+      "grass": 1479,
+      "white": 1479,
+      "goal-white": 1484,
+      "crowd": 1483,
+      "brick": 1486,
+      "foundation": 1483,
+      "dark": 1486,
+      "blue": 1483,
+      "slab": 1483,
+      "trim": 1483,
+      "wood": 1483,
+      "redroof": 1483
+    },
+    "materials": {
+      "grass": "grass",
+      "white": "white",
+      "goal-white": "white",
+      "crowd": "opaque",
+      "foundation": "stone",
+      "brick": "brick",
+      "slab": "stone",
+      "trim": "white",
+      "blue": "water",
+      "wood": "wood",
+      "redroof": "roof-red"
+    },
+    "material_rects": {
+      "grass": [29, 20, 4, 3],
+      "white": [24, 19, 4, 3],
+      "goal-white": [8, 26, 2, 2],
+      "crowd": [48, 11, 3, 3],
+      "brick": [8, 8, 9, 3],
+      "redroof": [12, 2, 6, 2]
+    },
+    "sources": [
+      {
+        "id": 1483,
+        "file": "sprites/0/1483.png",
+        "sha256": "8f79f3ae91fe887983a941425eed25fd9975df9ebd2a6853f1008d3b28dc23ee",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1484,
+        "file": "sprites/0/1484.png",
+        "sha256": "b653af090be4a5bb44f8e37d83fae2e67cdb4d7a56035feaff252ebafb119cfd",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1485,
+        "file": "sprites/0/1485.png",
+        "sha256": "5827c23ca362aa1ee532fb929507f9e21199b26cc7011349d95ca03aefebca75",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1486,
+        "file": "sprites/0/1486.png",
+        "sha256": "63a64f88948118c09454ece651cedfeb249d29cbf64d4f534cd3f007e5ec5bea",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1479,
+        "file": "sprites/0/1479.png",
+        "sha256": "4c5ba7757e6d404290f0f2cf27016332d04e97e8edad356600709b7c8b1a1f2b",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1480,
+        "file": "sprites/0/1480.png",
+        "sha256": "4316cc988a885bcbb78bdce45111486192fe888c19e1facffe1a3d3c33e2362a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1481,
+        "file": "sprites/0/1481.png",
+        "sha256": "39c0704dc29c8480b6b51c64e258ebe6f5dffbb5491e2773ceb75fb2dc00d31e",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1482,
+        "file": "sprites/0/1482.png",
+        "sha256": "c95f15a5bc5012c3e90f99ac88bd2bb9342c29f37f18c1c4958c54f64bc8732a",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "21": {
+    "climate": 0,
+    "root_object": "house-20",
+    "footprint": [
+      2,
+      2
+    ],
+    "material_sources": {
+      "grass": 1479,
+      "white": 1479,
+      "goal-white": 1484,
+      "crowd": 1483,
+      "brick": 1486,
+      "foundation": 1483,
+      "dark": 1486,
+      "blue": 1483,
+      "slab": 1483,
+      "trim": 1483,
+      "wood": 1483,
+      "redroof": 1483
+    },
+    "materials": {
+      "grass": "grass",
+      "white": "white",
+      "goal-white": "white",
+      "crowd": "opaque",
+      "foundation": "stone",
+      "brick": "brick",
+      "slab": "stone",
+      "trim": "white",
+      "blue": "water",
+      "wood": "wood",
+      "redroof": "roof-red"
+    },
+    "material_rects": {
+      "grass": [29, 20, 4, 3],
+      "white": [24, 19, 4, 3],
+      "goal-white": [8, 26, 2, 2],
+      "crowd": [48, 11, 3, 3],
+      "brick": [8, 8, 9, 3],
+      "redroof": [12, 2, 6, 2]
+    },
+    "sources": [
+      {
+        "id": 1483,
+        "file": "sprites/0/1483.png",
+        "sha256": "8f79f3ae91fe887983a941425eed25fd9975df9ebd2a6853f1008d3b28dc23ee",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1484,
+        "file": "sprites/0/1484.png",
+        "sha256": "b653af090be4a5bb44f8e37d83fae2e67cdb4d7a56035feaff252ebafb119cfd",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1485,
+        "file": "sprites/0/1485.png",
+        "sha256": "5827c23ca362aa1ee532fb929507f9e21199b26cc7011349d95ca03aefebca75",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1486,
+        "file": "sprites/0/1486.png",
+        "sha256": "63a64f88948118c09454ece651cedfeb249d29cbf64d4f534cd3f007e5ec5bea",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1480,
+        "file": "sprites/0/1480.png",
+        "sha256": "4316cc988a885bcbb78bdce45111486192fe888c19e1facffe1a3d3c33e2362a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1479,
+        "file": "sprites/0/1479.png",
+        "sha256": "4c5ba7757e6d404290f0f2cf27016332d04e97e8edad356600709b7c8b1a1f2b",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1481,
+        "file": "sprites/0/1481.png",
+        "sha256": "39c0704dc29c8480b6b51c64e258ebe6f5dffbb5491e2773ceb75fb2dc00d31e",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1482,
+        "file": "sprites/0/1482.png",
+        "sha256": "c95f15a5bc5012c3e90f99ac88bd2bb9342c29f37f18c1c4958c54f64bc8732a",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "22": {
+    "climate": 0,
+    "root_object": "house-20",
+    "footprint": [
+      2,
+      2
+    ],
+    "material_sources": {
+      "grass": 1479,
+      "white": 1479,
+      "goal-white": 1484,
+      "crowd": 1483,
+      "brick": 1486,
+      "foundation": 1483,
+      "dark": 1486,
+      "blue": 1483,
+      "slab": 1483,
+      "trim": 1483,
+      "wood": 1483,
+      "redroof": 1483
+    },
+    "materials": {
+      "grass": "grass",
+      "white": "white",
+      "goal-white": "white",
+      "crowd": "opaque",
+      "foundation": "stone",
+      "brick": "brick",
+      "slab": "stone",
+      "trim": "white",
+      "blue": "water",
+      "wood": "wood",
+      "redroof": "roof-red"
+    },
+    "material_rects": {
+      "grass": [29, 20, 4, 3],
+      "white": [24, 19, 4, 3],
+      "goal-white": [8, 26, 2, 2],
+      "crowd": [48, 11, 3, 3],
+      "brick": [8, 8, 9, 3],
+      "redroof": [12, 2, 6, 2]
+    },
+    "sources": [
+      {
+        "id": 1483,
+        "file": "sprites/0/1483.png",
+        "sha256": "8f79f3ae91fe887983a941425eed25fd9975df9ebd2a6853f1008d3b28dc23ee",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1484,
+        "file": "sprites/0/1484.png",
+        "sha256": "b653af090be4a5bb44f8e37d83fae2e67cdb4d7a56035feaff252ebafb119cfd",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1485,
+        "file": "sprites/0/1485.png",
+        "sha256": "5827c23ca362aa1ee532fb929507f9e21199b26cc7011349d95ca03aefebca75",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1486,
+        "file": "sprites/0/1486.png",
+        "sha256": "63a64f88948118c09454ece651cedfeb249d29cbf64d4f534cd3f007e5ec5bea",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1481,
+        "file": "sprites/0/1481.png",
+        "sha256": "39c0704dc29c8480b6b51c64e258ebe6f5dffbb5491e2773ceb75fb2dc00d31e",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1479,
+        "file": "sprites/0/1479.png",
+        "sha256": "4c5ba7757e6d404290f0f2cf27016332d04e97e8edad356600709b7c8b1a1f2b",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1480,
+        "file": "sprites/0/1480.png",
+        "sha256": "4316cc988a885bcbb78bdce45111486192fe888c19e1facffe1a3d3c33e2362a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1482,
+        "file": "sprites/0/1482.png",
+        "sha256": "c95f15a5bc5012c3e90f99ac88bd2bb9342c29f37f18c1c4958c54f64bc8732a",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "23": {
+    "climate": 0,
+    "root_object": "house-20",
+    "footprint": [
+      2,
+      2
+    ],
+    "material_sources": {
+      "grass": 1479,
+      "white": 1479,
+      "goal-white": 1484,
+      "crowd": 1483,
+      "brick": 1486,
+      "foundation": 1483,
+      "dark": 1486,
+      "blue": 1483,
+      "slab": 1483,
+      "trim": 1483,
+      "wood": 1483,
+      "redroof": 1483
+    },
+    "materials": {
+      "grass": "grass",
+      "white": "white",
+      "goal-white": "white",
+      "crowd": "opaque",
+      "foundation": "stone",
+      "brick": "brick",
+      "slab": "stone",
+      "trim": "white",
+      "blue": "water",
+      "wood": "wood",
+      "redroof": "roof-red"
+    },
+    "material_rects": {
+      "grass": [29, 20, 4, 3],
+      "white": [24, 19, 4, 3],
+      "goal-white": [8, 26, 2, 2],
+      "crowd": [48, 11, 3, 3],
+      "brick": [8, 8, 9, 3],
+      "redroof": [12, 2, 6, 2]
+    },
+    "sources": [
+      {
+        "id": 1483,
+        "file": "sprites/0/1483.png",
+        "sha256": "8f79f3ae91fe887983a941425eed25fd9975df9ebd2a6853f1008d3b28dc23ee",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1484,
+        "file": "sprites/0/1484.png",
+        "sha256": "b653af090be4a5bb44f8e37d83fae2e67cdb4d7a56035feaff252ebafb119cfd",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1485,
+        "file": "sprites/0/1485.png",
+        "sha256": "5827c23ca362aa1ee532fb929507f9e21199b26cc7011349d95ca03aefebca75",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1486,
+        "file": "sprites/0/1486.png",
+        "sha256": "63a64f88948118c09454ece651cedfeb249d29cbf64d4f534cd3f007e5ec5bea",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1482,
+        "file": "sprites/0/1482.png",
+        "sha256": "c95f15a5bc5012c3e90f99ac88bd2bb9342c29f37f18c1c4958c54f64bc8732a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1479,
+        "file": "sprites/0/1479.png",
+        "sha256": "4c5ba7757e6d404290f0f2cf27016332d04e97e8edad356600709b7c8b1a1f2b",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1480,
+        "file": "sprites/0/1480.png",
+        "sha256": "4316cc988a885bcbb78bdce45111486192fe888c19e1facffe1a3d3c33e2362a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1481,
+        "file": "sprites/0/1481.png",
+        "sha256": "39c0704dc29c8480b6b51c64e258ebe6f5dffbb5491e2773ceb75fb2dc00d31e",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "24": {
+    "climate": 0,
+    "materials": {
+      "wall": "brick",
+      "trim": "cream",
+      "brick": "brick",
+      "roof": "roof-dark",
+      "redroof": "roof-red",
+      "cream": "cream",
+      "wood": "wood"
+    },
+    "sources": [
+      {
+        "id": 1492,
+        "file": "sprites/0/1492.png",
+        "sha256": "f825c6aa798a4cbffbdba37c226ac3c9b8b64c828b7ba32571eb31ab26d315cc",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1494,
+        "file": "sprites/0/1494.png",
+        "sha256": "e320cff54534ed7b93bcc1b99eb86b5fa822f0d70d744945aa1acb2b2a0d7f3c",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1488,
+        "file": "sprites/0/1488.png",
+        "sha256": "9df4f2de7ebc94117fe70fc03ff82aef8b835e266fc213b975b2a2d99f944ec7",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1490,
+        "file": "sprites/0/1490.png",
+        "sha256": "bee11c703f85358157d4c0a1a58d574593c3ca619dca7599485bbe85fcb555fd",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1491,
+        "file": "sprites/0/1491.png",
+        "sha256": "92e1ebb21018c863bff64247d7d4cb262e84ef5e4a4c1f2eb1c6adb798c25a99",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "25": {
+    "climate": 0,
+    "materials": {
+      "wall": "cream",
+      "trim": "cream",
+      "roof": "roof-red",
+      "cream": "cream",
+      "brick": "brick",
+      "wood": "wood"
+    },
+    "sources": [
+      {
+        "id": 1496,
+        "file": "sprites/0/1496.png",
+        "sha256": "5dd4a930cd33139890dfffdaf0acce2cda0c8c22ced6e869dfa8a37e8761fdd9",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1495,
+        "file": "sprites/0/1495.png",
+        "sha256": "a10a18f4c1f5b218be9404c8958576c691116bbb75e07f0438be96d5355abf04",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "26": {
+    "climate": 0,
+    "materials": {
+      "wall": "brick",
+      "trim": "cream",
+      "brick": "brick",
+      "roof": "roof-red",
+      "cream": "cream",
+      "wood": "wood"
+    },
+    "sources": [
+      {
+        "id": 1500,
+        "file": "sprites/0/1500.png",
+        "sha256": "63e2f0062a2fe21a9db8d13c184711754e07167bdf4538be71dfcddb3dc310ca",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1571,
+        "file": "sprites/0/1571.png",
+        "sha256": "3dd3ba3cab1a7d75ee318f23b825018c309f1936d8a61b1341b5b395b60f890b",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1573,
+        "file": "sprites/0/1573.png",
+        "sha256": "1db54a4374f3c7743ed0f35b3a30c1996a79848410802c80b9bd47e7c63eacf7",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1575,
+        "file": "sprites/0/1575.png",
+        "sha256": "4bbf0d736a2eb92a25e80f16572784afe0dbcf00d2c26718d1eddc16c6837856",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1508,
+        "file": "sprites/0/1508.png",
+        "sha256": "6c1fcbd29029e819175fd664cf2c5320c4da001f69ee060ba2dcf494b4d42523",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1510,
+        "file": "sprites/0/1510.png",
+        "sha256": "f13e0d0cd6c7e9aa809f5830e7ec82914ab16ac19f24af82e3d1c1f81d686931",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1512,
+        "file": "sprites/0/1512.png",
+        "sha256": "58d255f94e243234a9614ce6244f21912dc1dfdfa88f7fcb60e58aee7347cb51",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1514,
+        "file": "sprites/0/1514.png",
+        "sha256": "3cf0ad4a1f8ec8fe8150fc2b26fbf14d6c1a9f9233e08c1f50988ca78c1cc751",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1516,
+        "file": "sprites/0/1516.png",
+        "sha256": "69873083edfe6a7f41141d7684acccaef57528f8a3f6664c33c9c2b71c877536",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1518,
+        "file": "sprites/0/1518.png",
+        "sha256": "34a56b2402d5a00ecda7903d5ed615850364b24ba368997a1f79d5cad7dd8b23",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1497,
+        "file": "sprites/0/1497.png",
+        "sha256": "d464cf82cf5d1a4bc1685230ecb66d9f1b3fbcf8ca74404e6f401024b07fa1e0",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1498,
+        "file": "sprites/0/1498.png",
+        "sha256": "00930d1415d992630e6c492a0464c84f52fb7483b9ebcf82a33cd23ad5998007",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1499,
+        "file": "sprites/0/1499.png",
+        "sha256": "b06544110123ddc80b9b04295aef61bdcaf15734433fb47d49045af985fac27d",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "27": {
+    "climate": 0,
+    "materials": {
+      "wall": "brick",
+      "trim": "stone",
+      "roof": "roof-dark",
+      "brick": "brick",
+      "blue": "water",
+      "white": "white"
+    },
+    "sources": [
+      {
+        "id": 1521,
+        "file": "sprites/0/1521.png",
+        "sha256": "ac4723ffc3a77a8a6a5ea9dcd6e03d9ff8eb981a8773aafb907bea8c7ea76fde",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1523,
+        "file": "sprites/0/1523.png",
+        "sha256": "79a6506957995c69a258cea317508f87ec62a708a1221c26de8df0586706ceca",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1525,
+        "file": "sprites/0/1525.png",
+        "sha256": "11468b6c46c55bbfa186f82d66589e20ce964941a40fbf29a2e5dc7ad0d1837d",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1527,
+        "file": "sprites/0/1527.png",
+        "sha256": "9f329f2664e3fb700f2d0ab3396cdcf628dba004eecbc7ab45731fc93cb77f1b",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1529,
+        "file": "sprites/0/1529.png",
+        "sha256": "3a02935d36e7676e0606cba28d668ab49578f7389c28cb6abf731891f76c8fa0",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1519,
+        "file": "sprites/0/1519.png",
+        "sha256": "59e822d68cd06b48f80461a39a707a3ad4670de97949148c0987ac391a77cf87",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1520,
+        "file": "sprites/0/1520.png",
+        "sha256": "b1087fa0dec609d00ff6554a07759ce5525382c1e920994316ef57f41f977c47",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1522,
+        "file": "sprites/0/1522.png",
+        "sha256": "396889c31f3ff8dbfa869acfc635539fdcaa8ee39b9d3b6ccbac2d0b780a4433",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "28": {
+    "climate": 0,
+    "project_visible_faces": true,
+    "material_rects": {
+      "dark": [25, 2, 20, 11]
+    },
+    "materials": {
+      "foundation": "stone",
+      "wall": "stone",
+      "trim": "stone",
+      "roof": "roof-dark",
+      "brick": "roof-red",
+      "blue": "water",
+      "white": "white"
+    },
+    "sources": [
+      {
+        "id": 1531,
+        "file": "sprites/0/1531.png",
+        "sha256": "8b7925f2ba25d224205bf38c79d285cc4c99b7766ec1a1d6a119a5bb52bdb29a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1533,
+        "file": "sprites/0/1533.png",
+        "sha256": "5214362494f4746c0ddae646aa302eb72f5fa08ad9295b8d2a65975219c3627f",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1535,
+        "file": "sprites/0/1535.png",
+        "sha256": "26034c901ced27ff542bfe982b2890c84029217044ee9f42ad3b2e594219935a",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1547,
+        "file": "sprites/0/1547.png",
+        "sha256": "8bd673e7d15e9bfd8e06c149bc41dab8f3c0004f08d1d18b0189d85588aa07eb",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1549,
+        "file": "sprites/0/1549.png",
+        "sha256": "9dd6b2dfca93b83f7604ba396adaa7eb0f3dedb081af20914470401baff3288c",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1551,
+        "file": "sprites/0/1551.png",
+        "sha256": "f84aa8b012543a22029500977cb0b6aabb06719cd718f06d03d94a5f43646528",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1530,
+        "file": "sprites/0/1530.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1532,
+        "file": "sprites/0/1532.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1534,
+        "file": "sprites/0/1534.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "29": {
+    "climate": 0,
+    "materials": {
+      "wall": "brick",
+      "trim": "stone",
+      "roof": "roof-dark",
+      "brick": "brick",
+      "wood": "wood",
+      "cream": "cream"
+    },
+    "sources": [
+      {
+        "id": 1537,
+        "file": "sprites/0/1537.png",
+        "sha256": "8625229e0b97624d511374e4df996487fbc4e3d849e28cc75a44de3d9e88ab04",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1539,
+        "file": "sprites/0/1539.png",
+        "sha256": "e5ac3a1023621c5f473b9415694cb947521ec76dd26a826083be4b54f476f2ea",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1536,
+        "file": "sprites/0/1536.png",
+        "sha256": "a53caa72840c8a2e8b32152e3c1fe402204ac840cb64da1726e1632959938279",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "30": {
+    "climate": 0,
+    "materials": {
+      "slab": "roof-dark",
+      "wall": "wood",
+      "wall-lit": "cream",
+      "trim": "cream",
+      "cream": "cream",
+      "blue": "water",
+      "glass-lit": "water",
+      "white": "white",
+      "roof": "roof-dark"
+    },
+    "material_rects": {"glass": [5,30,22,37], "glass-lit": [34,35,22,33]},
+    "sources": [
+      {
+        "id": 1541,
+        "file": "sprites/0/1541.png",
+        "sha256": "5d693233b89f7c7f241d4f2e348571665349c5205bea63f74807897dcdfb11c1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1543,
+        "file": "sprites/0/1543.png",
+        "sha256": "41a3d9445ae128ce863abec8c6600adba8fedec927a36ea312460eadd0b6b099",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1545,
+        "file": "sprites/0/1545.png",
+        "sha256": "86e6eb3972c1c275e519f627cd913aec1c58221727dab400b6f7b46077b5680b",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1540,
+        "file": "sprites/0/1540.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1542,
+        "file": "sprites/0/1542.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1544,
+        "file": "sprites/0/1544.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "31": {
+    "climate": 0,
+    "materials": {
+      "wall": "brick",
+      "trim": "brick",
+      "brick": "brick",
+      "white": "white",
+      "wood": "wood",
+      "roof": "roof-dark"
+    },
+    "sources": [
+      {
+        "id": 1553,
+        "file": "sprites/0/1553.png",
+        "sha256": "4ca3f80179b8240d6fc876d192f667d978b8674b1a9c415e52af31534afb60d8",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1552,
+        "file": "sprites/0/1552.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "36": {
+    "climate": 0,
+    "material_sources": {
+      "wall": 1565,
+      "foundation": 1565
+    },
+    "materials": {
+      "wall": "stone",
+      "trim": "stone",
+      "foundation": "stone",
+      "slab": "stone",
+      "roof": "roof-dark",
+      "wood": "cream",
+      "silver": "white"
+    },
+    "material_rects": {
+      "silver": [7, 24, 22, 96]
+    },
+    "sources": [
+      {
+        "id": 1563,
+        "file": "sprites/0/1563.png",
+        "sha256": "a5e9688d58216b9209189f2837bef5e7cd5ac8430d57e883947ccdd6ddf24962",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1565,
+        "file": "sprites/0/1565.png",
+        "sha256": "f631b1e3490fb55361fca6e3c4c5c91046ce2ddcb88f0ed60b55b8bb7347c679",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1562,
+        "file": "sprites/0/1562.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1564,
+        "file": "sprites/0/1564.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "37": {
+    "climate": 0,
+    "materials": {
+      "wall": "stone",
+      "trim": "stone",
+      "foundation": "stone",
+      "slab": "stone",
+      "roof": "roof-red",
+      "wood": "wood"
+    },
+    "sources": [
+      {
+        "id": 1567,
+        "file": "sprites/0/1567.png",
+        "sha256": "7548dfcbe38ca7de678000325329cd7b78fd75e4df437b2809c431c0b97ef02d",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1566,
+        "file": "sprites/0/1566.png",
+        "sha256": "0c0af2c29d50f9f17f249c7fb43ccaddb8d0e48add15063610c7fea6a65788c4",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "38": {
+    "climate": 0,
+    "materials": {
+      "wall": "stone",
+      "trim": "stone",
+      "foundation": "stone",
+      "slab": "stone",
+      "roof": "white",
+      "wood": "wood"
+    },
+    "sources": [
+      {
+        "id": 4571,
+        "file": "sprites/0/4571.png",
+        "sha256": "32830830e4237adc7b35abcbf7fd07bcfa6563a048079c7e7839f7c6a40fe0f1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 4570,
+        "file": "sprites/0/4570.png",
+        "sha256": "1c20298824a12f686d5feca723a329c83a739236e9dc4d2e87b77747d34ade8a",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "39": {
+    "climate": 0,
+    "materials": {
+      "wall": "white",
+      "trim": "stone",
+      "foundation": "stone",
+      "slab": "stone",
+      "roof": "roof-dark"
+    },
+    "sources": [
+      {
+        "id": 4405,
+        "file": "sprites/0/4405.png",
+        "sha256": "786d69691cc8d42498dfeeb06370e9478d0c3e8dca679e10fcee5c422cceba82",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 4404,
+        "file": "sprites/0/4404.png",
+        "sha256": "7bc04697dd5ff2f5ddc504814aa5e0b171aaecaf3562828c9d17312da05d6f67",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "44": {
+    "climate": 0,
+    "materials": {
+      "wall": "stone",
+      "trim": "stone",
+      "foundation": "stone",
+      "slab": "stone",
+      "roof": "wood"
+    },
+    "material_rects": {
+      "roof": [4, 2, 30, 14]
+    },
+    "sources": [
+      {
+        "id": 4420,
+        "file": "sprites/0/4420.png",
+        "sha256": "465c72ef1515c2add577861445d256630f0a20465caf774da4debe0166cf12e7",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 4421,
+        "file": "sprites/0/4421.png",
+        "sha256": "0ef606465fa383ec422b6bdefff3cf889f9af0d68f81dc35b5651b23a0b525ed",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 4422,
+        "file": "sprites/0/4422.png",
+        "sha256": "1875253e6160a2a1a34098d301211e555778f06f87368959ce120c106dbb256e",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 4418,
+        "file": "sprites/0/4418.png",
+        "sha256": "5d851779479b7cc25a3fbb185cb744a05abce88c6f3d2e00e7814760c1485244",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "45": {
+    "climate": 0,
+    "materials": {
+      "wall": "stone",
+      "trim": "stone",
+      "foundation": "stone",
+      "slab": "stone",
+      "roof": "wood"
+    },
+    "material_rects": {
+      "roof": [4, 2, 30, 14]
+    },
+    "sources": [
+      {
+        "id": 4420,
+        "file": "sprites/0/4420.png",
+        "sha256": "465c72ef1515c2add577861445d256630f0a20465caf774da4debe0166cf12e7",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 4421,
+        "file": "sprites/0/4421.png",
+        "sha256": "0ef606465fa383ec422b6bdefff3cf889f9af0d68f81dc35b5651b23a0b525ed",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 4422,
+        "file": "sprites/0/4422.png",
+        "sha256": "1875253e6160a2a1a34098d301211e555778f06f87368959ce120c106dbb256e",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 4423,
+        "file": "sprites/0/4423.png",
+        "sha256": "de56ba0535faa264bf4925d960becac0efc9c39f0ed243a57d8daeb71499d249",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 3924,
+        "file": "sprites/0/3924.png",
+        "sha256": "45e066014b791228b8af0fa7640cabdb42fc2254dcbb375a5cd9d46d6021a670",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 4419,
+        "file": "sprites/0/4419.png",
+        "sha256": "f375bd66b84ec89bc70ce8030861799eaa3d1a34c3124b13b4d28d2725831317",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "32": {
+    "climate": 0,
+    "root_object": "house-32",
+    "footprint": [2, 2],
+    "material_sources": {
+      "grass": 1554,
+      "white": 1554,
+      "goal-white": 1558,
+      "crowd": 1558,
+      "slab": 1558,
+      "trim": 1558,
+      "foundation": 1558,
+      "dark": 1558,
+      "wood": 1560,
+      "redroof": 1560,
+      "brick": 1560
+    },
+    "materials": {
+      "grass": "grass",
+      "white": "white",
+      "goal-white": "white",
+      "crowd": "opaque",
+      "foundation": "stone",
+      "brick": "brick",
+      "slab": "stone",
+      "trim": "white",
+      "wood": "wood",
+      "redroof": "roof-red"
+    },
+    "material_rects": {
+      "goal-white": [7, 18, 1, 10],
+      "crowd": [33, 11, 3, 3]
+    },
+    "sources": [
+      {
+        "id": 1558,
+        "file": "sprites/0/1558.png",
+        "sha256": "c4fecf1dbf1a2ad1b1334d2914fad5156ec566b5834e7658bf01de41521557f1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1559,
+        "file": "sprites/0/1559.png",
+        "sha256": "f27dccf8c13b036f54a83f704481b427dca4fd645f053e47c5e1439c2561cdc3",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1560,
+        "file": "sprites/0/1560.png",
+        "sha256": "6b622ff5033c08f8e26a0e38f914a6d9b44800b3fe8873bc4fbbb348623e6cf6",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1561,
+        "file": "sprites/0/1561.png",
+        "sha256": "eb944750a25b37de329c18790a2158f0a81de44253c484a9773b7da259fee7d7",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1554,
+        "file": "sprites/0/1554.png",
+        "sha256": "d6e9d4f680c7ba8337b060a0b0173512c03f5e2b3bcd543ff535269771971ee0",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1555,
+        "file": "sprites/0/1555.png",
+        "sha256": "dbc0dfb385dd06ba8d8abce17b3886dbe528dcb211bd11c2793a53d25b8e5d62",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1556,
+        "file": "sprites/0/1556.png",
+        "sha256": "03dddbf8afe11ff15cb298efd0b400a5b2b28dfa115545282a80bd5d0624a961",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1557,
+        "file": "sprites/0/1557.png",
+        "sha256": "1ba703768636f8f8ec716fffc902c7ec0b0ca1b62272da68a1f5102e87e2530d",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "33": {
+    "climate": 0,
+    "root_object": "house-32",
+    "footprint": [2, 2],
+    "material_sources": {
+      "grass": 1554,
+      "white": 1554,
+      "goal-white": 1558,
+      "crowd": 1558,
+      "slab": 1558,
+      "trim": 1558,
+      "foundation": 1558,
+      "dark": 1558,
+      "wood": 1560,
+      "redroof": 1560,
+      "brick": 1560
+    },
+    "materials": {
+      "grass": "grass",
+      "white": "white",
+      "goal-white": "white",
+      "crowd": "opaque",
+      "foundation": "stone",
+      "brick": "brick",
+      "slab": "stone",
+      "trim": "white",
+      "wood": "wood",
+      "redroof": "roof-red"
+    },
+    "material_rects": {
+      "goal-white": [7, 18, 1, 10],
+      "crowd": [33, 11, 3, 3]
+    },
+    "sources": [
+      {
+        "id": 1558,
+        "file": "sprites/0/1558.png",
+        "sha256": "c4fecf1dbf1a2ad1b1334d2914fad5156ec566b5834e7658bf01de41521557f1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1559,
+        "file": "sprites/0/1559.png",
+        "sha256": "f27dccf8c13b036f54a83f704481b427dca4fd645f053e47c5e1439c2561cdc3",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1560,
+        "file": "sprites/0/1560.png",
+        "sha256": "6b622ff5033c08f8e26a0e38f914a6d9b44800b3fe8873bc4fbbb348623e6cf6",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1561,
+        "file": "sprites/0/1561.png",
+        "sha256": "eb944750a25b37de329c18790a2158f0a81de44253c484a9773b7da259fee7d7",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1555,
+        "file": "sprites/0/1555.png",
+        "sha256": "dbc0dfb385dd06ba8d8abce17b3886dbe528dcb211bd11c2793a53d25b8e5d62",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1554,
+        "file": "sprites/0/1554.png",
+        "sha256": "d6e9d4f680c7ba8337b060a0b0173512c03f5e2b3bcd543ff535269771971ee0",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1556,
+        "file": "sprites/0/1556.png",
+        "sha256": "03dddbf8afe11ff15cb298efd0b400a5b2b28dfa115545282a80bd5d0624a961",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1557,
+        "file": "sprites/0/1557.png",
+        "sha256": "1ba703768636f8f8ec716fffc902c7ec0b0ca1b62272da68a1f5102e87e2530d",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "34": {
+    "climate": 0,
+    "root_object": "house-32",
+    "footprint": [2, 2],
+    "material_sources": {
+      "grass": 1554,
+      "white": 1554,
+      "goal-white": 1558,
+      "crowd": 1558,
+      "slab": 1558,
+      "trim": 1558,
+      "foundation": 1558,
+      "dark": 1558,
+      "wood": 1560,
+      "redroof": 1560,
+      "brick": 1560
+    },
+    "materials": {
+      "grass": "grass",
+      "white": "white",
+      "goal-white": "white",
+      "crowd": "opaque",
+      "foundation": "stone",
+      "brick": "brick",
+      "slab": "stone",
+      "trim": "white",
+      "wood": "wood",
+      "redroof": "roof-red"
+    },
+    "material_rects": {
+      "goal-white": [7, 18, 1, 10],
+      "crowd": [33, 11, 3, 3]
+    },
+    "sources": [
+      {
+        "id": 1558,
+        "file": "sprites/0/1558.png",
+        "sha256": "c4fecf1dbf1a2ad1b1334d2914fad5156ec566b5834e7658bf01de41521557f1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1559,
+        "file": "sprites/0/1559.png",
+        "sha256": "f27dccf8c13b036f54a83f704481b427dca4fd645f053e47c5e1439c2561cdc3",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1560,
+        "file": "sprites/0/1560.png",
+        "sha256": "6b622ff5033c08f8e26a0e38f914a6d9b44800b3fe8873bc4fbbb348623e6cf6",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1561,
+        "file": "sprites/0/1561.png",
+        "sha256": "eb944750a25b37de329c18790a2158f0a81de44253c484a9773b7da259fee7d7",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1556,
+        "file": "sprites/0/1556.png",
+        "sha256": "03dddbf8afe11ff15cb298efd0b400a5b2b28dfa115545282a80bd5d0624a961",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1554,
+        "file": "sprites/0/1554.png",
+        "sha256": "d6e9d4f680c7ba8337b060a0b0173512c03f5e2b3bcd543ff535269771971ee0",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1555,
+        "file": "sprites/0/1555.png",
+        "sha256": "dbc0dfb385dd06ba8d8abce17b3886dbe528dcb211bd11c2793a53d25b8e5d62",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1557,
+        "file": "sprites/0/1557.png",
+        "sha256": "1ba703768636f8f8ec716fffc902c7ec0b0ca1b62272da68a1f5102e87e2530d",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+  "35": {
+    "climate": 0,
+    "root_object": "house-32",
+    "footprint": [2, 2],
+    "material_sources": {
+      "grass": 1554,
+      "white": 1554,
+      "goal-white": 1558,
+      "crowd": 1558,
+      "slab": 1558,
+      "trim": 1558,
+      "foundation": 1558,
+      "dark": 1558,
+      "wood": 1560,
+      "redroof": 1560,
+      "brick": 1560
+    },
+    "materials": {
+      "grass": "grass",
+      "white": "white",
+      "goal-white": "white",
+      "crowd": "opaque",
+      "foundation": "stone",
+      "brick": "brick",
+      "slab": "stone",
+      "trim": "white",
+      "wood": "wood",
+      "redroof": "roof-red"
+    },
+    "material_rects": {
+      "goal-white": [7, 18, 1, 10],
+      "crowd": [33, 11, 3, 3]
+    },
+    "sources": [
+      {
+        "id": 1558,
+        "file": "sprites/0/1558.png",
+        "sha256": "c4fecf1dbf1a2ad1b1334d2914fad5156ec566b5834e7658bf01de41521557f1",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1559,
+        "file": "sprites/0/1559.png",
+        "sha256": "f27dccf8c13b036f54a83f704481b427dca4fd645f053e47c5e1439c2561cdc3",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1560,
+        "file": "sprites/0/1560.png",
+        "sha256": "6b622ff5033c08f8e26a0e38f914a6d9b44800b3fe8873bc4fbbb348623e6cf6",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1561,
+        "file": "sprites/0/1561.png",
+        "sha256": "eb944750a25b37de329c18790a2158f0a81de44253c484a9773b7da259fee7d7",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1557,
+        "file": "sprites/0/1557.png",
+        "sha256": "1ba703768636f8f8ec716fffc902c7ec0b0ca1b62272da68a1f5102e87e2530d",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1554,
+        "file": "sprites/0/1554.png",
+        "sha256": "d6e9d4f680c7ba8337b060a0b0173512c03f5e2b3bcd543ff535269771971ee0",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1555,
+        "file": "sprites/0/1555.png",
+        "sha256": "dbc0dfb385dd06ba8d8abce17b3886dbe528dcb211bd11c2793a53d25b8e5d62",
+        "origin": "ogfx1_base.grf"
+      },
+      {
+        "id": 1556,
+        "file": "sprites/0/1556.png",
+        "sha256": "03dddbf8afe11ff15cb298efd0b400a5b2b28dfa115545282a80bd5d0624a961",
+        "origin": "ogfx1_base.grf"
+      }
+    ]
+  },
+    "40": {
+      "climate": 0,
+      "root_object": "house-40",
+      "footprint": [2, 2],
+      "material_sources": {
+        "foundation": 4406,
+        "slab": 4406,
+        "brick": 4417,
+        "dark": 4415,
+        "glass": 4411,
+        "roof": 4413,
+        "white": 4413,
+        "trim": 4413,
+        "blue": 4412,
+        "atrium": 4414,
+        "skylight": 4416
+      },
+      "materials": {
+        "foundation": "stone",
+        "slab": "stone",
+        "brick": "brick",
+        "roof": "water",
+        "white": "white",
+        "trim": "white",
+        "blue": "water",
+        "atrium": "water",
+        "skylight": "water"
+      },
+      "material_rects": {
+        "roof": [16, 5, 36, 16]
+      },
+      "sources": [
+        {
+          "id": 4412,
+          "file": "sprites/0/4412.png",
+          "sha256": "5eae07fa04b6cd7b9444ff3b240729b73621f33fd230a39be5a14f8f23e1de0f",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4414,
+          "file": "sprites/0/4414.png",
+          "sha256": "f7b574938c35898785d5037bbc39155ad89762a0660d0c08cd27ccdf5057f7ff",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4416,
+          "file": "sprites/0/4416.png",
+          "sha256": "0690a8402eabf006b9a64aef33f6fedc181633731601da5c18625057df3b0364",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4411,
+          "file": "sprites/0/4411.png",
+          "sha256": "d805544f9fa9b0db4751955ea86f09be465a21ec0520e5a2e64756044dd90dbb",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4406,
+          "file": "sprites/0/4406.png",
+          "sha256": "f04c4e639de55ad38b8322dbd1cb0fbc5ba1a4572828dfdece7c0ce362cd8836",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4407,
+          "file": "sprites/0/4407.png",
+          "sha256": "98e76a0dc4c1570a127248d4c4b53c67d707a5aaec265860ab982b95b277186b",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4413,
+          "file": "sprites/0/4413.png",
+          "sha256": "e28c665226bb37ab2143077df570d36a536fc6e73c30c5b93d835a9d56121148",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4415,
+          "file": "sprites/0/4415.png",
+          "sha256": "3d16141a5acab019889d688fc7937a2427abf305593df82ad3115c4e8461f049",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4417,
+          "file": "sprites/0/4417.png",
+          "sha256": "6aebd361c4fa7a4660603c27e38997079bf1b4c4384389843b550b3bc4de9028",
+          "origin": "ogfx1_base.grf"
+        }
+      ]
+    },
+    "41": {
+      "climate": 0,
+      "root_object": "house-40",
+      "footprint": [2, 2],
+      "material_sources": {
+        "foundation": 4406,
+        "slab": 4406,
+        "brick": 4417,
+        "dark": 4415,
+        "glass": 4411,
+        "roof": 4413,
+        "white": 4413,
+        "trim": 4413,
+        "blue": 4412,
+        "atrium": 4414,
+        "skylight": 4416
+      },
+      "materials": {
+        "foundation": "stone",
+        "slab": "stone",
+        "brick": "brick",
+        "roof": "water",
+        "white": "white",
+        "trim": "white",
+        "blue": "water",
+        "atrium": "water",
+        "skylight": "water"
+      },
+      "material_rects": {
+        "roof": [16, 5, 36, 16]
+      },
+      "sources": [
+        {
+          "id": 4412,
+          "file": "sprites/0/4412.png",
+          "sha256": "5eae07fa04b6cd7b9444ff3b240729b73621f33fd230a39be5a14f8f23e1de0f",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4414,
+          "file": "sprites/0/4414.png",
+          "sha256": "f7b574938c35898785d5037bbc39155ad89762a0660d0c08cd27ccdf5057f7ff",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4416,
+          "file": "sprites/0/4416.png",
+          "sha256": "0690a8402eabf006b9a64aef33f6fedc181633731601da5c18625057df3b0364",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4413,
+          "file": "sprites/0/4413.png",
+          "sha256": "e28c665226bb37ab2143077df570d36a536fc6e73c30c5b93d835a9d56121148",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4408,
+          "file": "sprites/0/4408.png",
+          "sha256": "882e9ef5ef7144ee17381cdf8ab551774bc7249b3380ab5e13c25b4cce576ab2",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4406,
+          "file": "sprites/0/4406.png",
+          "sha256": "f04c4e639de55ad38b8322dbd1cb0fbc5ba1a4572828dfdece7c0ce362cd8836",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4411,
+          "file": "sprites/0/4411.png",
+          "sha256": "d805544f9fa9b0db4751955ea86f09be465a21ec0520e5a2e64756044dd90dbb",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4415,
+          "file": "sprites/0/4415.png",
+          "sha256": "3d16141a5acab019889d688fc7937a2427abf305593df82ad3115c4e8461f049",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4417,
+          "file": "sprites/0/4417.png",
+          "sha256": "6aebd361c4fa7a4660603c27e38997079bf1b4c4384389843b550b3bc4de9028",
+          "origin": "ogfx1_base.grf"
+        }
+      ]
+    },
+    "42": {
+      "climate": 0,
+      "root_object": "house-40",
+      "footprint": [2, 2],
+      "material_sources": {
+        "foundation": 4406,
+        "slab": 4406,
+        "brick": 4417,
+        "dark": 4415,
+        "glass": 4411,
+        "roof": 4413,
+        "white": 4413,
+        "trim": 4413,
+        "blue": 4412,
+        "atrium": 4414,
+        "skylight": 4416
+      },
+      "materials": {
+        "foundation": "stone",
+        "slab": "stone",
+        "brick": "brick",
+        "roof": "water",
+        "white": "white",
+        "trim": "white",
+        "blue": "water",
+        "atrium": "water",
+        "skylight": "water"
+      },
+      "material_rects": {
+        "roof": [16, 5, 36, 16]
+      },
+      "sources": [
+        {
+          "id": 4412,
+          "file": "sprites/0/4412.png",
+          "sha256": "5eae07fa04b6cd7b9444ff3b240729b73621f33fd230a39be5a14f8f23e1de0f",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4414,
+          "file": "sprites/0/4414.png",
+          "sha256": "f7b574938c35898785d5037bbc39155ad89762a0660d0c08cd27ccdf5057f7ff",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4416,
+          "file": "sprites/0/4416.png",
+          "sha256": "0690a8402eabf006b9a64aef33f6fedc181633731601da5c18625057df3b0364",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4415,
+          "file": "sprites/0/4415.png",
+          "sha256": "3d16141a5acab019889d688fc7937a2427abf305593df82ad3115c4e8461f049",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4409,
+          "file": "sprites/0/4409.png",
+          "sha256": "7f5b98731d4f580df73895aef9a3bbf5e3470272c0dea75b066e8e77a91edbf1",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4406,
+          "file": "sprites/0/4406.png",
+          "sha256": "f04c4e639de55ad38b8322dbd1cb0fbc5ba1a4572828dfdece7c0ce362cd8836",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4411,
+          "file": "sprites/0/4411.png",
+          "sha256": "d805544f9fa9b0db4751955ea86f09be465a21ec0520e5a2e64756044dd90dbb",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4413,
+          "file": "sprites/0/4413.png",
+          "sha256": "e28c665226bb37ab2143077df570d36a536fc6e73c30c5b93d835a9d56121148",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4417,
+          "file": "sprites/0/4417.png",
+          "sha256": "6aebd361c4fa7a4660603c27e38997079bf1b4c4384389843b550b3bc4de9028",
+          "origin": "ogfx1_base.grf"
+        }
+      ]
+    },
+    "43": {
+      "climate": 0,
+      "root_object": "house-40",
+      "footprint": [2, 2],
+      "material_sources": {
+        "foundation": 4406,
+        "slab": 4406,
+        "brick": 4417,
+        "dark": 4415,
+        "glass": 4411,
+        "roof": 4413,
+        "white": 4413,
+        "trim": 4413,
+        "blue": 4412,
+        "atrium": 4414,
+        "skylight": 4416
+      },
+      "materials": {
+        "foundation": "stone",
+        "slab": "stone",
+        "brick": "brick",
+        "roof": "water",
+        "white": "white",
+        "trim": "white",
+        "blue": "water",
+        "atrium": "water",
+        "skylight": "water"
+      },
+      "material_rects": {
+        "roof": [16, 5, 36, 16]
+      },
+      "sources": [
+        {
+          "id": 4412,
+          "file": "sprites/0/4412.png",
+          "sha256": "5eae07fa04b6cd7b9444ff3b240729b73621f33fd230a39be5a14f8f23e1de0f",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4414,
+          "file": "sprites/0/4414.png",
+          "sha256": "f7b574938c35898785d5037bbc39155ad89762a0660d0c08cd27ccdf5057f7ff",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4416,
+          "file": "sprites/0/4416.png",
+          "sha256": "0690a8402eabf006b9a64aef33f6fedc181633731601da5c18625057df3b0364",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4417,
+          "file": "sprites/0/4417.png",
+          "sha256": "6aebd361c4fa7a4660603c27e38997079bf1b4c4384389843b550b3bc4de9028",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4410,
+          "file": "sprites/0/4410.png",
+          "sha256": "ceadfb81921e0905e386098a678aced2f4ab6094ac34699381b70e0e051b4afe",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4406,
+          "file": "sprites/0/4406.png",
+          "sha256": "f04c4e639de55ad38b8322dbd1cb0fbc5ba1a4572828dfdece7c0ce362cd8836",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4411,
+          "file": "sprites/0/4411.png",
+          "sha256": "d805544f9fa9b0db4751955ea86f09be465a21ec0520e5a2e64756044dd90dbb",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4413,
+          "file": "sprites/0/4413.png",
+          "sha256": "e28c665226bb37ab2143077df570d36a536fc6e73c30c5b93d835a9d56121148",
+          "origin": "ogfx1_base.grf"
+        },
+        {
+          "id": 4415,
+          "file": "sprites/0/4415.png",
+          "sha256": "3d16141a5acab019889d688fc7937a2427abf305593df82ad3115c4e8461f049",
+          "origin": "ogfx1_base.grf"
+        }
+      ]
+    }
+}

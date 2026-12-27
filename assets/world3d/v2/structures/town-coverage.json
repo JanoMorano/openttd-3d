@@ -1,0 +1,1722 @@
+{
+  "schema_version": 1,
+  "native_source": "src/table/town_land.h",
+  "native_source_sha256": "993109d2943e0a5a155d3da65ac8fb72125da567233fe846226f3d315c9cf8aa",
+  "native_entries": 110,
+  "north_roots": 94,
+  "draw_rows": 1760,
+  "construction_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "draw_variants": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "families": [
+    "TALL_OFFICE_BLOCK",
+    "OFFICE_BLOCK",
+    "SMALL_BLOCK_OF_FLATS",
+    "CHURCH",
+    "LARGE_OFFICE_BLOCK",
+    "TOWN_HOUSES",
+    "HOTEL",
+    "STATUE",
+    "FOUNTAIN",
+    "PARK",
+    "SHOPS_AND_OFFICES",
+    "MODERN_OFFICE_BUILDING",
+    "WAREHOUSE",
+    "STADIUM",
+    "OLD_HOUSES",
+    "COTTAGES",
+    "HOUSES",
+    "FLATS",
+    "THEATER",
+    "OFFICES",
+    "CINEMA",
+    "SHOPPING_MALL",
+    "IGLOO",
+    "TEPEES",
+    "TEAPOT_HOUSE",
+    "PIGGY_BANK"
+  ],
+  "palettes": [
+    "PAL_NONE",
+    "PALETTE_TO_STRUCT_WHITE",
+    "PALETTE_TO_STRUCT_CONCRETE",
+    "PALETTE_TO_STRUCT_BROWN",
+    "PALETTE_CHURCH_RED",
+    "PALETTE_CHURCH_CREAM",
+    "PALETTE_TO_STRUCT_RED",
+    "PALETTE_TO_STRUCT_BLUE",
+    "PALETTE_TO_RED",
+    "PALETTE_TO_BLUE",
+    "PALETTE_TO_ORANGE",
+    "PALETTE_TO_GREEN",
+    "PALETTE_TO_CREAM",
+    "PALETTE_TO_PINK",
+    "PALETTE_TO_DARK_GREEN",
+    "PALETTE_TO_GREY",
+    "PALETTE_TO_YELLOW",
+    "PALETTE_TO_BROWN",
+    "PALETTE_TO_PALE_GREEN",
+    "PALETTE_TO_MAUVE"
+  ],
+  "entries": [
+    {
+      "id": 0,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 0,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 1,
+      "source_name": "OFFICE_BLOCK_1",
+      "root": 1,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "OFFICE_BLOCK"
+    },
+    {
+      "id": 2,
+      "source_name": "SMALL_BLOCK_OF_FLATS_1",
+      "root": 2,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "SMALL_BLOCK_OF_FLATS"
+    },
+    {
+      "id": 3,
+      "source_name": "CHURCH_1",
+      "root": 3,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "CHURCH"
+    },
+    {
+      "id": 4,
+      "source_name": "LARGE_OFFICE_BLOCK_1",
+      "root": 4,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 7,
+      "family": "LARGE_OFFICE_BLOCK"
+    },
+    {
+      "id": 5,
+      "source_name": "LARGE_OFFICE_BLOCK_1",
+      "root": 5,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "LARGE_OFFICE_BLOCK"
+    },
+    {
+      "id": 6,
+      "source_name": "TOWN_HOUSES_1",
+      "root": 6,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "TOWN_HOUSES"
+    },
+    {
+      "id": 7,
+      "source_name": "HOTEL_1",
+      "root": 7,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        2
+      ],
+      "climates": 1,
+      "family": "HOTEL"
+    },
+    {
+      "id": 8,
+      "source_name": "HOTEL_1",
+      "root": 7,
+      "part": [
+        0,
+        1
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "HOTEL"
+    },
+    {
+      "id": 9,
+      "source_name": "STATUE_1",
+      "root": 9,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 7,
+      "family": "STATUE"
+    },
+    {
+      "id": 10,
+      "source_name": "FOUNTAIN_1",
+      "root": 10,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 7,
+      "family": "FOUNTAIN"
+    },
+    {
+      "id": 11,
+      "source_name": "PARK_1",
+      "root": 11,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "PARK"
+    },
+    {
+      "id": 12,
+      "source_name": "PARK_1",
+      "root": 12,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "PARK"
+    },
+    {
+      "id": 13,
+      "source_name": "OFFICE_BLOCK_2",
+      "root": 13,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "OFFICE_BLOCK"
+    },
+    {
+      "id": 14,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 14,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 15,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 15,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 16,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 16,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 17,
+      "source_name": "MODERN_OFFICE_BUILDING_1",
+      "root": 17,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 7,
+      "family": "MODERN_OFFICE_BUILDING"
+    },
+    {
+      "id": 18,
+      "source_name": "WAREHOUSE_1",
+      "root": 18,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "WAREHOUSE"
+    },
+    {
+      "id": 19,
+      "source_name": "OFFICE_BLOCK_3",
+      "root": 19,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "OFFICE_BLOCK"
+    },
+    {
+      "id": 20,
+      "source_name": "STADIUM_1",
+      "root": 20,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        2,
+        2
+      ],
+      "climates": 1,
+      "family": "STADIUM"
+    },
+    {
+      "id": 21,
+      "source_name": "STADIUM_1",
+      "root": 20,
+      "part": [
+        0,
+        1
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "STADIUM"
+    },
+    {
+      "id": 22,
+      "source_name": "STADIUM_1",
+      "root": 20,
+      "part": [
+        1,
+        0
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "STADIUM"
+    },
+    {
+      "id": 23,
+      "source_name": "STADIUM_1",
+      "root": 20,
+      "part": [
+        1,
+        1
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "STADIUM"
+    },
+    {
+      "id": 24,
+      "source_name": "OLD_HOUSES_1",
+      "root": 24,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "OLD_HOUSES"
+    },
+    {
+      "id": 25,
+      "source_name": "COTTAGES_1",
+      "root": 25,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "COTTAGES"
+    },
+    {
+      "id": 26,
+      "source_name": "HOUSES_1",
+      "root": 26,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "HOUSES"
+    },
+    {
+      "id": 27,
+      "source_name": "FLATS_1",
+      "root": 27,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "FLATS"
+    },
+    {
+      "id": 28,
+      "source_name": "TALL_OFFICE_BLOCK_2",
+      "root": 28,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 29,
+      "source_name": "SHOPS_AND_OFFICES_2",
+      "root": 29,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 30,
+      "source_name": "SHOPS_AND_OFFICES_3",
+      "root": 30,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 5,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 31,
+      "source_name": "THEATER_1",
+      "root": 31,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "THEATER"
+    },
+    {
+      "id": 32,
+      "source_name": "STADIUM_2",
+      "root": 32,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        2,
+        2
+      ],
+      "climates": 7,
+      "family": "STADIUM"
+    },
+    {
+      "id": 33,
+      "source_name": "STADIUM_2",
+      "root": 32,
+      "part": [
+        0,
+        1
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "STADIUM"
+    },
+    {
+      "id": 34,
+      "source_name": "STADIUM_2",
+      "root": 32,
+      "part": [
+        1,
+        0
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "STADIUM"
+    },
+    {
+      "id": 35,
+      "source_name": "STADIUM_2",
+      "root": 32,
+      "part": [
+        1,
+        1
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "STADIUM"
+    },
+    {
+      "id": 36,
+      "source_name": "OFFICES_1",
+      "root": 36,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 7,
+      "family": "OFFICES"
+    },
+    {
+      "id": 37,
+      "source_name": "HOUSES_2",
+      "root": 37,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "HOUSES"
+    },
+    {
+      "id": 38,
+      "source_name": "HOUSES_2",
+      "root": 38,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "HOUSES"
+    },
+    {
+      "id": 39,
+      "source_name": "CINEMA_1",
+      "root": 39,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 1,
+      "family": "CINEMA"
+    },
+    {
+      "id": 40,
+      "source_name": "SHOPPING_MALL_1",
+      "root": 40,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        2,
+        2
+      ],
+      "climates": 1,
+      "family": "SHOPPING_MALL"
+    },
+    {
+      "id": 41,
+      "source_name": "SHOPPING_MALL_1",
+      "root": 40,
+      "part": [
+        0,
+        1
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "SHOPPING_MALL"
+    },
+    {
+      "id": 42,
+      "source_name": "SHOPPING_MALL_1",
+      "root": 40,
+      "part": [
+        1,
+        0
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "SHOPPING_MALL"
+    },
+    {
+      "id": 43,
+      "source_name": "SHOPPING_MALL_1",
+      "root": 40,
+      "part": [
+        1,
+        1
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "SHOPPING_MALL"
+    },
+    {
+      "id": 44,
+      "source_name": "FLATS_1",
+      "root": 44,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "FLATS"
+    },
+    {
+      "id": 45,
+      "source_name": "FLATS_1",
+      "root": 45,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "FLATS"
+    },
+    {
+      "id": 46,
+      "source_name": "HOUSES_2",
+      "root": 46,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "HOUSES"
+    },
+    {
+      "id": 47,
+      "source_name": "HOUSES_2",
+      "root": 47,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "HOUSES"
+    },
+    {
+      "id": 48,
+      "source_name": "HOUSES_2",
+      "root": 48,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "HOUSES"
+    },
+    {
+      "id": 49,
+      "source_name": "HOUSES_2",
+      "root": 49,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "HOUSES"
+    },
+    {
+      "id": 50,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 50,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 6,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 51,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 51,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 52,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 52,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 53,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 53,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 54,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 54,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 6,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 55,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 55,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 56,
+      "source_name": "HOUSES_2",
+      "root": 56,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "HOUSES"
+    },
+    {
+      "id": 57,
+      "source_name": "HOUSES_2",
+      "root": 57,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "HOUSES"
+    },
+    {
+      "id": 58,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 58,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 59,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 59,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 60,
+      "source_name": "CHURCH_1",
+      "root": 60,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "CHURCH"
+    },
+    {
+      "id": 61,
+      "source_name": "CHURCH_1",
+      "root": 61,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "CHURCH"
+    },
+    {
+      "id": 62,
+      "source_name": "HOUSES_2",
+      "root": 62,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "HOUSES"
+    },
+    {
+      "id": 63,
+      "source_name": "HOUSES_2",
+      "root": 63,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "HOUSES"
+    },
+    {
+      "id": 64,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 64,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 65,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 65,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 66,
+      "source_name": "HOTEL_1",
+      "root": 66,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        2
+      ],
+      "climates": 2,
+      "family": "HOTEL"
+    },
+    {
+      "id": 67,
+      "source_name": "HOTEL_1",
+      "root": 66,
+      "part": [
+        0,
+        1
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "HOTEL"
+    },
+    {
+      "id": 68,
+      "source_name": "HOTEL_1",
+      "root": 68,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        2
+      ],
+      "climates": 2,
+      "family": "HOTEL"
+    },
+    {
+      "id": 69,
+      "source_name": "HOTEL_1",
+      "root": 68,
+      "part": [
+        0,
+        1
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "HOTEL"
+    },
+    {
+      "id": 70,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 70,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 6,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 71,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 71,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 72,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 72,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 73,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 73,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 2,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 74,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 74,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        2,
+        1
+      ],
+      "climates": 2,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 75,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 74,
+      "part": [
+        1,
+        0
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 76,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 76,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        2,
+        1
+      ],
+      "climates": 2,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 77,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 76,
+      "part": [
+        1,
+        0
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 78,
+      "source_name": "HOUSES_2",
+      "root": 78,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "HOUSES"
+    },
+    {
+      "id": 79,
+      "source_name": "HOUSES_2",
+      "root": 79,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "HOUSES"
+    },
+    {
+      "id": 80,
+      "source_name": "HOUSES_2",
+      "root": 80,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "HOUSES"
+    },
+    {
+      "id": 81,
+      "source_name": "HOUSES_2",
+      "root": 81,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "HOUSES"
+    },
+    {
+      "id": 82,
+      "source_name": "FLATS_1",
+      "root": 82,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "FLATS"
+    },
+    {
+      "id": 83,
+      "source_name": "CHURCH_1",
+      "root": 83,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "CHURCH"
+    },
+    {
+      "id": 84,
+      "source_name": "HOUSES_2",
+      "root": 84,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "HOUSES"
+    },
+    {
+      "id": 85,
+      "source_name": "FLATS_1",
+      "root": 85,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "FLATS"
+    },
+    {
+      "id": 86,
+      "source_name": "FLATS_1",
+      "root": 86,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "FLATS"
+    },
+    {
+      "id": 87,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 87,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        2,
+        1
+      ],
+      "climates": 4,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 88,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 87,
+      "part": [
+        1,
+        0
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 4,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 89,
+      "source_name": "FLATS_1",
+      "root": 89,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "FLATS"
+    },
+    {
+      "id": 90,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 90,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 4,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 91,
+      "source_name": "CHURCH_1",
+      "root": 91,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "CHURCH"
+    },
+    {
+      "id": 92,
+      "source_name": "HOUSES_2",
+      "root": 92,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "HOUSES"
+    },
+    {
+      "id": 93,
+      "source_name": "HOUSES_2",
+      "root": 93,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "HOUSES"
+    },
+    {
+      "id": 94,
+      "source_name": "HOUSES_2",
+      "root": 94,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "HOUSES"
+    },
+    {
+      "id": 95,
+      "source_name": "HOUSES_2",
+      "root": 95,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "HOUSES"
+    },
+    {
+      "id": 96,
+      "source_name": "HOUSES_2",
+      "root": 96,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "HOUSES"
+    },
+    {
+      "id": 97,
+      "source_name": "HOUSES_2",
+      "root": 97,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "HOUSES"
+    },
+    {
+      "id": 98,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 98,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 99,
+      "source_name": "HOUSES_2",
+      "root": 99,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        2
+      ],
+      "climates": 8,
+      "family": "HOUSES"
+    },
+    {
+      "id": 100,
+      "source_name": "HOUSES_2",
+      "root": 99,
+      "part": [
+        0,
+        1
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "climates": 0,
+      "family": "HOUSES"
+    },
+    {
+      "id": 101,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 101,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 102,
+      "source_name": "IGLOO_1",
+      "root": 102,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "IGLOO"
+    },
+    {
+      "id": 103,
+      "source_name": "TEPEES_1",
+      "root": 103,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "TEPEES"
+    },
+    {
+      "id": 104,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 104,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 105,
+      "source_name": "SHOPS_AND_OFFICES_1",
+      "root": 105,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "SHOPS_AND_OFFICES"
+    },
+    {
+      "id": 106,
+      "source_name": "TALL_OFFICE_BLOCK_1",
+      "root": 106,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "TALL_OFFICE_BLOCK"
+    },
+    {
+      "id": 107,
+      "source_name": "STATUE_1",
+      "root": 107,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "STATUE"
+    },
+    {
+      "id": 108,
+      "source_name": "TEAPOT_HOUSE_1",
+      "root": 108,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "TEAPOT_HOUSE"
+    },
+    {
+      "id": 109,
+      "source_name": "PIGGY_BANK_1",
+      "root": 109,
+      "part": [
+        0,
+        0
+      ],
+      "size": [
+        1,
+        1
+      ],
+      "climates": 8,
+      "family": "PIGGY_BANK"
+    }
+  ]
+}

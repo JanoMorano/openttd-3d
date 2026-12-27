@@ -1,0 +1,9 @@
+{"parts":[
+ {"name":"low-front","type":"lean","side":"x1","lo":[3.4,0,7],"hi":[4.4,4,7.5],"ridge":5.4,"rear":[8,4]},
+ {"name":"low-front","type":"lean","side":"x1","lo":[4.4,0,7],"hi":[13,5.4,7.5],"ridge":6,"rear":[8,4]},
+ {"name":"low-front","type":"lean","side":"x1","lo":[13,0,7],"hi":[14.8,6,7.5],"ridge":7,"rear":[8,4]},
+ {"name":"low-front","type":"box","lo":[14.3,0,4.9],"hi":[14.8,7,7],"rear":[36,2]},
+ {"name":"low-corner","type":"lean","side":"x1","lo":[11.4,0,-0.6],"hi":[13,4,-0.1],"ridge":7.4,"rear":[36,2],"fill":[36,2]},
+ {"name":"low-corner","type":"box","lo":[13,0,-0.6],"hi":[14.8,7.4,-0.1],"rear":[36,2],"fill":[36,2]},
+ {"name":"low-corner","type":"box","lo":[14.3,0,-0.1],"hi":[14.8,7.4,1.2],"rear":[36,2],"fill":[36,2]}
+]}

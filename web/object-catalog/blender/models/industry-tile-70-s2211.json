@@ -1,0 +1,7 @@
+{"parts":[
+ {"name":"yard","type":"box","lo":[0,0,0],"hi":[16,0.3,16],"lock":true,"rear":[39,21],"fill":[39,21]},
+ {"name":"shed-back","type":"box","lo":[-0.4,0,4.5],"hi":[0.09999999999999998,10.3,12.4],"free":true,"rear":[23,9],"fill":[10,6]},
+ {"name":"shed-front","type":"box","lo":[2,0,4.5],"hi":[2.5,7.5,12.4],"free":true,"rear":[10,6]},
+ {"name":"shed-end","type":"lean","lo":[0.09999999999999998,0,11.9],"hi":[2,7.9,12.4],"side":"x0","ridge":9.8,"free":true,"rear":[19,3]},
+ {"name":"shed-north","type":"lean","lo":[0.09999999999999998,0,4.5],"hi":[2,7.9,5],"side":"x0","ridge":9.8,"free":true,"rear":[23,9],"fill":[19,3]}
+]}

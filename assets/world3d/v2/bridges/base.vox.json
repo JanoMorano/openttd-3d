@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "kind": "voxel-base-bridges",
+  "tile_size": 1,
+  "height_step": 0.25,
+  "voxel_size": 0.03125,
+  "forms": [0,1,2,3,3,3,4,4,4,5,6,6,6],
+  "colours": [
+    [[124,83,45,255],[88,59,34,255],[173,139,85,255]],
+    [[170,164,145,255],[119,116,106,255],[211,205,183,255]],
+    [[123,131,139,255],[66,74,83,255],[187,193,199,255]],
+    [[179,176,153,255],[112,114,102,255],[217,213,190,255]],
+    [[128,138,143,255],[64,73,80,255],[193,199,201,255]],
+    [[215,171,52,255],[130,95,26,255],[246,214,101,255]],
+    [[130,143,151,255],[65,79,88,255],[197,208,211,255]],
+    [[141,102,67,255],[83,58,37,255],[190,146,99,255]],
+    [[176,66,45,255],[103,37,30,255],[222,124,92,255]],
+    [[135,144,150,255],[69,79,86,255],[193,201,205,255]],
+    [[153,165,174,255],[67,82,94,255],[197,222,230,255]],
+    [[219,184,69,255],[125,99,34,255],[233,224,170,255]],
+    [[182,203,215,255],[82,114,131,255],[222,239,245,255]]
+  ],
+  "provenance": {
+    "license": "GPL-2.0-only",
+    "native_authority": "src/table/bridge_land.h:_orig_bridge",
+    "repository": "https://github.com/OpenTTD/OpenGFX",
+    "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+    "copyright": "Copyright (C) 2007-2016 by the OpenGFX team",
+    "credits": "Bridges: Purno, Thgergo, Zephyris, Zimmlock; full credits in m1/reference/OpenGFX-authoroverview.csv.",
+    "references": [
+      {"path":"sprites/base/base-2437-bridges.pnml","sha256":"33403a505cfb1a24da1b88ee5a17d09672f836e4f9d288a7ceb5c6101d87624d"},
+      {"path":"sprites/png/infrastructure/infra08.png","sha256":"50e76d01498a0e8273dcd814a3b78e3ee16d24c5faf042281bdd560277e32cff"}
+    ],
+    "license_path": "assets/world3d/v2/m1/reference/OpenGFX-LICENSE.txt",
+    "authoring": "OpenTTD-3D with Codex: original solid structures interpreting the pinned OpenGFX wood, concrete, steel, suspension, cantilever and tubular families. No runtime sprite, billboard or exact palette-index claim.",
+    "newgrf": null
+  }
+}

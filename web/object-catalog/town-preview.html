@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Domy ve hře · low-poly · OpenTTD-3D</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.proto{max-width:1600px;margin:0 auto;padding:24px 20px 60px}
+.proto .lead{max-width:74ch;color:#44433f}
+#rows{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.cell{margin:0;background:#eceae6;border:1px solid #d8d5cf;border-radius:10px;overflow:hidden}
+.cell h2{font-size:.88rem;margin:0;padding:8px 11px;border-bottom:1px solid #d8d5cf;background:#f4f2ee}
+.cell canvas{display:block;width:100%;height:auto}
+.cell figcaption{padding:7px 11px;font-size:.78rem;color:#4a4842;border-top:1px solid #d8d5cf;background:#f4f2ee}
+.note{background:#fbf6e7;border:1px solid #e6dcbc;border-radius:8px;padding:10px 14px;max-width:80ch;font-size:.88rem}
+.bar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:16px;font-size:.86rem}
+@media(max-width:1200px){#rows{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:860px){#rows{grid-template-columns:1fr 1fr}}
+</style>
+<header><a href="/models.html" class="brand">OpenTTD<span> / 3D</span></a><span class="mode">Domy ve hře</span></header>
+<main class="proto">
+<p class="eyebrow">SKUTEČNÁ HERNÍ GEOMETRIE · K POSOUZENÍ</p>
+<h1>Domy ve hře</h1>
+<p class="lead">Tyto tvary nekreslí tato stránka. Vypsal je skrytý test přímo z <code>BuildVoxelTowns</code>,
+tedy z téhož kódu, který staví domy ve hře. Barvy jsou paleta z <code>towns.vox.json</code>,
+vybraná pro každý dům podle pixelů jeho vlastního sprajtu OpenGFX.</p>
+<p class="note">Podnož, pravidelný rastr oken jako ploché tabulky, korunní římsa, sedlová střecha
+s přesahem a komín u rodinných domů; kancelářské rodiny mají plochou střechu s nástavbou.
+Hřeben ani komín nepřeroste nativní výšku domu.</p>
+<div class="bar"><label>Rodina <select id="family"><option value="all">Všechny</option></select></label>
+<span id="status" role="status">Načítám geometrii…</span></div>
+<div id="rows"></div>
+</main>
+<script type="module" src="town-preview.js"></script>
+</html>

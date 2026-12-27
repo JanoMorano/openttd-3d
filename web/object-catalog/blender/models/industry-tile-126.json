@@ -1,0 +1,11 @@
+{"parts":[
+ {"name":"yard","type":"box","lo":[0,0,0],"hi":[16,0.3,16],"fill":[4,41]},
+ {"name":"hall-wall","type":"lean","lo":[0,0,0.75],"hi":[6.25,11.35,17.75],"ridge":17.6,"side":"x1","rear":[52,37],"free":true},
+ {"name":"hall-wall","type":"lean","lo":[6.25,0,0.75],"hi":[13.4,10.450000000000001,17.75],"ridge":17.6,"side":"x0","rear":[52,37],"free":true},
+ {"name":"hall-roof-left","type":"lean","lo":[0,11.75,0.8],"hi":[6.25,11.75,17.7],"ridge":18,"side":"x1","rear":[31,16],"fill":[31,16],"free":true},
+ {"name":"hall-roof","type":"lean","lo":[6.25,10,0.8],"hi":[14.25,10,17.7],"ridge":18,"side":"x0","rear":[41,27],"fill":[41,27],"free":true},
+ {"name":"gable-low","type":"box","lo":[5.8,0.3,17.75],"hi":[13.4,3.6,17.8],"rear":[14,42],"fill":[14,42],"free":true},
+ {"name":"gate","type":"box","lo":[0,0.3,17.75],"hi":[5.8,7.5,17.8],"rear":[4,40],"free":true},
+ {"name":"fence","type":"box","lo":[14.8,0,1.4],"hi":[15.6,5,16]},
+ {"name":"fence","type":"box","lo":[14.7,0,0.4],"hi":[15.7,6.3,1.4]}
+]}

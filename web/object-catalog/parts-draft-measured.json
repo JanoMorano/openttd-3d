@@ -1,0 +1,274 @@
+{
+  "schema": "lowpoly-house-sprite-reading-1",
+  "note": "Measured from the pinned OpenGFX 8.0 export. Proportion, rhythm and roof kind only; the volume comes from the native draw box, never from here.",
+  "source": {
+    "package": "OpenGFX 8.0",
+    "export": "models/v2/OBJECT-CATALOG-20261101/all-export-10"
+  },
+  "roots": [
+    {
+      "root": 2,
+      "sprite": 1432,
+      "file": "sprites/3/1432.png",
+      "sprite_size": [
+        35,
+        37
+      ],
+      "native_height": 17,
+      "box_width": 48,
+      "width_fraction": 0.729,
+      "top": 0,
+      "bottom": 36,
+      "wall_top": 9,
+      "wall_bottom": 31,
+      "roof_px": 9,
+      "wall_px": 22,
+      "height_px": 36,
+      "eaves": 0.71,
+      "roof_kind": "flat",
+      "floors": 1
+    },
+    {
+      "root": 7,
+      "sprite": 1450,
+      "file": "sprites/3/1450.png",
+      "sprite_size": [
+        58,
+        74
+      ],
+      "native_height": 45,
+      "box_width": 64,
+      "width_fraction": 0.906,
+      "top": 0,
+      "bottom": 73,
+      "wall_top": 13,
+      "wall_bottom": 56,
+      "roof_px": 13,
+      "wall_px": 43,
+      "height_px": 73,
+      "eaves": 0.768,
+      "roof_kind": "flat",
+      "floors": 4
+    },
+    {
+      "root": 13,
+      "sprite": 1460,
+      "file": "sprites/3/1460.png",
+      "sprite_size": [
+        52,
+        61
+      ],
+      "native_height": 42,
+      "box_width": 64,
+      "width_fraction": 0.813,
+      "top": 0,
+      "bottom": 60,
+      "wall_top": 12,
+      "wall_bottom": 48,
+      "roof_px": 12,
+      "wall_px": 36,
+      "height_px": 60,
+      "eaves": 0.75,
+      "roof_kind": "flat",
+      "floors": 4
+    },
+    {
+      "root": 14,
+      "sprite": 1463,
+      "file": "sprites/3/1463.png",
+      "sprite_size": [
+        64,
+        68
+      ],
+      "native_height": 53,
+      "box_width": 50,
+      "width_fraction": 1,
+      "top": 0,
+      "bottom": 67,
+      "wall_top": 15,
+      "wall_bottom": 52,
+      "roof_px": 15,
+      "wall_px": 37,
+      "height_px": 67,
+      "eaves": 0.712,
+      "roof_kind": "flat",
+      "floors": 4
+    },
+    {
+      "root": 17,
+      "sprite": 1472,
+      "file": "sprites/3/1472.png",
+      "sprite_size": [
+        54,
+        115
+      ],
+      "native_height": 110,
+      "box_width": 58,
+      "width_fraction": 0.931,
+      "top": 0,
+      "bottom": 114,
+      "wall_top": 2,
+      "wall_bottom": 27,
+      "roof_px": 2,
+      "wall_px": 25,
+      "height_px": 114,
+      "eaves": 0.926,
+      "roof_kind": "flat",
+      "floors": 8
+    },
+    {
+      "root": 18,
+      "sprite": 1475,
+      "file": "sprites/3/1475.png",
+      "sprite_size": [
+        48,
+        44
+      ],
+      "native_height": 31,
+      "box_width": 54,
+      "width_fraction": 0.889,
+      "top": 0,
+      "bottom": 43,
+      "wall_top": 13,
+      "wall_bottom": 33,
+      "roof_px": 13,
+      "wall_px": 20,
+      "height_px": 43,
+      "eaves": 0.606,
+      "roof_kind": "flat",
+      "floors": 2
+    },
+    {
+      "root": 24,
+      "sprite": 1492,
+      "file": "sprites/3/1492.png",
+      "sprite_size": [
+        30,
+        28
+      ],
+      "native_height": 22,
+      "box_width": 64,
+      "width_fraction": 0.469,
+      "top": 0,
+      "bottom": 27,
+      "wall_top": 7,
+      "wall_bottom": 18,
+      "roof_px": 7,
+      "wall_px": 11,
+      "height_px": 27,
+      "eaves": 0.611,
+      "roof_kind": "flat",
+      "floors": 1
+    },
+    {
+      "root": 25,
+      "sprite": 1496,
+      "file": "sprites/3/1496.png",
+      "sprite_size": [
+        26,
+        29
+      ],
+      "native_height": 22,
+      "box_width": 64,
+      "width_fraction": 0.406,
+      "top": 0,
+      "bottom": 28,
+      "wall_top": 13,
+      "wall_bottom": 24,
+      "roof_px": 13,
+      "wall_px": 11,
+      "height_px": 28,
+      "eaves": 0.458,
+      "roof_kind": "pitched",
+      "floors": 1
+    },
+    {
+      "root": 28,
+      "sprite": 1535,
+      "file": "sprites/3/1535.png",
+      "sprite_size": [
+        53,
+        102
+      ],
+      "native_height": 85,
+      "box_width": 64,
+      "width_fraction": 0.828,
+      "top": 0,
+      "bottom": 101,
+      "wall_top": 14,
+      "wall_bottom": 76,
+      "roof_px": 14,
+      "wall_px": 62,
+      "height_px": 101,
+      "eaves": 0.816,
+      "roof_kind": "flat",
+      "floors": 8
+    },
+    {
+      "root": 37,
+      "sprite": 1567,
+      "file": "sprites/3/1567.png",
+      "sprite_size": [
+        36,
+        28
+      ],
+      "native_height": 25,
+      "box_width": 64,
+      "width_fraction": 0.563,
+      "top": 0,
+      "bottom": 27,
+      "wall_top": 12,
+      "wall_bottom": 23,
+      "roof_px": 12,
+      "wall_px": 11,
+      "height_px": 27,
+      "eaves": 0.478,
+      "roof_kind": "pitched",
+      "floors": 1
+    },
+    {
+      "root": 44,
+      "sprite": 4422,
+      "file": "sprites/3/4422.png",
+      "sprite_size": [
+        38,
+        24
+      ],
+      "native_height": 40,
+      "box_width": 64,
+      "width_fraction": 0.594,
+      "top": 0,
+      "bottom": 23,
+      "wall_top": 10,
+      "wall_bottom": 16,
+      "roof_px": 10,
+      "wall_px": 6,
+      "height_px": 23,
+      "eaves": 0.375,
+      "roof_kind": "pitched",
+      "floors": 2
+    },
+    {
+      "root": 60,
+      "sprite": 4465,
+      "file": "sprites/3/4465.png",
+      "sprite_size": [
+        53,
+        49
+      ],
+      "native_height": 40,
+      "box_width": 64,
+      "width_fraction": 0.828,
+      "top": 0,
+      "bottom": 48,
+      "wall_top": 18,
+      "wall_bottom": 33,
+      "roof_px": 18,
+      "wall_px": 15,
+      "height_px": 48,
+      "eaves": 0.455,
+      "roof_kind": "pitched",
+      "floors": 2
+    }
+  ]
+}

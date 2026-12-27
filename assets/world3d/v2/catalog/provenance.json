@@ -1,0 +1,17 @@
+{
+ "schema_version": 2,
+ "asset": "catalog.pack",
+ "sha256": "e5fe1a1906dff14a6ee1f0b45978eeb59b223261bf2c32023bbc4ace0ceffb6d",
+ "compiler": "tools/world3d/compile-catalog-pack.mjs",
+ "models": "Every model of the object catalog: houses, industries, stations, depots, airports, ports, objects, trees, rails, roads, tramways, crossings, signals, bridges, tunnels, all 256 vehicles, effects, disasters, ground, fields, fences and water. Three catalog entries are empty by design: road-0-0, road-1-0 and the reserved seventh fence.",
+ "origin": "Geometry and pictures come from the object catalog, in the variant the project owner chose for each model. sources.json lists every mesh and picture file with its SHA-256; it stays in the repository and is not part of the application.",
+ "textures": "Pixels of the native OpenGFX sprites, reduced from the enlarged catalog textures to one palette index per source pixel. The compiler compares points of every triangle with the catalog. Pictures of building stages stored in true colour use the nearest colour of the game palette.",
+ "opengfx": {
+  "version": "8.0",
+  "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+  "archive_sha256": "8dec4a30629464edc81c974f19d00c3c5b1943877d732414758c904634f76f46",
+  "license": "GPL-2.0"
+ },
+ "license": "GPL-2.0-only, same as repository",
+ "sources_sha256": "3e293c6102410af4bead61b4b85cf7a5c3e8ac64744487e35ebc9392a22498a6"
+}

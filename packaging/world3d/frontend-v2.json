@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "frontend": "voxel-native-v2",
+  "pack_id": "m1",
+  "renderer_profile": "release"
+}

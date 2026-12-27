@@ -1,0 +1,8 @@
+{"parts":[
+ {"id":"hall","name":"hall-wall","type":"gable","axis":"z","lo":[0.5,0,1.2],"hi":[9.9,14,12.1],"ridge":18.4,"rear":[22,28],"fill":[22,28]},
+ {"id":"roof","name":"hall-roof","type":"gable","axis":"z","lo":[0.4,13.6,1.25],"hi":[10.1,13.6,12.05],"ridge":19},
+ {"id":"gap","name":"hall-wall-low","type":"box","lo":[9.9,0,1.2],"hi":[9.95,8.4,2.4],"rear":[22,28]},
+ {"id":"gap2","name":"hall-wall-low","type":"box","lo":[9.9,0,2.4],"hi":[9.95,11.3,3.5],"rear":[22,28]},
+ {"id":"shed","name":"shed-wall","type":"lean","side":"x0","lo":[9.95,0,3.5],"hi":[15.35,10.6,12.1],"ridge":13.9,"rear":[22,28]},
+ {"id":"shedroof","name":"shed-roof","type":"lean","side":"x0","lo":[9.95,10.8,3.45],"hi":[15.5,10.8,12.05],"ridge":14.6}
+]}

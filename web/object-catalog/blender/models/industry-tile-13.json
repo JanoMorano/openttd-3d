@@ -1,0 +1,8 @@
+{"parts":[
+ {"id":"nave","name":"wall","type":"gable","axis":"x","lo":[1,0,5.25],"hi":[14.8,18.7,10.4],"ridge":21,"rear":[13,27]},
+ {"id":"aisle","name":"wall","type":"lean","side":"z0","lo":[1,0,10.4],"hi":[14.8,12.1,13.9],"ridge":16,"rear":[13,27]},
+ {"id":"aisle2","name":"wall","type":"lean","side":"z1","lo":[1,0,1.25],"hi":[14.8,11.5,5.25],"ridge":15.2,"rear":[13,27]},
+ {"id":"roof","name":"roof","type":"gable","axis":"x","lo":[1.05,18.5,5.05],"hi":[14.75,18.5,10.6],"ridge":21.6},
+ {"id":"aroof","name":"roof","type":"lean","side":"z0","lo":[1.05,12.2,10.4],"hi":[14.75,12.2,14],"ridge":16.5},
+ {"id":"aroof2","name":"roof","type":"lean","side":"z1","lo":[1.05,11.8,1.15],"hi":[14.75,11.8,5.25],"ridge":16.1}
+]}

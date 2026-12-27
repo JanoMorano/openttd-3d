@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "fixtures": [
+    {
+      "id": "old-classic-v308",
+      "path": "savegames/old-classic-v308.sav",
+      "source": "regression/regression/test.sav",
+      "savegame_version": 308,
+      "expected_presentation": "classic",
+      "expected_behavior": "WorldPresentation field is absent and defaults to Classic"
+    },
+    {
+      "id": "current-classic",
+      "path": "savegames/current-classic.sav",
+      "source": "deterministic generator, seed 10164",
+      "savegame_version": 367,
+      "expected_presentation": "classic",
+      "expected_behavior": "Current-format value 0 loads as Classic"
+    },
+    {
+      "id": "current-voxel",
+      "path": "savegames/current-voxel.sav",
+      "source": "deterministic generator, seed 10164",
+      "savegame_version": 367,
+      "expected_presentation": "voxel",
+      "expected_behavior": "Current-format value 1 loads as Voxel and uses Temperate simulation climate"
+    },
+    {
+      "id": "corrupt-presentation",
+      "path": "savegames/corrupt-presentation.sav",
+      "source": "current Classic fixture with detected presentation byte changed to 255",
+      "savegame_version": 367,
+      "encoded_presentation": 255,
+      "expected_presentation": "classic",
+      "expected_behavior": "Invalid dropdown value resets to the setting default without loader failure"
+    }
+  ]
+}
+

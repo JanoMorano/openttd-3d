@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "edges": [
+    "NW:z-",
+    "SW:x+",
+    "SE:z+",
+    "NE:x-"
+  ],
+  "families": [
+    {
+      "native_type": 0,
+      "label": "ROAD",
+      "appearance": "raised-asphalt-curbs",
+      "topology": [
+        {
+          "bits": 0,
+          "kind": "empty"
+        },
+        {
+          "bits": 1,
+          "kind": "end"
+        },
+        {
+          "bits": 2,
+          "kind": "end"
+        },
+        {
+          "bits": 3,
+          "kind": "corner"
+        },
+        {
+          "bits": 4,
+          "kind": "end"
+        },
+        {
+          "bits": 5,
+          "kind": "straight"
+        },
+        {
+          "bits": 6,
+          "kind": "corner"
+        },
+        {
+          "bits": 7,
+          "kind": "junction"
+        },
+        {
+          "bits": 8,
+          "kind": "end"
+        },
+        {
+          "bits": 9,
+          "kind": "corner"
+        },
+        {
+          "bits": 10,
+          "kind": "straight"
+        },
+        {
+          "bits": 11,
+          "kind": "junction"
+        },
+        {
+          "bits": 12,
+          "kind": "corner"
+        },
+        {
+          "bits": 13,
+          "kind": "junction"
+        },
+        {
+          "bits": 14,
+          "kind": "junction"
+        },
+        {
+          "bits": 15,
+          "kind": "cross"
+        }
+      ]
+    },
+    {
+      "native_type": 1,
+      "label": "ELRL",
+      "appearance": "volumetric-rails-catenary",
+      "topology": [
+        {
+          "bits": 0,
+          "kind": "empty"
+        },
+        {
+          "bits": 1,
+          "kind": "end"
+        },
+        {
+          "bits": 2,
+          "kind": "end"
+        },
+        {
+          "bits": 3,
+          "kind": "corner"
+        },
+        {
+          "bits": 4,
+          "kind": "end"
+        },
+        {
+          "bits": 5,
+          "kind": "straight"
+        },
+        {
+          "bits": 6,
+          "kind": "corner"
+        },
+        {
+          "bits": 7,
+          "kind": "junction"
+        },
+        {
+          "bits": 8,
+          "kind": "end"
+        },
+        {
+          "bits": 9,
+          "kind": "corner"
+        },
+        {
+          "bits": 10,
+          "kind": "straight"
+        },
+        {
+          "bits": 11,
+          "kind": "junction"
+        },
+        {
+          "bits": 12,
+          "kind": "corner"
+        },
+        {
+          "bits": 13,
+          "kind": "junction"
+        },
+        {
+          "bits": 14,
+          "kind": "junction"
+        },
+        {
+          "bits": 15,
+          "kind": "cross"
+        }
+      ]
+    }
+  ],
+  "native_states": [
+    "normal",
+    "roadworks",
+    "one-way",
+    "crossing-open",
+    "crossing-barred",
+    "foundation",
+    "depot-footprint"
+  ],
+  "unknown_base_keys": 0,
+  "external_types": "volumetric-proxy-with-native-topology",
+  "scope": "Road surfaces on native road tiles; depots retain structure identity (production building art W43). Bridge/tunnel spans W42."
+}

@@ -1,0 +1,11 @@
+{"parts":[
+ {"name":"found-back","type":"box","lo":[2.5,0,1.7],"hi":[3,5,4.5]},
+ {"name":"found-back","type":"lean","side":"z0","lo":[2.5,0,4.5],"hi":[3,3.6,8.5],"ridge":5},
+ {"name":"found-right","type":"lean","side":"z0","lo":[10.6,0,1.6],"hi":[11.1,4,7],"ridge":5},
+ {"name":"found-right","type":"lean","side":"z1","lo":[10.6,0,7],"hi":[11.1,4,15.5],"ridge":4.4},
+ {"name":"found-left","type":"lean","side":"x1","lo":[4.5,0,15],"hi":[5.6,4,15.5],"ridge":5,"rear":[0,17],"fill":[0,17]},
+ {"name":"found-left","type":"box","lo":[5.6,0,15],"hi":[6.6,5,15.5],"rear":[0,17],"fill":[0,17]},
+ {"name":"found-left","type":"lean","side":"x0","lo":[6.6,0,15],"hi":[7.6,2.2,15.5],"ridge":5,"rear":[0,17],"fill":[0,17]},
+ {"name":"found-left","type":"box","lo":[7.6,0,15],"hi":[9.2,2.4,15.5],"rear":[0,17],"fill":[0,17]},
+ {"name":"found-left","type":"box","lo":[9.2,0,15],"hi":[10.6,4.4,15.5],"rear":[0,17],"fill":[0,17]}
+]}

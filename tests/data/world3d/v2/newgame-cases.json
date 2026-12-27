@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "profile": "FullGame",
+  "sequence": ["original settings live", "SwitchToMode NewGame", "GWM_NEWGAME", "MakeNewGameDone"],
+  "side": 256,
+  "cases": [
+    {"climate": 0, "seed": 1},
+    {"climate": 0, "seed": 202512},
+    {"climate": 1, "seed": 1},
+    {"climate": 1, "seed": 202512},
+    {"climate": 2, "seed": 1},
+    {"climate": 2, "seed": 202512},
+    {"climate": 3, "seed": 1},
+    {"climate": 3, "seed": 202512}
+  ]
+}

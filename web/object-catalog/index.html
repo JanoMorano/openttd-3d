@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenTTD — katalog objektů</title>
+<link rel="stylesheet" href="style.css">
+<header><a href="/" class="brand">OpenTTD<span> / 3D</span></a><span class="mode" id="choice-totals" role="status">Katalog pro vizuální porovnání</span></header>
+<div class="layout">
+  <aside><p class="eyebrow">KATEGORIE</p><p id="category-counts-legend">Nový / Blender / zbývá (s poznámkou)</p><nav aria-label="Kategorie objektů" aria-describedby="category-counts-legend"></nav><p class="aside-note">Další objekt následuje až po tvé kontrole aktuálního návrhu.</p></aside>
+  <main>
+    <div class="intro"><p class="eyebrow">PŘEHLED VŠECH EXPORTOVANÝCH OBJEKTŮ</p><h1>Katalog objektů</h1><p>Nejdříve celý export. Jednotlivé modely budeme dopracovávat podle tvých připomínek.</p><p class="intro-links"><a href="/models.html">Modely ve hře &rarr;</a> <span>Skutečná geometrie, kterou hra staví dnes: domy, stromy, průmysl, stanice, mosty, objekty. Tento katalog už podle ADR-014 není zdrojem herních domů.</span></p><p class="intro-links"><a href="/recipes.html">Autorované recepty &rarr;</a> <span>Budovy z primitiv, změřené proti originálu: IoU siluety, čtyři yawy a podíl odvozené plochy.</span></p><p id="catalog-summary"></p></div>
+    <div class="filters"><label>Hledat <input id="search" type="search" placeholder="Název nebo ID objektu"></label><label>Stav <select id="coverage"><option value="all">Všechny</option><option value="geometry">Geometrie</option><option value="proxy">Diagnostická náhrada</option><option value="absent">3D model chybí</option><option value="unexported">Export náhledu chybí</option></select></label><label>Schválení <select id="approval-filter" disabled><option value="all">Všechny</option><option value="approved">Schválené</option><option value="pending">Ke kontrole</option></select></label><label>Blender <select id="blender-filter" disabled><option value="all">Všechny</option><option value="any">S verzí z Blenderu</option><option value="better">Blender vychází lépe</option></select></label><label>Tvůj výběr <select id="choice-filter" disabled><option value="all">Všechny</option><option value="open" selected>Zatím nerozhodnuto</option><option value="new">Vybrán nebo schválen nový model</option><option value="blender">Vybrán Blender model</option><option value="note">S poznámkou</option></select></label><span id="counts" aria-live="polite"></span></div>
+    <div id="status" role="status">Načítám katalog…</div>
+    <article hidden id="object">
+      <div class="object-title"><div><p class="eyebrow">HOUSE · ID 0 · TEMPERATE</p><h2>Vysoký kancelářský blok 1</h2></div><span class="badge">Čeká na tvoji kontrolu</span></div>
+      <p class="scope">Současný model hry, dokončená stavba. Náhled geometrie s barvami; zdrojové OpenGFX textury na tomto modelu zatím nejsou namapované.</p>
+      <div class="comparison">
+        <section class="original"><h3>Originál <span>OpenGFX 8.0</span></h3><p>Všechny 4 unikátní zdrojové sprites této budovy. Zahrnují stavbu i dokončené varianty, nejde o čtyři úhly kamery.</p><div id="sprites" class="sprites"></div></section>
+        <section class="model"><div class="model-heading"><h3>Současné 3D <span>4 pohledy</span></h3><label>Varianta <select id="variant"><option value="0">0 · sprite 1423</option><option value="1">1 · sprite 1425</option><option value="2">2 · sprite 1425</option><option value="3">3 · sprite 1425</option></select></label></div><div id="views" class="views"></div><p class="caption">Produkční MeshDescriptor · vlastní webové osvětlení · nejde o screenshot herní aplikace. Kliknutím zvětšíš.</p></section>
+      </div>
+      <details><summary>Podklady a rozsah ověření</summary><p id="provenance"></p><p>Originální sprites jsou dekódované nativním loaderem v nulovém video režimu. Současný Town presenter vytváří geometrii ze známého stavu ID 0; simulace ani herní modely se při exportu neupravují. Výsledek zatím není vizuálně schválen.</p><p>Zdroj: towns.vox.json / town-coverage.json. Licence OpenGFX a projektu: GPL v2. Další kategorie jsou připravené v navigaci, jejich obsah ještě nebyl vyexportován.</p></details>
+    </article>
+    <div id="rows"></div><div class="pager"><button id="previous">← Předchozí</button><span id="page"></span><button id="next">Další →</button></div>
+  </main>
+</div>
+<dialog><button class="close" aria-label="Zavřít zvětšený náhled">Zavřít ×</button><div id="enlarged"></div></dialog>
+<script type="module" src="catalog.js"></script>
+</html>

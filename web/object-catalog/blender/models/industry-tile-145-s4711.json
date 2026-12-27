@@ -1,0 +1,9 @@
+{"parts":[
+ {"name":"wall","type":"box","lo":[-6.8,0,-6.5],"hi":[9.3,40.3,6.2],"free":true,"lock":true,"rear":[10,42],"fill":[10,42]},
+ {"name":"eave","type":"box","lo":[-7.15,40.3,-6.85],"hi":[9.65,45.4,6.55],"free":true,"lock":true,"rear":[8,16],"fill":[8,16]},
+ {"name":"roof","type":"hip","lo":[-6.9,45.4,-6.6],"hi":[9.4,45.4,6.3],"ridge":56,"inset":[2.1,2.1],"free":true,"lock":true,"rear":[8,16],"fill":[8,16]},
+ {"name":"rim","type":"box","lo":[-4.8,56,-4.5],"hi":[7.3,57.5,-2.3],"free":true,"lock":true},
+ {"name":"rim","type":"box","lo":[-4.8,56,2],"hi":[7.3,57.5,4.2],"free":true,"lock":true},
+ {"name":"rim","type":"box","lo":[-4.8,56,-2.3],"hi":[-2.6,57.5,2],"free":true,"lock":true},
+ {"name":"rim","type":"box","lo":[5.1,56,-2.3],"hi":[7.3,57.5,2],"free":true,"lock":true}
+]}

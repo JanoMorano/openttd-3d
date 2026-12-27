@@ -1,0 +1,242 @@
+{
+  "format": 1,
+  "license": "GPL-2.0-only",
+  "reference": "OpenGFX 8.0 ogfx1_base.grf; temperate house 0, native construction states 0-3",
+  "authoring": "Explicitly authored component positions in OpenTTD world units, read off the original sprite by eye. No geometry is derived from the artwork; the sprite is projection-mapped onto these meshes afterwards.",
+  "symmetry": "Buildings and industry are authored axially symmetric: the rear repeats the front, turned a half turn so the sides and their colours line up. Nothing is invented for the hidden faces.",
+  "review_status": "work-in-progress",
+  "models": {
+    "house-0": {
+      "name": "seven-storey brick block with roof terrace and matching brick wings",
+      "states": [
+        {
+          "state": 0,
+          "name": "Základy",
+          "source_sprite": 1421,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 0, 0, 16, 16, 1],
+            ["box", 0.8, 0.8, 1, 14.4, 1.4, 3],
+            ["box", 0.8, 0.8, 1, 1.4, 14.4, 3],
+            ["box", 0.8, 13.8, 1, 14.4, 1.4, 3],
+            ["box", 13.8, 0.8, 1, 1.4, 14.4, 3],
+            ["box", 4.5, 4.5, 1, 1.2, 1.2, 5],
+            ["box", 10.3, 4.5, 1, 1.2, 1.2, 5],
+            ["box", 4.5, 10.3, 1, 1.2, 1.2, 5],
+            ["box", 10.3, 10.3, 1, 1.2, 1.2, 5]
+          ]
+        },
+        {
+          "state": 1,
+          "name": "Skelet",
+          "source_sprite": 1422,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 0, 0, 16, 16, 2],
+            ["box", 0, 0, 2, 16, 1.4, 34],
+            ["box", 0, 14.6, 2, 16, 1.4, 34],
+            ["box", 0, 0, 2, 1.4, 16, 34],
+            ["box", 14.6, 0, 2, 1.4, 16, 34],
+            ["box", 0, 0, 36, 16, 16, 2]
+          ]
+        },
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1423,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 0, 0, 16, 16, 37],
+            ["box", -0.5, -0.5, 37, 17, 17, 2],
+            ["box", 0.5, 0.5, 36.5, 15, 15, 1],
+            ["box", 0, 0, 39, 6, 16, 6],
+            ["box", 10, 0, 39, 6, 16, 6]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1423,
+          "ground_sprite": 1424,
+          "parts": [
+            ["box", 0, 0, 0, 16, 16, 37],
+            ["box", -0.5, -0.5, 37, 17, 17, 2],
+            ["box", 0.5, 0.5, 36.5, 15, 15, 1],
+            ["box", 0, 0, 39, 6, 16, 6],
+            ["box", 10, 0, 39, 6, 16, 6]
+          ]
+        }
+      ]
+    },
+    "house-1": {
+      "name": "red brick block with a hipped tiled roof",
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1425,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 0, 0, 16, 16, 26],
+            ["box", -0.5, -0.5, 26, 17, 17, 1.5],
+            ["hip", 0, 0, 27.5, 16, 16, 12.5, 2.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1425,
+          "ground_sprite": 1424,
+          "parts": [
+            ["box", 0, 0, 0, 16, 16, 26],
+            ["box", -0.5, -0.5, 26, 17, 17, 1.5],
+            ["hip", 0, 0, 27.5, 16, 16, 12.5, 2.5]
+          ]
+        }
+      ]
+    },
+    "house-4": {
+      "name": "pale tower with a lower brick wing under a pitched roof",
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1428,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 0, 0, 16, 8, 44],
+            ["box", -0.4, -0.4, 44, 16.8, 8.8, 2],
+            ["box", 0, 0, 46, 16, 8, 10],
+            ["box", 0, 8, 0, 16, 8, 24],
+            ["gable", 0, 8, 24, 16, 8, 9]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1428,
+          "ground_sprite": 1429,
+          "parts": [
+            ["box", 0, 0, 0, 16, 8, 44],
+            ["box", -0.4, -0.4, 44, 16.8, 8.8, 2],
+            ["box", 0, 0, 46, 16, 8, 10],
+            ["box", 0, 8, 0, 16, 8, 24],
+            ["gable", 0, 8, 24, 16, 8, 9]
+          ]
+        }
+      ]
+    },
+    "house-8": {
+      "name": "small hotel block under a hipped roof",
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1432,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 3.6, 3.6, 0, 8.8, 8.8, 13],
+            ["hip", 2.6, 2.6, 13, 10.8, 10.8, 6.5, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1432,
+          "ground_sprite": 1433,
+          "parts": [
+            ["box", 3.6, 3.6, 0, 8.8, 8.8, 13],
+            ["hip", 2.6, 2.6, 13, 10.8, 10.8, 6.5, 2]
+          ]
+        }
+      ]
+    },
+    "house-12": {
+      "name": "park chapel with gables and a small spire",
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1436,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 3.3, 3.3, 0, 9.4, 9.4, 8],
+            ["gable", 2.3, 3.3, 8, 11.4, 9.4, 6],
+            ["box", 6.8, 6.8, 0, 2.4, 2.4, 15],
+            ["cone", 5.8, 5.8, 15, 2, 2, 4, 6]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1436,
+          "ground_sprite": 1437,
+          "parts": [
+            ["box", 3.3, 3.3, 0, 9.4, 9.4, 8],
+            ["gable", 2.3, 3.3, 8, 11.4, 9.4, 6],
+            ["box", 6.8, 6.8, 0, 2.4, 2.4, 15],
+            ["cone", 5.8, 5.8, 15, 2, 2, 4, 6]
+          ]
+        }
+      ]
+    },
+    "house-16": {
+      "name": "concrete office tower with a parapet ring around a sunken roof",
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1442,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.5, 0.5, 0, 15, 15, 42],
+            ["box", 0, 0, 42, 16, 16, 2],
+            ["box", 0, 0, 44, 16, 3, 4],
+            ["box", 0, 13, 44, 16, 3, 4],
+            ["box", 0, 0, 44, 3, 16, 4],
+            ["box", 13, 0, 44, 3, 16, 4]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1442,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", 0.5, 0.5, 0, 15, 15, 42],
+            ["box", 0, 0, 42, 16, 16, 2],
+            ["box", 0, 0, 44, 16, 3, 4],
+            ["box", 0, 13, 44, 16, 3, 4],
+            ["box", 0, 0, 44, 3, 16, 4],
+            ["box", 13, 0, 44, 3, 16, 4]
+          ]
+        }
+      ]
+    },
+    "house-24": {
+      "name": "small old house with a pitched roof",
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1446,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 4.8, 4.8, 0, 6.4, 6.4, 7],
+            ["gable", 4, 4, 7, 8, 8, 8]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1446,
+          "ground_sprite": 1447,
+          "parts": [
+            ["box", 4.8, 4.8, 0, 6.4, 6.4, 7],
+            ["gable", 4, 4, 7, 8, 8, 8]
+          ]
+        }
+      ]
+    }
+  }
+}

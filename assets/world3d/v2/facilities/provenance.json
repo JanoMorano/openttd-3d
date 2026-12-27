@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "rail": {
+    "asset": "rail.vox.json",
+    "origin": "Original authored voxel geometry and palette; no extracted sprites or textures",
+    "license": "GPL-2.0-only, same as this repository",
+    "layout_references": ["src/table/station_land.h:_station_display_datas_rail", "src/table/station_land.h:_station_display_datas_waypoint_X/Y", "src/table/track_land.h:_depot_gfx_table"],
+    "style": "OpenGFX-inspired base transport facilities; no NewGRF art imported",
+    "coverage": {"station_gfx": [0,1,2,3,4,5,6,7], "waypoint_axes": [0,1], "depot_directions": [0,1,2,3], "rail_types": [0,1,2,3]},
+    "door_state": "Native rail depots have permanent entrance openings, no invented animated door state",
+    "depot_envelope": "W43-007: roof21/32, below native track_land.h23unit bound and3level bridge deck underside22/32; upper roof tiers inset1unit at each end to clear native side girders in all4directions. Widest roof/walls/ground footprint and open entrance preserved; native pillar-to-ground-plinth support joint is not roof/wall collision",
+    "bridge_clearance": "W43-010/011: original effective pillar suppression; raised platform corner notches leave native allowed supports clear. Small building/waypoint roofs9/32 clear two-level deck/girders, covered-platform upper tiers inset at longitudinal ends clear five-level girders. Full native ground footprint and source keys retained; no original construction-rule change."
+  },
+  "road": {
+    "asset": "road.vox.json",
+    "origin": "Original authored voxel geometry and palette; no extracted sprites or textures",
+    "license": "GPL-2.0-only, same as this repository",
+    "layout_references": ["src/table/station_land.h:_station_display_datas_truck/bus", "src/table/station_land.h:_station_bridgeable_info_roadstop", "src/table/road_land.h:_road_depot"],
+    "style": "OpenGFX-inspired bus/truck shelters and road/tram depots; no NewGRF art imported",
+    "coverage": {"bus_truck_gfx": [0,1,2,3,4,5], "depot_directions": [0,1,2,3], "road_type": 0, "tram_type": 1, "waypoint_gfx": [4,5], "waypoint_modes": ["road", "tram", "shared"]},
+    "waypoint_style": "W43-008: explicit low opaque metal bollards and dark/gold end markers, no bus canopy; max9/32height, both native lanes remain open. Original authored voxel solids, no source pixels/textures imported.",
+    "waypoint_reference": {"version": "OpenGFX8.0", "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847", "archive_sha256": "8dec4a30629464edc81c974f19d00c3c5b1943877d732414758c904634f76f46", "png_sha256": "8514922539ffee038242bc34df1c1bcaed760322a19033734ebcbc2aee96b4f3", "files": ["sprites/extra/extra-road-waypoints.pnml", "sprites/png/infrastructure/roadwaypoints.png"], "native_layout": "src/table/station_land.h:_station_display_datas_road_waypoint_X/Y", "credits": "OpenGFXteam; bundled original notices retained; no unverified individual attribution"},
+    "native_rules": "No tram bay stops or mixed-family depots; native copied connections only. W43-011: stop roofs/waypoint markers9/32, corner paving notches and inset markers clear original permitted corner supports and two-level bridge floor/side girders. Road/tram depot upper tiers end-inset within20/32height clear three-level girders. Native footprint/root/open lanes retained; no construction-rule change.",
+    "door_state": "Permanent native open depot entrances, no invented animated door state"
+  },
+  "water_air": {
+    "asset": "water-air.vox.json",
+    "origin": "Original authored voxel geometry and palette; no extracted sprites or textures",
+    "license": "GPL-2.0-only, same as this repository",
+    "layout_references": ["src/table/water_land.h:_shipdepot_display_data/_lock_display_data", "src/table/station_land.h:_station_display_datas_dock/_station_display_datas_buoy", "src/station_cmd.cpp:DrawTile_Station", "src/water_cmd.cpp:DoBuildLock/RemoveLock"],
+    "style": "OpenGFX-inspired brown piers and depots, stone canal walls, red/cream buoy and airport surfaces/buildings; no NewGRF art imported",
+    "coverage": {"dock_shore_gfx": [0,1,2,3], "dock_water_gfx": [4,5], "buoy_gfx": [0], "ship_depot_axes": [0,1], "ship_depot_parts": [0,1], "lock_directions": [0,1,2,3], "lock_parts": [0,1,2]},
+    "native_rules": "Dry dock shores stay dry; wet piers and buoys retain native water and bed; dock deck fits8/32height. W43-011: red/cream buoy5/32 clears native one-level bridge underside6/32; ship-depot upper tiers end-inset within20/32 clear three-level side girders, while010suppresses native blocked pillars. Lock walls retain native incline and6/10/6unit bounds without covering channel. No simulation-rule change.",
+    "water_style": "Native lock parts draw canal style while preserving original source water class for restoration; metadata-only removal refreshes water without unrelated component uploads",
+    "airport_coverage": {"base_gfx_inclusive": [0,73], "selectable_base_layouts": [0,1,2,3,4,5,6,7,8], "references": ["src/table/airport_defaults.h", "src/table/station_land.h", "src/table/airport_movement.h"]},
+    "opengfx_reference": {"version": "8.0", "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847", "archive_sha256": "8dec4a30629464edc81c974f19d00c3c5b1943877d732414758c904634f76f46", "files": ["sprites/base/base-2633-airports.pnml", "sprites/png/infrastructure/airports.png", "sprites/png/infrastructure/airport-hangar.png"], "airport_art_credits": ["Skidd13", "Zephyris"], "use": "Visual reference only; no source pixels included; bundled OpenGFX notices retained"},
+    "oilrig_ownership": "W43 owns the transport deck and supports at native54units, visually overhanging +x by one tile while retaining the source station's logical1x1 footprint and Industries transparency. W44 owns hull/production and must reuse this deck, not duplicate it.",
+    "airport_rules": "All74base gfx have explicit opaque volumetric recipes; no generic fallback. Roof heliport follows native60unit surface, hangars remain open, pads have thin inlaid markings and leveled native support. Small cabins/offices are authored profiles within native envelopes, not exact collision boxes. Equipment is static base pose; live state belongs W43-006.",
+    "acceptance": "Automated coverage and native presentation are tracked in docs/architecture/evidence/v2/tasks/W43-003.md; provenance alone is not acceptance"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "license": "GPL-2.0-only",
+  "reference": "OpenGFX 8.0 ogfx1_base.grf; sprite 1423, TALL_OFFICE_BLOCK_1",
+  "authoring": "Čtyři zřetelně odlišná pojetí téže budovy. Liší se siluetou, ne jen hloubkou reliéfu, aby se dalo vybírat okem. Nejde o to, která je přesnější, ale jak má vypadat celý katalog.",
+  "symmetry": "Každá varianta je autorovaná osově souměrně, takže zadní strana opakuje přední otočenou o půl otáčky.",
+  "review_status": "volba stylu",
+  "models": {
+    "variant-a-hmota": {
+      "name": "A · holá hmota s plochou střechou",
+      "states": [
+        {
+          "state": 2,
+          "name": "A · holá hmota",
+          "source_sprite": 1423,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 0, 0, 16, 16, 43],
+            ["box", -0.6, -0.6, 43, 17.2, 17.2, 2]
+          ]
+        }
+      ]
+    },
+    "variant-b-ustup": {
+      "name": "B · ustupující věž ve dvou stupních",
+      "states": [
+        {
+          "state": 2,
+          "name": "B · ustupující věž",
+          "source_sprite": 1423,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 0, 0, 16, 16, 26],
+            ["box", -0.6, -0.6, 26, 17.2, 17.2, 1.5],
+            ["box", 2.5, 2.5, 27.5, 11, 11, 15],
+            ["box", 2, 2, 42.5, 12, 12, 2.5]
+          ]
+        }
+      ]
+    },
+    "variant-c-terasa": {
+      "name": "C · terasa s vystouplými křídly a pilastry",
+      "states": [
+        {
+          "state": 2,
+          "name": "C · terasa a pilastry",
+          "source_sprite": 1423,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 1, 1, 0, 14, 14, 37],
+            ["box", -0.5, -0.5, 37, 17, 17, 2],
+            ["box", 1, 1, 36.5, 14, 14, 1],
+            ["box", 0, 0, 39, 5, 16, 6],
+            ["box", 11, 0, 39, 5, 16, 6],
+            ["box", 0, 0, 0, 2, 2, 38],
+            ["box", 14, 0, 0, 2, 2, 38],
+            ["box", 0, 14, 0, 2, 2, 38],
+            ["box", 14, 14, 0, 2, 2, 38],
+            ["box", 5, 0, 0, 1.6, 1.4, 37],
+            ["box", 9.4, 0, 0, 1.6, 1.4, 37],
+            ["box", 0, 5, 0, 1.4, 1.6, 37],
+            ["box", 0, 9.4, 0, 1.4, 1.6, 37],
+            ["box", 5, 14.6, 0, 1.6, 1.4, 37],
+            ["box", 9.4, 14.6, 0, 1.6, 1.4, 37],
+            ["box", 14.6, 5, 0, 1.4, 1.6, 37],
+            ["box", 14.6, 9.4, 0, 1.4, 1.6, 37]
+          ]
+        }
+      ]
+    },
+    "variant-d-sedlo": {
+      "name": "D · sedlová střecha přes celou hmotu",
+      "states": [
+        {
+          "state": 2,
+          "name": "D · sedlová střecha",
+          "source_sprite": 1423,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 0, 0, 16, 16, 31],
+            ["box", -0.7, -0.7, 31, 17.4, 17.4, 1.6],
+            ["gable", -0.7, -0.7, 32.6, 17.4, 17.4, 12.4],
+            ["box", 10.5, 6.5, 40, 2.2, 3, 6]
+          ]
+        }
+      ]
+    }
+  }
+}

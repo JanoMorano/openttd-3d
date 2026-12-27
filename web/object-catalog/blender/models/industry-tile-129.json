@@ -1,0 +1,10 @@
+{"parts":[
+ {"name":"stem","type":"box","lo":[4.18,0,1.18],"hi":[5.02,17,2.02]},
+ {"name":"floss","type":"sphere","c":[4.6,30.5,1.6],"r":5,"sy":3,"n":12,"free":true,"rear":[30,30]},
+ {"name":"stem","type":"box","lo":[2.58,0,10.58],"hi":[3.42,17,11.42]},
+ {"name":"floss","type":"sphere","c":[3,30.5,11],"r":5,"sy":3,"n":12,"free":true,"rear":[30,30]},
+ {"name":"stem","type":"box","lo":[13.08,0,5.08],"hi":[13.92,17,5.92]},
+ {"name":"floss","type":"sphere","c":[13.5,30.5,5.5],"r":5,"sy":3,"n":12,"free":true,"rear":[30,30]},
+ {"name":"stem","type":"box","lo":[11.28,0,12.78],"hi":[12.12,17,13.62]},
+ {"name":"floss","type":"sphere","c":[11.7,30.5,13.2],"r":5,"sy":3,"n":12,"free":true,"rear":[30,30]}
+]}

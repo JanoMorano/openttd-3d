@@ -1,0 +1,15 @@
+{"parts":[
+ {"name":"wall-south","type":"box","lo":[3.6,0,18.099999999999998],"hi":[14.6,5,18.7],"free":true,"rear":[54,11]},
+ {"name":"wall-east","type":"lean","lo":[14,0,10.6],"hi":[14.6,2.6,18.099999999999998],"side":"z1","ridge":5,"free":true,"rear":[23,7]},
+ {"name":"wall-east","type":"lean","lo":[14,0,8.1],"hi":[14.6,1,10],"side":"z0","ridge":5.4,"free":true,"rear":[23,7]},
+ {"name":"wall-east","type":"lean","lo":[14,0,7.4],"hi":[14.6,5.4,8.1],"side":"z0","ridge":8.2,"free":true,"rear":[23,7]},
+ {"name":"wall-east","type":"lean","lo":[14,0,6.6],"hi":[14.6,8.2,7.4],"side":"z0","ridge":8.9,"free":true,"rear":[23,7]},
+ {"name":"wall-east","type":"lean","lo":[14,0,4.6],"hi":[14.6,6.6,6.6],"side":"z1","ridge":8.9,"free":true,"rear":[23,7]},
+ {"name":"wall-east","type":"box","lo":[14,0,-1.4],"hi":[14.6,5.8,-0.4],"free":true,"rear":[23,7]},
+ {"name":"wall-north","type":"box","lo":[3.6,0,-1.4],"hi":[14,5.6,-0.7999999999999999],"free":true,"rear":[30,28],"fill":[54,11]},
+ {"name":"wall-west","type":"lean","lo":[3.6,0,14],"hi":[4.2,1.8,18.099999999999998],"side":"z1","ridge":5,"free":true,"rear":[30,28],"fill":[23,7]},
+ {"name":"wall-west","type":"box","lo":[3.6,0,10],"hi":[4.2,1.8,14],"free":true,"rear":[30,28],"fill":[23,7]},
+ {"name":"wall-west","type":"lean","lo":[3.6,0,7.1],"hi":[4.2,1.8,10],"side":"z0","ridge":7.9,"free":true,"rear":[30,28],"fill":[23,7]},
+ {"name":"wall-west","type":"box","lo":[3.6,0,1.6],"hi":[4.2,7.9,7.1],"free":true,"rear":[30,28],"fill":[23,7]},
+ {"name":"wall-west","type":"lean","lo":[3.6,0,-0.7999999999999999],"hi":[4.2,5.6,1.6],"side":"z1","ridge":7.9,"free":true,"rear":[30,28],"fill":[23,7]}
+]}

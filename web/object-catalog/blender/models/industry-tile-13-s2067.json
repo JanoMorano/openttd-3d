@@ -1,0 +1,12 @@
+{"parts":[
+ {"name":"low-back","type":"lean","side":"z0","lo":[1,0,1.25],"hi":[1.5,6.8,4],"ridge":7,"rear":[7,4],"fill":[7,4]},
+ {"name":"low-back","type":"lean","side":"z0","lo":[1,0,4],"hi":[1.5,6.4,8.5],"ridge":6.8,"rear":[7,4],"fill":[7,4]},
+ {"name":"low-rear","type":"lean","side":"x0","lo":[1.5,0,1.25],"hi":[4,6.8,1.75],"ridge":7,"rear":[7,4],"fill":[19,4]},
+ {"name":"low-rear","type":"lean","side":"x0","lo":[4,0,1.25],"hi":[6.5,5,1.75],"ridge":6.8,"rear":[7,4],"fill":[19,4]},
+ {"name":"low-rear","type":"lean","side":"x0","lo":[6.5,0,1.25],"hi":[8,2.8,1.75],"ridge":5,"rear":[7,4],"fill":[19,4]},
+ {"name":"low-front","type":"lean","side":"x1","lo":[5.8,0,13.4],"hi":[6.8,2,13.9],"ridge":4,"rear":[5,23]},
+ {"name":"low-front","type":"lean","side":"x1","lo":[6.8,0,13.4],"hi":[14.8,4,13.9],"ridge":6.2,"rear":[5,23]},
+ {"name":"low-right","type":"lean","side":"z1","lo":[14.3,0,1.5],"hi":[14.8,5.4,3.4],"ridge":6.8,"rear":[36,17]},
+ {"name":"low-right","type":"lean","side":"z0","lo":[14.3,0,3.4],"hi":[14.8,6.6,5.5],"ridge":6.8,"rear":[36,17]},
+ {"name":"low-right","type":"lean","side":"z0","lo":[14.3,0,5.5],"hi":[14.8,4.8,7.8],"ridge":6.6,"rear":[36,17]}
+]}

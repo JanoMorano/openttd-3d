@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "kind": "m1-water-volume",
+  "tile_size": 1,
+  "height_step": 0.25,
+  "voxel_size": 0.125,
+  "depth": 0.25,
+  "sea": [43,112,158,255],
+  "river": [54,131,164,255],
+  "shallow": [63,144,176,255],
+  "side": [29,83,121,255],
+  "bank": [126,98,58,255],
+  "bed": [132,113,72,255]
+}

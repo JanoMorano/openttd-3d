@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "license": "GPL-2.0-only",
+  "reference": "OpenGFX 8.0 ogfx1_base.grf; carved from the sprite silhouette",
+  "authoring": "Height field carved from the drawing: one column per world unit, each as tall as the sprite allows, then merged into boxes. The sprite is projection-mapped onto the result; hidden faces sample across the tile diagonal.",
+  "review_status": "draft",
+  "models": {
+    "house-0": {
+      "name": "tall office block 1 · voxely",
+      "measured": {
+        "sprite": 1423,
+        "width": 65,
+        "height": 76,
+        "offset": [
+          -32,
+          -45
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 44,
+        "template": "block-and-roof",
+        "voxelised": true,
+        "cells": 16,
+        "masses": 3,
+        "tallest": 46
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1423,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 0, 0, 6, 15, 46],
+            ["box", 0, 15, 0, 6, 1, 45],
+            ["box", 6, 0, 0, 9, 16, 44]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1423,
+          "ground_sprite": 1424,
+          "parts": [
+            ["box", 0, 0, 0, 6, 15, 46],
+            ["box", 0, 15, 0, 6, 1, 45],
+            ["box", 6, 0, 0, 9, 16, 44]
+          ]
+        }
+      ]
+    }
+  }
+}

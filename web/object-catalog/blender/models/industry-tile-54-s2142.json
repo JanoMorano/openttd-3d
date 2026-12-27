@@ -1,0 +1,11 @@
+{"parts":[
+ {"name":"floor","type":"box","lo":[0,0,0],"hi":[5.6,0.3,16],"rear":[16,9],"fill":[16,9]},
+ {"name":"floor","type":"box","lo":[5.6,0,5.2],"hi":[16,0.3,8],"rear":[16,9],"fill":[16,9]},
+ {"name":"floor","type":"box","lo":[5.6,0,14],"hi":[16,0.3,16],"rear":[16,9],"fill":[16,9]},
+ {"name":"pit","type":"box","lo":[5.6,0,0],"hi":[16,0.3,5.2],"rear":[33,21],"fill":[33,21]},
+ {"name":"barnfloor","type":"box","lo":[5.6,0,8],"hi":[16,0.3,14],"rear":[33,21],"fill":[33,21]},
+ {"name":"post","type":"box","lo":[5.5,0,4.2],"hi":[6.5,4.8,5.2],"rear":[32,7],"fill":[24,12]},
+ {"name":"post2","type":"box","lo":[16.4,0,3.9],"hi":[17.4,4.8,5.2],"free":true,"rear":[32,7],"fill":[24,12]},
+ {"name":"wallb","type":"box","lo":[5,0,8.4],"hi":[16,4.6,9.3],"rear":[32,7],"fill":[24,12]},
+ {"name":"wallf","type":"box","lo":[5,0,13.8],"hi":[16,4.4,14.6],"rear":[32,7],"fill":[32,7]}
+]}

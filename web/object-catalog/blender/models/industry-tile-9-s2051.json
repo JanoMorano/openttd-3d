@@ -1,0 +1,7 @@
+{"parts":[
+ {"name":"low-back","type":"box","lo":[0.9,0,2.05],"hi":[1.4,6,7.8],"rear":[20,6]},
+ {"name":"low-rear","type":"box","lo":[1.4,0,2.05],"hi":[7.9,5.7,2.55],"rear":[20,6]},
+ {"name":"low-right","type":"box","lo":[7.4,0,2.55],"hi":[7.9,7.1,7.8],"rear":[20,6]},
+ {"name":"low-left","type":"box","lo":[1.4,0,7.3],"hi":[3.3,6.7,7.8],"rear":[20,6]},
+ {"name":"low-left","type":"box","lo":[5.5,0,7.3],"hi":[7.4,6.9,7.8],"rear":[20,6]}
+]}

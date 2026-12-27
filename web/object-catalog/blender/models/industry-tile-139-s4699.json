@@ -1,0 +1,23 @@
+{"parts":[
+ {"name":"slab","type":"box","lo":[0,0,0],"hi":[1,0.3,0.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[1,0,0],"hi":[2,0.3,1.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[2,0,0],"hi":[3,0.3,2.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[3,0,0],"hi":[4,0.3,3.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[4,0,0],"hi":[5,0.3,4.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[5,0,0],"hi":[6,0.3,5.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[6,0,0],"hi":[7,0.3,6.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[7,0,0],"hi":[8,0.3,7.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[8,0,0],"hi":[9,0.3,8.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[9,0,0],"hi":[10,0.3,9.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[10,0,0],"hi":[11,0.3,10.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[11,0,0],"hi":[12,0.3,11.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[12,0,0],"hi":[13,0.3,12.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[13,0,0],"hi":[14,0.3,13.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[14,0,0],"hi":[15,0.3,14.5],"free":true,"fill":[3,75]},
+ {"name":"slab","type":"box","lo":[15,0,0],"hi":[16,0.3,15.5],"free":true,"fill":[3,75]},
+ {"name":"blue","type":"box","lo":[8.2,0,1.2],"hi":[14.2,52,7.2],"fill":[21,20]},
+ {"name":"bluestud","type":"box","lo":[8.2,52,1.2],"hi":[10.75,61,3.75],"fill":[21,20]},
+ {"name":"bluestud","type":"box","lo":[8.2,52,4.65],"hi":[10.75,61,7.2],"fill":[21,20]},
+ {"name":"bluestud","type":"box","lo":[11.649999999999999,52,1.2],"hi":[14.2,61,3.75],"fill":[21,20]},
+ {"name":"bluestud","type":"box","lo":[11.649999999999999,52,4.65],"hi":[14.2,61,7.2],"fill":[21,20]}
+]}

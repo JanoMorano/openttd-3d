@@ -1,0 +1,10 @@
+{"parts":[
+ {"name":"pillar","type":"box","lo":[3.9,0,8.8],"hi":[5.1,7,10.1]},
+ {"name":"pillar","type":"box","lo":[3.9,0,4],"hi":[5.1,7,5.3]},
+ {"name":"hall","type":"box","lo":[10.7,0,4],"hi":[11.95,7,10.1]},
+ {"id":"w","name":"hall","type":"box","lo":[3.9,7,4],"hi":[11.95,14.8,10.1]},
+ {"name":"roof","type":"lean","side":"x1","lo":[3.6,14.8,3.7],"hi":[6,14.8,10.4],"ridge":21},
+ {"name":"roof","type":"lean","side":"x0","lo":[6,14.8,3.7],"hi":[12.25,14.8,10.4],"ridge":21},
+ {"name":"gable-rear","type":"lean","side":"x1","lo":[3.9,14.6,3.6],"hi":[6,14.6,3.7],"ridge":20.4,"rear":[2,11]},
+ {"name":"gable-rear","type":"lean","side":"x0","lo":[6,14.6,3.6],"hi":[11.95,14.6,3.7],"ridge":20.4,"rear":[2,11]}
+]}

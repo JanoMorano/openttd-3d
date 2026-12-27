@@ -1,0 +1,104 @@
+{
+ "schema_version": 1,
+ "towns": {
+  "asset": "towns.vox.json",
+  "origin": "Original authored volumetric geometry and a 32-entry approximate OpenGFX-inspired sRGB palette; no source pixels, sprite planes or textures are imported into the geometry. Since 7. 11. 2026 each house's wall and roof index is chosen as the nearest palette entry to one named opaque pixel of that house's own native OpenGFX building sprite; the sprite id, pixel coordinate and sampled colour of every choice are recorded in towns-colour-sources.json. The palette entries themselves are unchanged.",
+  "license": "GPL-2.0-only, same as repository",
+  "native_sources": [
+   "src/table/town_land.h:_original_house_specs/_town_draw_tile_data",
+   "src/town_cmd.cpp:DrawTile_Town/GetHouseNorthPart",
+   "src/town_map.h:GetHouseBuildingStage"
+  ],
+  "coverage": "town-coverage.json",
+  "observations": "Each draw stores native x/y/width/length/height, palette, building sprite ID and bare-ground flag; all 1760 rows are independently checked against town_land.h. Native sprite IDs distinguish glass and brick office forms, not imported images.",
+  "layers": "Separate native Tile-key opaque ground/foundation and House-key upper geometry; original Houses transparency/invisibility affects only the upper model. Native sorting heights are bounds, not a requirement to fill a low construction foundation.",
+  "opengfx": {
+   "version": "8.0",
+   "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+   "archive_sha256": "8dec4a30629464edc81c974f19d00c3c5b1943877d732414758c904634f76f46",
+   "reference_files": [
+    "sprites/base/base-1420-houses-church.pnml",
+    "sprites/base/base-1440-houses.pnml",
+    "sprites/base/base-4404-houses-town-snow.pnml",
+    "sprites/base/base-4588-houses-tropic.pnml",
+    "sprites/base/base-4627-toyland-houses.pnml",
+    "sprites/png/houses/buildings.png",
+    "sprites/png/houses/temprtbuilds.png",
+    "sprites/png/houses/toylandblds.png",
+    "sprites/png/houses/Piggybank.png"
+   ],
+   "credits": "OpenGFX team; bundled original README/license/authoroverview retained, no unverified individual attribution"
+  },
+  "ownership": "Native house table/statues here; separate company statues and headquarters are native Objects, W44-004. No NewGRF replacement art imported.",
+  "acceptance": "Inventory and provenance alone are not acceptance; W44-002 evidence records automated geometry/native GPU proof and deferred physical input.",
+  "colour_sources": "towns-colour-sources.json"
+ },
+ "industries": {
+  "asset": "industries.vox.json",
+  "coverage": "industry-coverage.json",
+  "origin": "Copied GPL native base layout/drawing/animation metadata plus authored semantic module choices and approximate OpenGFX-inspired palette; no source pixels, sprite planes or textures imported",
+  "license": "GPL-2.0-only, same as repository",
+  "native_sources": [
+   "src/table/build_industry.h:_origin_industry_specs/_origin_industry_tile_specs",
+   "src/table/industry_land.h:_industry_draw_tile_data and five special procedure tables",
+   "src/industry_cmd.cpp:DrawTile_Industry and original drawing procedures"
+  ],
+  "opengfx": {
+   "version": "8.0",
+   "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+   "archive_sha256": "8dec4a30629464edc81c974f19d00c3c5b1943877d732414758c904634f76f46",
+   "reference_files": [
+    "sprites/base/base-2011-industries.pnml",
+    "sprites/base/base-4677-toyland-industries.pnml",
+    "sprites/png/industries/industries_misc.png",
+    "sprites/png/industries/factory.png",
+    "sprites/png/industries/BubbleGenerator8bpp.png",
+    "sprites/png/industries/toffee_quary.png"
+   ],
+   "credits": "OpenGFX team; existing bundled license/README/authoroverview retained"
+  },
+  "ownership": "Industry native occupied tiles/production here; W43 oilrig transport deck/supports and native station identity reused, never duplicated. No NewGRF replacement asset imported.",
+  "reference_caution": "Native sorting-box height is not visual height. PNML2099 is a verified empty 1x1 palette0 sprite, not a missing asset.",
+  "acceptance": "Automated geometry/native-copy/hash/reuse, scene/Cocoa/package and four-climate Metal proof verified in W44-003 evidence; physical acceptance remains deferred. Actual OpenGFX source pixels remain NOT_IMPLEMENTED, owned by successor W44-007/008/009."
+ },
+ "objects": {
+  "asset": "objects.vox.json",
+  "coverage": "object-coverage.json",
+  "origin": "Authored genuine volumetric base-object/HQ geometry; native draw metadata copied from GPL source. W44-009 declares five pinned spr2602 source patches on the lighthouse upper body; remaining bodies/grounds retain the approximate palette. No sprite cards.",
+  "license": "GPL-2.0-only, same as repository",
+  "native_sources": [
+   "src/object_type.h:five base types",
+   "src/table/object_land.h:four objects/twenty HQ ground and upper records",
+   "src/object_cmd.cpp:DrawTile_Object/GetCompanyHQSize/UpdateCompanyHQ"
+  ],
+  "opengfx": {
+   "version": "8.0",
+   "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+   "archive_sha256": "8dec4a30629464edc81c974f19d00c3c5b1943877d732414758c904634f76f46",
+   "reference_files": [
+    "sprites/base/base-2601-objects.pnml",
+    "sprites/png/landscape/landscape031.png",
+    "sprites/base/base-2603-hq.pnml",
+    "sprites/arctic/arctic-0269-hq.pnml",
+    "sprites/tropical/tropical-0257-hq.pnml",
+    "sprites/toyland/toyland-0514-hq.pnml",
+    "sprites/png/miscellaneous/hq.png",
+    "sprites/png/miscellaneous/toyland_hq.png"
+   ],
+   "credits": "OpenGFX team; existing bundled README/license/authoroverview retained"
+  },
+  "ownership": "Native Object key and owner, actual HQ frame/size and original score thresholds; original owned presentation company colour IDs and copied Cocoa16colour DevicePalette supply exact runtime company remap",
+  "layers": "Native ground stays opaque including whole tiny/small HQ and medium body. Separate upper sequences follow Structures visibility; sloped bought land is not flattened. Tile render identities retain native Object inspection roots.",
+  "source_pixel_slice": {
+   "task": "W44-009",
+   "sprite": 2602,
+   "png_sha256": "6f02a67cefec228b4072642f98ed5f9634420ca8eebcd485fa3d15b9cc60809f",
+   "atlas_manifest_sha256": "602e307bcb5e023cbb39f446aedfa907705c7c78ab18b025088eea99b1d76b77",
+   "binding": "objects.vox.json surface_bindings, six world faces per authored palette slot; one indexed atlas/palette material; opaque Normal/identity source pixels with white vertex modulation",
+   "adaptation": "Lit/shaded masonry and metal/window material crops repeat on closed volumetric front/back/side/cap faces. Hidden faces are authored adaptations, not native back-facing sprite evidence.",
+   "acceptance": "Source indices/alpha match all161native spr2602crop pixels; isolated Metal exact source-colour oracle is separate. Actual64x64 native Cocoa/Metal placed lighthouse now passes four yaws and two graphics reloads:132facets at Medium/LOD0, all5patches sampled, declared crop UVs, committed index/LUT bytes, actual RGB variation, exact triangle D32/picking and equal-population native resources stable with2textures. Map/money/simulation RNG unchanged across the run; interactive RNG unchanged within each observation callback (the native GUI tick advances it between callbacks). Five lighthouse patch bound flags are now true. Full objects/base/four-climate/physical acceptance remains incomplete.",
+   "runtime_evidence": "docs/architecture/evidence/v2/tasks/W44-009.md; build/v2/W44-009/runtime-resume-20261030/native-8/process.log"
+  },
+  "acceptance": "Historical W44-004 geometry automated-ready: matching whole/focused suites, independent source review and native125 144 Metal views of five types/fiveHQsizes in four legal climates pass; physical acceptance deferred. W44-009 adds the bounded lighthouse source-pixel slice recorded above, not full objects texture acceptance. Native24mapped-buffer warnings remain W51 debt."
+ }
+}

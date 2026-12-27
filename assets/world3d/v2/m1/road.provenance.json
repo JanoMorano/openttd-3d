@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "license": "GPL-2.0-only",
+  "source_path": "assets/world3d/v2/m1/road.vox.json",
+  "source_sha256": "b6ffdcd4c45ce505e35727c6b558dfa0ed43a0cca3ec195c2a84d05579cd0a39",
+  "upstream": {
+    "repository": "https://github.com/OpenTTD/OpenGFX",
+    "version": "8.0",
+    "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+    "copyright": "Copyright (C) 2007-2016 by the OpenGFX team",
+    "license_path": "assets/world3d/v2/m1/reference/OpenGFX-LICENSE.txt",
+    "credits_path": "assets/world3d/v2/m1/reference/OpenGFX-authoroverview.csv"
+  },
+  "authoring": {
+    "date": "2026-10-20",
+    "authors": "OpenTTD-3D with Codex under the user's V2 instruction",
+    "method": "New raised asphalt and curb cell volumes inspired by inspected OpenGFX roads. Native road bits, heights and original command outcomes remain authoritative. No runtime sprite, texture extrusion or exact palette-index claim.",
+    "newgrf": "None adopted; M1 road type 0 only. Complete topology, slopes and types remain W41."
+  },
+  "references": [
+    {"path":"assets/world3d/v2/m1/reference/infra06.png","sha256":"d09a27740f128b1d904b7234cd0fe9edef25434f7b970328fe9df0e3b23b0300","role":"inspected original road/curb silhouette and palette reference, never a runtime texture"},
+    {"path":"assets/world3d/v2/m1/reference/base-1309-road-infra.pnml","sha256":"1373320b4e47ed167e86cd37e5666df6c9b9afd76f6d602f9feaac809d049303","role":"original sprite-category mapping, flat/turn/junction road references"}
+  ]
+}

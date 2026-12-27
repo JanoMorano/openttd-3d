@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Autorované recepty · měřené proti originálu</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="recipes.css">
+<header><a href="/" class="brand">OpenTTD<span> / 3D</span></a><a href="/">← Zpět do katalogu</a></header>
+<main class="recipes">
+  <p class="eyebrow">RECEPTY Z PRIMITIV · PRVNÍ AUTOMATICKÉ NÁVRHY</p>
+  <h1>Budovy z primitiv, měřené proti originálu</h1>
+  <p class="lead">Každá budova je pár řádků ve světových jednotkách OpenTTD: kvádr pod valbovou
+  střechou, jehož půdorys, výška a okapová hrana jsou <strong>změřené</strong> ze spritu a jeho nativního
+  offsetu. Skutečné pixely se na hotový tvar teprve promítnou; odvrácené plochy berou barvu své
+  protilehlé, otočené o půl otáčky.</p>
+  <p class="lead">Seřazeno <strong>od nejhoršího</strong>, aby bylo vidět, kde se šablona kvádr + střecha
+  neuchytila a kde je potřeba ruční práce. Tahle stránka je měření pokrytí, ne galerie hotových modelů.</p>
+  <p class="study-note">Nic z toho není schválený herní asset a žádný z návrhů neprošel ruční kontrolou. Čísla níž jsou měření, ne hodnocení kvality.</p>
+
+  <section class="legend">
+    <div><strong>IoU</strong><span>shoda siluety s původním spritem z jeho vlastního úhlu. 1,000 je dokonalá.</span></div>
+    <div><strong>barva</strong><span>průměrná odchylka barvy na překryvu. U projekčního mapování je nízká skoro vždy.</span></div>
+    <div><strong>půlotáčka</strong><span>rozdíl předního a zadního pohledu; silueta hloubku nevidí, tohle ano.</span></div>
+    <div><strong>verdikt</strong><span>prošlo jen to, co splní obě míry naráz.</span></div>
+    <div><strong>řádky receptu</strong><span>kolik primitiv budovu tvoří. Dva stačí na běžný dům.</span></div>
+  </section>
+
+  <p id="status" role="status">Načítám recepty…</p>
+  <div id="models"></div>
+
+  <details class="provenance">
+    <summary>Původ, atlas a co tato stránka nedokazuje</summary>
+    <p id="atlas-note">Zdroj je připnutý <code>ogfx1_base.grf</code> z OpenGFX 8.0, GPL-2.0-only.</p>
+    <p>Stránka ukazuje statické rendery pod izometrickou projekcí OpenTTD, ne běžící hru. Neříká nic
+    o výkonu, o chování v runtime ani o tom, že je model schválený. Rozměry a výšky sedí na nativní
+    offset spritu; tvar je autorská interpretace a odvrácené strany jsou odvozené, ne doložené.</p>
+    <img id="atlas" alt="Atlas skutečných pixelů OpenGFX zvětšených osmkrát">
+  </details>
+</main>
+<dialog id="zoom"><button class="close" aria-label="Zavřít zvětšený náhled">Zavřít ×</button><div id="enlarged"></div></dialog>
+<script type="module" src="recipes.js"></script>
+</html>

@@ -1,0 +1,7366 @@
+{
+  "format": 1,
+  "license": "GPL-2.0-only",
+  "reference": "OpenGFX 8.0 ogfx1_base.grf; one fitted draft per unique finished town sprite",
+  "authoring": "Footprint, placement, height and eaves searched against the sprite silhouette by coordinate descent from the derived estimate. Shape vocabulary only; no geometry is traced from the artwork.",
+  "review_status": "draft",
+  "models": {
+    "house-0": {
+      "name": "tall office block 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1423,
+        "width": 65,
+        "height": 76,
+        "offset": [
+          -32,
+          -45
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 44,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 16.5,
+          "x0": -0.5,
+          "y0": -0.5,
+          "height": 43.5,
+          "eaves": 41.3,
+          "roof": 3,
+          "footprint": [
+            16,
+            16.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9788,
+          "silhouette_iou": 0.9788
+        },
+        "derived_iou": 0.927
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1423,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16.5, 41.3],
+            ["wedge", -1.1, -1.1, 41.3, 17.2, 17.7, 2.2, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1423,
+          "ground_sprite": 1424,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 16, 16.5, 41.3],
+            ["wedge", -1.1, -1.1, 41.3, 17.2, 17.7, 2.2, 1]
+          ]
+        }
+      ]
+    },
+    "house-1": {
+      "name": "office block 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1425,
+        "width": 65,
+        "height": 71,
+        "offset": [
+          -31,
+          -40
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 39,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 39,
+          "eaves": 29.8,
+          "roof": 4,
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9298,
+          "silhouette_iou": 0.9298
+        },
+        "derived_iou": 0.912
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1425,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 29.8],
+            ["wedge", -1.35, -0.85, 29.8, 17.2, 17.2, 9.2, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1425,
+          "ground_sprite": 1424,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 29.8],
+            ["wedge", -1.35, -0.85, 29.8, 17.2, 17.2, 9.2, 2]
+          ]
+        }
+      ]
+    },
+    "house-4": {
+      "name": "large office block 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1428,
+        "width": 66,
+        "height": 87,
+        "offset": [
+          -32,
+          -56
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 55,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15.5,
+          "fy": 16.5,
+          "x0": -0.5,
+          "y0": -0.5,
+          "height": 53.5,
+          "eaves": 31,
+          "roof": 4,
+          "footprint": [
+            15.5,
+            16.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9439,
+          "silhouette_iou": 0.9439
+        },
+        "derived_iou": 0.8979
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1428,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15.5, 16.5, 31],
+            ["wedge", -1.1, -1.1, 31, 16.7, 17.7, 22.5, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1428,
+          "ground_sprite": 1429,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15.5, 16.5, 31],
+            ["wedge", -1.1, -1.1, 31, 16.7, 17.7, 22.5, 2]
+          ]
+        }
+      ]
+    },
+    "house-8": {
+      "name": "hotel 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1432,
+        "width": 35,
+        "height": 37,
+        "offset": [
+          -18,
+          -15
+        ],
+        "footprint": 8.75,
+        "origin": [
+          2.38,
+          2.13
+        ],
+        "world_height": 19.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 8.75,
+          "fy": 8.75,
+          "x0": 2.38,
+          "y0": 2.13,
+          "height": 19.5,
+          "eaves": 15.65,
+          "roof": 3,
+          "footprint": [
+            8.75,
+            8.75
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9498,
+          "silhouette_iou": 0.9498
+        },
+        "derived_iou": 0.8989
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1432,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 2.38, 2.13, 0, 8.75, 8.75, 15.65],
+            ["wedge", 1.78, 1.53, 15.65, 9.95, 9.95, 3.85, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1432,
+          "ground_sprite": 1433,
+          "parts": [
+            ["box", 2.38, 2.13, 0, 8.75, 8.75, 15.65],
+            ["wedge", 1.78, 1.53, 15.65, 9.95, 9.95, 3.85, 1]
+          ]
+        }
+      ]
+    },
+    "house-12": {
+      "name": "park 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1436,
+        "width": 38,
+        "height": 38,
+        "offset": [
+          -19,
+          -14
+        ],
+        "footprint": 9.5,
+        "origin": [
+          2.5,
+          2.5
+        ],
+        "world_height": 19,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 9.5,
+          "fy": 8.5,
+          "x0": 2.5,
+          "y0": 2.5,
+          "height": 13,
+          "eaves": 13.299999999999999,
+          "footprint": [
+            9.5,
+            8.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.8827,
+          "silhouette_iou": 0.8827
+        },
+        "derived_iou": 0.8497
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1436,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 2.5, 2.5, 0, 9.5, 8.5, 13]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1436,
+          "ground_sprite": 1437,
+          "parts": [
+            ["box", 2.5, 2.5, 0, 9.5, 8.5, 13]
+          ]
+        }
+      ]
+    },
+    "house-16": {
+      "name": "shops and offices 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1442,
+        "width": 60,
+        "height": 77,
+        "offset": [
+          -30,
+          -48
+        ],
+        "footprint": 15,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 47,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15,
+          "fy": 15,
+          "x0": -1,
+          "y0": -1,
+          "height": 46.5,
+          "eaves": 46.9,
+          "roof": 4,
+          "footprint": [
+            15,
+            15
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9751,
+          "silhouette_iou": 0.9751
+        },
+        "derived_iou": 0.9095
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1442,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1, 0, 15, 15, 46.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1442,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -1, -1, 0, 15, 15, 46.5]
+          ]
+        }
+      ]
+    },
+    "house-20": {
+      "name": "stadium 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4569,
+        "width": 60,
+        "height": 77,
+        "offset": [
+          -30,
+          -48
+        ],
+        "footprint": 15,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 47,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15,
+          "fy": 15,
+          "x0": -1,
+          "y0": -1,
+          "height": 46.5,
+          "eaves": 46.9,
+          "roof": 4,
+          "footprint": [
+            15,
+            15
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9751,
+          "silhouette_iou": 0.9751
+        },
+        "derived_iou": 0.9095
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4569,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -1, 0, 15, 15, 46.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4569,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -1, -1, 0, 15, 15, 46.5]
+          ]
+        }
+      ]
+    },
+    "house-24": {
+      "name": "old houses 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1446,
+        "width": 26,
+        "height": 29,
+        "offset": [
+          -14,
+          -5
+        ],
+        "footprint": 6.5,
+        "origin": [
+          5.75,
+          5.25
+        ],
+        "world_height": 16,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 4.5,
+          "fy": 10.5,
+          "x0": 5.75,
+          "y0": 5.25,
+          "height": 19,
+          "eaves": 11.2,
+          "roof": 5,
+          "footprint": [
+            4.5,
+            10.5
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9384,
+          "silhouette_iou": 0.9384
+        },
+        "derived_iou": 0.9088
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1446,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 5.75, 5.25, 0, 4.5, 10.5, 11.2],
+            ["wedge", 5.15, 4.65, 11.2, 5.7, 11.7, 7.8, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1446,
+          "ground_sprite": 1447,
+          "parts": [
+            ["box", 5.75, 5.25, 0, 4.5, 10.5, 11.2],
+            ["wedge", 5.15, 4.65, 11.2, 5.7, 11.7, 7.8, 3]
+          ]
+        }
+      ]
+    },
+    "house-26": {
+      "name": "houses 1 · dvě hmoty",
+      "measured": {
+        "sprite": 1506,
+        "width": 38,
+        "height": 24,
+        "offset": [
+          -16,
+          -1
+        ],
+        "footprint": 9.5,
+        "origin": [
+          1.25,
+          2.75
+        ],
+        "world_height": 5,
+        "template": "low",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 5.5,
+          "fy": 14,
+          "x0": 0.75,
+          "y0": 1.75,
+          "height": 4.5,
+          "eaves": 1,
+          "roof": 3,
+          "second": {
+            "x": 0,
+            "y": 0,
+            "z": 0.5,
+            "fx": 15.5,
+            "fy": 2,
+            "h": 2.25
+          },
+          "footprint": [
+            5.5,
+            14
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9011,
+          "silhouette_iou": 0.9159
+        },
+        "derived_iou": 0.8573
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1506,
+          "ground_sprite": 1505,
+          "parts": [
+            ["box", 0.75, 1.75, 0, 5.5, 14, 1],
+            ["wedge", 0.15, 1.15, 1, 6.7, 15.2, 3.5, 1],
+            ["box", 0, 0, 0.5, 15.5, 2, 2.25]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1506,
+          "ground_sprite": 1505,
+          "parts": [
+            ["box", 0.75, 1.75, 0, 5.5, 14, 1],
+            ["wedge", 0.15, 1.15, 1, 6.7, 15.2, 3.5, 1],
+            ["box", 0, 0, 0.5, 15.5, 2, 2.25]
+          ]
+        }
+      ]
+    },
+    "house-28": {
+      "name": "tall office block 2 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1450,
+        "width": 58,
+        "height": 74,
+        "offset": [
+          -25,
+          -43
+        ],
+        "footprint": 14.5,
+        "origin": [
+          0,
+          2
+        ],
+        "world_height": 45,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15,
+          "fy": 14,
+          "x0": -0.5,
+          "y0": 2,
+          "height": 45,
+          "eaves": 38,
+          "roof": 4,
+          "footprint": [
+            15,
+            14
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9464,
+          "silhouette_iou": 0.9464
+        },
+        "derived_iou": 0.9172
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1450,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, 2, 0, 15, 14, 38],
+            ["wedge", -1.1, 1.4, 38, 16.2, 15.2, 7, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1450,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.5, 2, 0, 15, 14, 38],
+            ["wedge", -1.1, 1.4, 38, 16.2, 15.2, 7, 2]
+          ]
+        }
+      ]
+    },
+    "house-32": {
+      "name": "stadium 2 · dvě hmoty",
+      "measured": {
+        "sprite": 1453,
+        "width": 62,
+        "height": 71,
+        "offset": [
+          -31,
+          -43
+        ],
+        "footprint": 15.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 40,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 14,
+          "fy": 14,
+          "x0": -2,
+          "y0": 2,
+          "height": 43.5,
+          "eaves": 1,
+          "roof": 1,
+          "second": {
+            "x": 0,
+            "y": 3,
+            "z": 21.75,
+            "fx": 2.5,
+            "fy": 12.5,
+            "h": 21.75
+          },
+          "footprint": [
+            14,
+            14
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.7601,
+          "silhouette_iou": 0.8099
+        },
+        "derived_iou": 0.6329
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1453,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, 2, 0, 14, 14, 1],
+            ["gable", -2.6, 1.4, 1, 15.2, 15.2, 42.5],
+            ["box", 0, 3, 21.75, 2.5, 12.5, 21.75]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1453,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -2, 2, 0, 14, 14, 1],
+            ["gable", -2.6, 1.4, 1, 15.2, 15.2, 42.5],
+            ["box", 0, 3, 21.75, 2.5, 12.5, 21.75]
+          ]
+        }
+      ]
+    },
+    "house-36": {
+      "name": "offices 1 · dvě hmoty",
+      "measured": {
+        "sprite": 1454,
+        "width": 19,
+        "height": 23,
+        "offset": [
+          -7,
+          -13
+        ],
+        "footprint": 4.75,
+        "origin": [
+          -0.38,
+          0.88
+        ],
+        "world_height": 13.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 1.75,
+          "fy": 4.75,
+          "x0": -0.38,
+          "y0": 0.88,
+          "height": 9.5,
+          "eaves": 9.95,
+          "roof": 1,
+          "second": {
+            "x": 4,
+            "y": 4,
+            "z": 4.25,
+            "fx": 2,
+            "fy": 14,
+            "h": 4.75
+          },
+          "footprint": [
+            1.75,
+            4.75
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9288,
+          "silhouette_iou": 0.9447
+        },
+        "derived_iou": 0.8753
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1454,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.38, 0.88, 0, 1.75, 4.75, 9.5],
+            ["box", 4, 4, 4.25, 2, 14, 4.75]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1454,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.38, 0.88, 0, 1.75, 4.75, 9.5],
+            ["box", 4, 4, 4.25, 2, 14, 4.75]
+          ]
+        }
+      ]
+    },
+    "house-40": {
+      "name": "shopping mall 1 · dvě hmoty",
+      "measured": {
+        "sprite": 1455,
+        "width": 30,
+        "height": 32,
+        "offset": [
+          -15,
+          -15
+        ],
+        "footprint": 7.5,
+        "origin": [
+          1,
+          1
+        ],
+        "world_height": 17,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 1,
+          "fy": 1,
+          "x0": 0,
+          "y0": 1,
+          "height": 12,
+          "eaves": 11.899999999999999,
+          "second": {
+            "x": 5,
+            "y": 8,
+            "z": 7,
+            "fx": 4,
+            "fy": 4.5,
+            "h": 6.5
+          },
+          "footprint": [
+            1,
+            1
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.8804,
+          "silhouette_iou": 0.9067
+        },
+        "derived_iou": 0.7622
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1455,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", 0, 1, 0, 1, 1, 11.9],
+            ["box", 5, 8, 7, 4, 4.5, 6.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1455,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", 0, 1, 0, 1, 1, 11.9],
+            ["box", 5, 8, 7, 4, 4.5, 6.5]
+          ]
+        }
+      ]
+    },
+    "house-44": {
+      "name": "flats 1 · dvě hmoty",
+      "measured": {
+        "sprite": 1456,
+        "width": 64,
+        "height": 79,
+        "offset": [
+          -31,
+          -48
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 47,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 14,
+          "fy": 4.5,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 35,
+          "eaves": 29.4,
+          "roof": 1,
+          "second": {
+            "x": -0.5,
+            "y": -1.5,
+            "z": 22.5,
+            "fx": 1.5,
+            "fy": 4,
+            "h": 19
+          },
+          "footprint": [
+            14,
+            4.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.8027,
+          "silhouette_iou": 0.834
+        },
+        "derived_iou": 0.5451
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1456,
+          "ground_sprite": 3981,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 14, 4.5, 29.4],
+            ["gable", -1.35, -0.85, 29.4, 15.2, 5.7, 5.6],
+            ["box", -0.5, -1.5, 22.5, 1.5, 4, 19]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1456,
+          "ground_sprite": 3981,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 14, 4.5, 29.4],
+            ["gable", -1.35, -0.85, 29.4, 15.2, 5.7, 5.6],
+            ["box", -0.5, -1.5, 22.5, 1.5, 4, 19]
+          ]
+        }
+      ]
+    },
+    "house-48": {
+      "name": "houses 2 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1457,
+        "width": 64,
+        "height": 64,
+        "offset": [
+          -31,
+          -33
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 32,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15,
+          "fy": 10,
+          "x0": -1.75,
+          "y0": 1.25,
+          "height": 27.5,
+          "eaves": 10.9,
+          "roof": 1,
+          "footprint": [
+            15,
+            10
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.7503,
+          "silhouette_iou": 0.7503
+        },
+        "derived_iou": 0.5623
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1457,
+          "ground_sprite": 3981,
+          "parts": [
+            ["box", -1.75, 1.25, 0, 15, 10, 10.9],
+            ["gable", -2.35, 0.65, 10.9, 16.2, 11.2, 16.6]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1457,
+          "ground_sprite": 3981,
+          "parts": [
+            ["box", -1.75, 1.25, 0, 15, 10, 10.9],
+            ["gable", -2.35, 0.65, 10.9, 16.2, 11.2, 16.6]
+          ]
+        }
+      ]
+    },
+    "house-52": {
+      "name": "tall office block 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1460,
+        "width": 52,
+        "height": 61,
+        "offset": [
+          -25,
+          -33
+        ],
+        "footprint": 13,
+        "origin": [
+          0.75,
+          1.25
+        ],
+        "world_height": 35,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 13,
+          "fy": 13,
+          "x0": 0.75,
+          "y0": 1.25,
+          "height": 34.5,
+          "eaves": 33.5,
+          "roof": 3,
+          "footprint": [
+            13,
+            13
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9813,
+          "silhouette_iou": 0.9813
+        },
+        "derived_iou": 0.9094
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1460,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 13, 13, 33.5],
+            ["wedge", 0.15, 0.65, 33.5, 14.2, 14.2, 1, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1460,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 13, 13, 33.5],
+            ["wedge", 0.15, 0.65, 33.5, 14.2, 14.2, 1, 1]
+          ]
+        }
+      ]
+    },
+    "house-56": {
+      "name": "houses 2 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1463,
+        "width": 64,
+        "height": 68,
+        "offset": [
+          -35,
+          -41
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 36,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16.5,
+          "fy": 15.5,
+          "x0": -1,
+          "y0": -2,
+          "height": 38,
+          "eaves": 35.2,
+          "roof": 4,
+          "footprint": [
+            16.5,
+            15.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9778,
+          "silhouette_iou": 0.9778
+        },
+        "derived_iou": 0.8304
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1463,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1, -2, 0, 16.5, 15.5, 35.2],
+            ["wedge", -1.6, -2.6, 35.2, 17.7, 16.7, 2.8, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1463,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -1, -2, 0, 16.5, 15.5, 35.2],
+            ["wedge", -1.6, -2.6, 35.2, 17.7, 16.7, 2.8, 2]
+          ]
+        }
+      ]
+    },
+    "house-60": {
+      "name": "church 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1466,
+        "width": 66,
+        "height": 68,
+        "offset": [
+          -28,
+          -41
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 36,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 14,
+          "fy": 17,
+          "x0": -2,
+          "y0": -1.5,
+          "height": 39,
+          "eaves": 19.7,
+          "roof": 3,
+          "footprint": [
+            14,
+            17
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.952,
+          "silhouette_iou": 0.952
+        },
+        "derived_iou": 0.7822
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1466,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -1.5, 0, 14, 17, 19.7],
+            ["wedge", -2.6, -2.1, 19.7, 15.2, 18.2, 19.3, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1466,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -2, -1.5, 0, 14, 17, 19.7],
+            ["wedge", -2.6, -2.1, 19.7, 15.2, 18.2, 19.3, 1]
+          ]
+        }
+      ]
+    },
+    "house-64": {
+      "name": "shops and offices 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1469,
+        "width": 66,
+        "height": 79,
+        "offset": [
+          -28,
+          -50
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -0.5
+        ],
+        "world_height": 47,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 14,
+          "fy": 17,
+          "x0": -1.5,
+          "y0": -1,
+          "height": 50,
+          "eaves": 19.4,
+          "roof": 3,
+          "footprint": [
+            14,
+            17
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8908,
+          "silhouette_iou": 0.8908
+        },
+        "derived_iou": 0.7776
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1469,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, -1, 0, 14, 17, 19.4],
+            ["wedge", -2.1, -1.6, 19.4, 15.2, 18.2, 30.6, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1469,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -1.5, -1, 0, 14, 17, 19.4],
+            ["wedge", -2.1, -1.6, 19.4, 15.2, 18.2, 30.6, 1]
+          ]
+        }
+      ]
+    },
+    "house-68": {
+      "name": "hotel 1 · dvě hmoty",
+      "measured": {
+        "sprite": 1472,
+        "width": 54,
+        "height": 115,
+        "offset": [
+          -25,
+          -88
+        ],
+        "footprint": 13.5,
+        "origin": [
+          -0.5,
+          0.5
+        ],
+        "world_height": 88,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 10.5,
+          "fy": 10.5,
+          "x0": -0.5,
+          "y0": 0.5,
+          "height": 92.5,
+          "eaves": 48.6,
+          "roof": 1,
+          "second": {
+            "x": 2.5,
+            "y": 7.5,
+            "z": 0,
+            "fx": 8,
+            "fy": 8.5,
+            "h": 44.75
+          },
+          "footprint": [
+            10.5,
+            10.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.8483,
+          "silhouette_iou": 0.861
+        },
+        "derived_iou": 0.7493
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1472,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, 0.5, 0, 10.5, 10.5, 48.6],
+            ["gable", -1.1, -0.1, 48.6, 11.7, 11.7, 43.9],
+            ["box", 2.5, 7.5, 0, 8, 8.5, 44.75]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1472,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.5, 0.5, 0, 10.5, 10.5, 48.6],
+            ["gable", -1.1, -0.1, 48.6, 11.7, 11.7, 43.9],
+            ["box", 2.5, 7.5, 0, 8, 8.5, 44.75]
+          ]
+        }
+      ]
+    },
+    "house-72": {
+      "name": "tall office block 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1475,
+        "width": 48,
+        "height": 44,
+        "offset": [
+          -23,
+          -20
+        ],
+        "footprint": 12,
+        "origin": [
+          -0.25,
+          0.25
+        ],
+        "world_height": 20,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 12,
+          "fy": 12,
+          "x0": -0.25,
+          "y0": 0.25,
+          "height": 20.5,
+          "eaves": 16,
+          "roof": 3,
+          "footprint": [
+            12,
+            12
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.946,
+          "silhouette_iou": 0.946
+        },
+        "derived_iou": 0.8952
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1475,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.25, 0.25, 0, 12, 12, 16],
+            ["wedge", -0.85, -0.35, 16, 13.2, 13.2, 4.5, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1475,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.25, 0.25, 0, 12, 12, 16],
+            ["wedge", -0.85, -0.35, 16, 13.2, 13.2, 4.5, 1]
+          ]
+        }
+      ]
+    },
+    "house-76": {
+      "name": "tall office block 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1478,
+        "width": 65,
+        "height": 76,
+        "offset": [
+          -28,
+          -47
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -0.5
+        ],
+        "world_height": 44,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 14.5,
+          "fy": 17,
+          "x0": -2,
+          "y0": -1,
+          "height": 44.5,
+          "eaves": 26.8,
+          "roof": 3,
+          "footprint": [
+            14.5,
+            17
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9648,
+          "silhouette_iou": 0.9648
+        },
+        "derived_iou": 0.8266
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1478,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -2, -1, 0, 14.5, 17, 26.8],
+            ["wedge", -2.6, -1.6, 26.8, 15.7, 18.2, 17.7, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1478,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -2, -1, 0, 14.5, 17, 26.8],
+            ["wedge", -2.6, -1.6, 26.8, 15.7, 18.2, 17.7, 1]
+          ]
+        }
+      ]
+    },
+    "house-80": {
+      "name": "houses 2 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1483,
+        "width": 64,
+        "height": 23,
+        "offset": [
+          -31,
+          -2
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": -9,
+        "template": "slab",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 16.5,
+          "x0": -2,
+          "y0": -1.5,
+          "height": 8.5,
+          "eaves": 4,
+          "footprint": [
+            16,
+            16.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.8795,
+          "silhouette_iou": 0.8795
+        },
+        "derived_iou": 0.7728
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1483,
+          "ground_sprite": 1479,
+          "parts": [
+            ["box", -2, -1.5, 0, 16, 16.5, 4],
+            ["hip", -2.6, -2.1, 4, 17.2, 17.7, 4.5, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1483,
+          "ground_sprite": 1479,
+          "parts": [
+            ["box", -2, -1.5, 0, 16, 16.5, 4],
+            ["hip", -2.6, -2.1, 4, 17.2, 17.7, 4.5, 2]
+          ]
+        }
+      ]
+    },
+    "house-84": {
+      "name": "houses 2 · dvě hmoty",
+      "measured": {
+        "sprite": 1484,
+        "width": 38,
+        "height": 40,
+        "offset": [
+          -17,
+          -9
+        ],
+        "footprint": 9.5,
+        "origin": [
+          5.5,
+          6.5
+        ],
+        "world_height": 21,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 9.5,
+          "fy": 9.5,
+          "x0": 5,
+          "y0": 6.5,
+          "height": 21,
+          "eaves": 11.2,
+          "roof": 1,
+          "second": {
+            "x": 0,
+            "y": 4,
+            "z": 1.5,
+            "fx": 3.5,
+            "fy": 1,
+            "h": 11
+          },
+          "footprint": [
+            9.5,
+            9.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.913,
+          "silhouette_iou": 0.9337
+        },
+        "derived_iou": 0.8545
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1484,
+          "ground_sprite": 1480,
+          "parts": [
+            ["box", 5, 6.5, 0, 9.5, 9.5, 11.2],
+            ["gable", 4.4, 5.9, 11.2, 10.7, 10.7, 9.8],
+            ["box", 0, 4, 1.5, 3.5, 1, 11]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1484,
+          "ground_sprite": 1480,
+          "parts": [
+            ["box", 5, 6.5, 0, 9.5, 9.5, 11.2],
+            ["gable", 4.4, 5.9, 11.2, 10.7, 10.7, 9.8],
+            ["box", 0, 4, 1.5, 3.5, 1, 11]
+          ]
+        }
+      ]
+    },
+    "house-88": {
+      "name": "rohový díl tribuny se stříškou · ručně",
+      "measured": {
+        "sprite": 1485,
+        "width": 32,
+        "height": 40,
+        "offset": [
+          -19,
+          -9
+        ],
+        "footprint": 8,
+        "origin": [
+          8.25,
+          6.75
+        ],
+        "world_height": 24,
+        "template": "block-and-roof",
+        "authored": true,
+        "masses": 2,
+        "fitted": {
+          "f": 7.5,
+          "fy": 9,
+          "x0": 8.25,
+          "y0": 6.75,
+          "height": 24.5,
+          "eaves": 16.799999999999997,
+          "roof": 5,
+          "footprint": [
+            7.5,
+            9
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9081,
+          "silhouette_iou": 0.8237
+        },
+        "derived_iou": 0.8936
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1485,
+          "ground_sprite": 1481,
+          "parts": [
+            ["box", 4, 4, 0, 8, 8, 10],
+            ["box", 3, 3, 14, 10, 10, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1485,
+          "ground_sprite": 1481,
+          "parts": [
+            ["box", 4, 4, 0, 8, 8, 10],
+            ["box", 3, 3, 14, 10, 10, 2]
+          ]
+        }
+      ]
+    },
+    "house-92": {
+      "name": "houses 2 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1486,
+        "width": 62,
+        "height": 18,
+        "offset": [
+          -30,
+          7
+        ],
+        "footprint": 15.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": -13,
+        "template": "slab",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 1,
+          "fy": 11,
+          "x0": 0,
+          "y0": 2,
+          "height": 0,
+          "eaves": 0.5,
+          "footprint": [
+            1,
+            11
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9612,
+          "silhouette_iou": 0.9612
+        },
+        "derived_iou": 0.843
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1486,
+          "ground_sprite": 1482,
+          "parts": [
+            ["box", 0, 2, 0, 1, 11, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1486,
+          "ground_sprite": 1482,
+          "parts": [
+            ["box", 0, 2, 0, 1, 11, 1]
+          ]
+        }
+      ]
+    },
+    "house-96": {
+      "name": "houses 2 · dvě hmoty",
+      "measured": {
+        "sprite": 1492,
+        "width": 30,
+        "height": 28,
+        "offset": [
+          -17,
+          -5
+        ],
+        "footprint": 7.5,
+        "origin": [
+          4.5,
+          3.5
+        ],
+        "world_height": 13,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 12,
+          "fy": 13,
+          "x0": 4,
+          "y0": 3,
+          "height": 12.5,
+          "eaves": 12.6,
+          "roof": 4,
+          "second": {
+            "x": 0,
+            "y": 12,
+            "z": 0,
+            "fx": 4,
+            "fy": 4,
+            "h": 4.25
+          },
+          "footprint": [
+            12,
+            13
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.8874,
+          "silhouette_iou": 0.9107
+        },
+        "derived_iou": 0.8062
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1492,
+          "ground_sprite": 1491,
+          "parts": [
+            ["box", 4, 3, 0, 12, 13, 12.5],
+            ["box", 0, 12, 0, 4, 4, 4.25]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1492,
+          "ground_sprite": 1491,
+          "parts": [
+            ["box", 4, 3, 0, 12, 13, 12.5],
+            ["box", 0, 12, 0, 4, 4, 4.25]
+          ]
+        }
+      ]
+    },
+    "house-97": {
+      "name": "houses 2 · dvě hmoty",
+      "measured": {
+        "sprite": 1494,
+        "width": 28,
+        "height": 27,
+        "offset": [
+          -14,
+          -7
+        ],
+        "footprint": 7,
+        "origin": [
+          3,
+          3
+        ],
+        "world_height": 13,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 12.5,
+          "fy": 12,
+          "x0": 3.5,
+          "y0": 3,
+          "height": 14.5,
+          "eaves": 8.1,
+          "roof": 1,
+          "second": {
+            "x": 2.5,
+            "y": 4.5,
+            "z": 6.75,
+            "fx": 8,
+            "fy": 4,
+            "h": 7.25
+          },
+          "footprint": [
+            12.5,
+            12
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.8835,
+          "silhouette_iou": 0.9172
+        },
+        "derived_iou": 0.825
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1494,
+          "ground_sprite": 1493,
+          "parts": [
+            ["box", 3.5, 3, 0, 12.5, 12, 8.1],
+            ["gable", 2.9, 2.4, 8.1, 13.7, 13.2, 6.4],
+            ["box", 2.5, 4.5, 6.75, 8, 4, 7.25]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1494,
+          "ground_sprite": 1493,
+          "parts": [
+            ["box", 3.5, 3, 0, 12.5, 12, 8.1],
+            ["gable", 2.9, 2.4, 8.1, 13.7, 13.2, 6.4],
+            ["box", 2.5, 4.5, 6.75, 8, 4, 7.25]
+          ]
+        }
+      ]
+    },
+    "house-98": {
+      "name": "tall office block 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1488,
+        "width": 26,
+        "height": 28,
+        "offset": [
+          -18,
+          -5
+        ],
+        "footprint": 6.5,
+        "origin": [
+          6.25,
+          3.75
+        ],
+        "world_height": 15,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 6.5,
+          "fy": 12.5,
+          "x0": 7.75,
+          "y0": 3.25,
+          "height": 15.5,
+          "eaves": 6.5,
+          "roof": 3,
+          "footprint": [
+            6.5,
+            12.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.8798,
+          "silhouette_iou": 0.8798
+        },
+        "derived_iou": 0.8481
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1488,
+          "ground_sprite": 1487,
+          "parts": [
+            ["box", 7.75, 3.25, 0, 6.5, 12.5, 6.5],
+            ["wedge", 7.15, 2.65, 6.5, 7.7, 13.7, 9, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1488,
+          "ground_sprite": 1487,
+          "parts": [
+            ["box", 7.75, 3.25, 0, 6.5, 12.5, 6.5],
+            ["wedge", 7.15, 2.65, 6.5, 7.7, 13.7, 9, 1]
+          ]
+        }
+      ]
+    },
+    "house-99": {
+      "name": "houses 2 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1490,
+        "width": 26,
+        "height": 28,
+        "offset": [
+          -8,
+          -4
+        ],
+        "footprint": 6.5,
+        "origin": [
+          4.25,
+          6.75
+        ],
+        "world_height": 15,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 11.5,
+          "fy": 9.5,
+          "x0": 4.25,
+          "y0": 6.25,
+          "height": 14.5,
+          "eaves": 11,
+          "roof": 4,
+          "footprint": [
+            11.5,
+            9.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.8923,
+          "silhouette_iou": 0.8923
+        },
+        "derived_iou": 0.8116
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1490,
+          "ground_sprite": 1489,
+          "parts": [
+            ["box", 4.25, 6.25, 0, 11.5, 9.5, 11],
+            ["wedge", 3.65, 5.65, 11, 12.7, 10.7, 3.5, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1490,
+          "ground_sprite": 1489,
+          "parts": [
+            ["box", 4.25, 6.25, 0, 11.5, 9.5, 11],
+            ["wedge", 3.65, 5.65, 11, 12.7, 10.7, 3.5, 2]
+          ]
+        }
+      ]
+    },
+    "house-100": {
+      "name": "houses 2 · dvě hmoty",
+      "measured": {
+        "sprite": 1496,
+        "width": 26,
+        "height": 29,
+        "offset": [
+          -14,
+          -10
+        ],
+        "footprint": 6.5,
+        "origin": [
+          3.25,
+          2.75
+        ],
+        "world_height": 16,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 7,
+          "fy": 5.5,
+          "x0": 3.25,
+          "y0": 3.25,
+          "height": 18,
+          "eaves": 7.7,
+          "roof": 1,
+          "second": {
+            "x": 2.5,
+            "y": 8,
+            "z": 0,
+            "fx": 8,
+            "fy": 8,
+            "h": 9
+          },
+          "footprint": [
+            7,
+            5.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9101,
+          "silhouette_iou": 0.9237
+        },
+        "derived_iou": 0.8605
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1496,
+          "ground_sprite": 1495,
+          "parts": [
+            ["box", 3.25, 3.25, 0, 7, 5.5, 7.7],
+            ["gable", 2.65, 2.65, 7.7, 8.2, 6.7, 10.3],
+            ["box", 2.5, 8, 0, 8, 8, 9]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1496,
+          "ground_sprite": 1495,
+          "parts": [
+            ["box", 3.25, 3.25, 0, 7, 5.5, 7.7],
+            ["gable", 2.65, 2.65, 7.7, 8.2, 6.7, 10.3],
+            ["box", 2.5, 8, 0, 8, 8, 9]
+          ]
+        }
+      ]
+    },
+    "house-104": {
+      "name": "shops and offices 1 · dvě hmoty",
+      "measured": {
+        "sprite": 1500,
+        "width": 36,
+        "height": 28,
+        "offset": [
+          -12,
+          -9
+        ],
+        "footprint": 9,
+        "origin": [
+          -1,
+          2
+        ],
+        "world_height": 10,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 17.5,
+          "fy": 8,
+          "x0": -1.5,
+          "y0": 2.5,
+          "height": 10,
+          "eaves": 7,
+          "second": {
+            "x": 0.5,
+            "y": 8,
+            "z": 0,
+            "fx": 8,
+            "fy": 8,
+            "h": 5
+          },
+          "footprint": [
+            17.5,
+            8
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9147,
+          "silhouette_iou": 0.934
+        },
+        "derived_iou": 0.8743
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1500,
+          "ground_sprite": 1499,
+          "parts": [
+            ["box", -1.5, 2.5, 0, 17.5, 8, 7],
+            ["hip", -2.1, 1.9, 7, 18.7, 9.2, 3, 2],
+            ["box", 0.5, 8, 0, 8, 8, 5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1500,
+          "ground_sprite": 1499,
+          "parts": [
+            ["box", -1.5, 2.5, 0, 17.5, 8, 7],
+            ["hip", -2.1, 1.9, 7, 18.7, 9.2, 3, 2],
+            ["box", 0.5, 8, 0, 8, 8, 5]
+          ]
+        }
+      ]
+    },
+    "house-105": {
+      "name": "shops and offices 1 · dvě hmoty",
+      "measured": {
+        "sprite": 1575,
+        "width": 32,
+        "height": 27,
+        "offset": [
+          -17,
+          -11
+        ],
+        "footprint": 8,
+        "origin": [
+          0.25,
+          -0.25
+        ],
+        "world_height": 11,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 4.5,
+          "fy": 8.5,
+          "x0": 0.25,
+          "y0": -0.75,
+          "height": 9.5,
+          "eaves": 10.2,
+          "second": {
+            "x": 0.5,
+            "y": 8,
+            "z": 0,
+            "fx": 8,
+            "fy": 8,
+            "h": 4.75
+          },
+          "footprint": [
+            4.5,
+            8.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.871,
+          "silhouette_iou": 0.9158
+        },
+        "derived_iou": 0.8441
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1575,
+          "ground_sprite": 1574,
+          "parts": [
+            ["box", 0.25, -0.75, 0, 4.5, 8.5, 9.5],
+            ["box", 0.5, 8, 0, 8, 8, 4.75]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1575,
+          "ground_sprite": 1574,
+          "parts": [
+            ["box", 0.25, -0.75, 0, 4.5, 8.5, 9.5],
+            ["box", 0.5, 8, 0, 8, 8, 4.75]
+          ]
+        }
+      ]
+    },
+    "house-106": {
+      "name": "tall office block 1 · dvě hmoty",
+      "measured": {
+        "sprite": 1512,
+        "width": 36,
+        "height": 28,
+        "offset": [
+          -18,
+          -8
+        ],
+        "footprint": 9,
+        "origin": [
+          1,
+          1
+        ],
+        "world_height": 10,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 14.5,
+          "fy": 15,
+          "x0": 1.5,
+          "y0": 1,
+          "height": 7,
+          "eaves": 6,
+          "second": {
+            "x": -0.5,
+            "y": 0,
+            "z": 3.5,
+            "fx": 8.5,
+            "fy": 2.5,
+            "h": 3.5
+          },
+          "footprint": [
+            14.5,
+            15
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.902,
+          "silhouette_iou": 0.9373
+        },
+        "derived_iou": 0.8608
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1512,
+          "ground_sprite": 1511,
+          "parts": [
+            ["box", 1.5, 1, 0, 14.5, 15, 6],
+            ["hip", 0.9, 0.4, 6, 15.7, 16.2, 1, 2],
+            ["box", -0.5, 0, 3.5, 8.5, 2.5, 3.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1512,
+          "ground_sprite": 1511,
+          "parts": [
+            ["box", 1.5, 1, 0, 14.5, 15, 6],
+            ["hip", 0.9, 0.4, 6, 15.7, 16.2, 1, 2],
+            ["box", -0.5, 0, 3.5, 8.5, 2.5, 3.5]
+          ]
+        }
+      ]
+    },
+    "house-107": {
+      "name": "statue 1 · dvě hmoty",
+      "measured": {
+        "sprite": 1518,
+        "width": 32,
+        "height": 27,
+        "offset": [
+          -12,
+          -9
+        ],
+        "footprint": 8,
+        "origin": [
+          0,
+          2
+        ],
+        "world_height": 11,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 16,
+          "fy": 5,
+          "x0": -0.5,
+          "y0": 2,
+          "height": 11,
+          "eaves": 0.7,
+          "second": {
+            "x": 0.5,
+            "y": 8,
+            "z": 0,
+            "fx": 8,
+            "fy": 8,
+            "h": 5.5
+          },
+          "footprint": [
+            16,
+            5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.8806,
+          "silhouette_iou": 0.9232
+        },
+        "derived_iou": 0.8445
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1518,
+          "ground_sprite": 1517,
+          "parts": [
+            ["box", -0.5, 2, 0, 16, 5, 0.7],
+            ["hip", -1.1, 1.4, 0.7, 17.2, 6.2, 10.3, 1.25],
+            ["box", 0.5, 8, 0, 8, 8, 5.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1518,
+          "ground_sprite": 1517,
+          "parts": [
+            ["box", -0.5, 2, 0, 16, 5, 0.7],
+            ["hip", -1.1, 1.4, 0.7, 17.2, 6.2, 10.3, 1.25],
+            ["box", 0.5, 8, 0, 8, 8, 5.5]
+          ]
+        }
+      ]
+    },
+    "house-108": {
+      "name": "teapot house 1 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1523,
+        "width": 40,
+        "height": 38,
+        "offset": [
+          -19,
+          -18
+        ],
+        "footprint": 10,
+        "origin": [
+          -0.25,
+          0.25
+        ],
+        "world_height": 18,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 10,
+          "fy": 10,
+          "x0": -0.25,
+          "y0": 0.25,
+          "height": 17.5,
+          "eaves": 16.6,
+          "roof": 3,
+          "footprint": [
+            10,
+            10
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.931,
+          "silhouette_iou": 0.931
+        },
+        "derived_iou": 0.8576
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1523,
+          "ground_sprite": 1522,
+          "parts": [
+            ["box", -0.25, 0.25, 0, 10, 10, 16.6],
+            ["wedge", -0.85, -0.35, 16.6, 11.2, 11.2, 0.9, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1523,
+          "ground_sprite": 1522,
+          "parts": [
+            ["box", -0.25, 0.25, 0, 10, 10, 16.6],
+            ["wedge", -0.85, -0.35, 16.6, 11.2, 11.2, 0.9, 1]
+          ]
+        }
+      ]
+    },
+    "house-110": {
+      "name": "house 110 · dvě hmoty",
+      "measured": {
+        "sprite": 1529,
+        "width": 45,
+        "height": 46,
+        "offset": [
+          -22,
+          -20
+        ],
+        "footprint": 11.25,
+        "origin": [
+          1.63,
+          1.88
+        ],
+        "world_height": 23.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 11.25,
+          "fy": 11.25,
+          "x0": 1.63,
+          "y0": 1.88,
+          "height": 24,
+          "eaves": 20.95,
+          "roof": 3,
+          "second": {
+            "x": 8,
+            "y": 7.5,
+            "z": 12,
+            "fx": 1,
+            "fy": 16,
+            "h": 9
+          },
+          "footprint": [
+            11.25,
+            11.25
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9139,
+          "silhouette_iou": 0.9288
+        },
+        "derived_iou": 0.8719
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1529,
+          "ground_sprite": 1528,
+          "parts": [
+            ["box", 1.63, 1.88, 0, 11.25, 11.25, 20.95],
+            ["wedge", 1.03, 1.28, 20.95, 12.45, 12.45, 3.05, 1],
+            ["box", 8, 7.5, 12, 1, 16, 9]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1529,
+          "ground_sprite": 1528,
+          "parts": [
+            ["box", 1.63, 1.88, 0, 11.25, 11.25, 20.95],
+            ["wedge", 1.03, 1.28, 20.95, 12.45, 12.45, 3.05, 1],
+            ["box", 8, 7.5, 12, 1, 16, 9]
+          ]
+        }
+      ]
+    },
+    "house-112": {
+      "name": "house 112 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1535,
+        "width": 53,
+        "height": 102,
+        "offset": [
+          -27,
+          -75
+        ],
+        "footprint": 13.25,
+        "origin": [
+          0.38,
+          0.13
+        ],
+        "world_height": 75.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 11.25,
+          "fy": 12.75,
+          "x0": 0.38,
+          "y0": 0.13,
+          "height": 77.5,
+          "eaves": 72.85,
+          "footprint": [
+            11.25,
+            12.75
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9576,
+          "silhouette_iou": 0.9576
+        },
+        "derived_iou": 0.9037
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1535,
+          "ground_sprite": 1534,
+          "parts": [
+            ["box", 0.38, 0.13, 0, 11.25, 12.75, 72.85],
+            ["hip", -0.22, -0.47, 72.85, 12.45, 13.95, 4.65, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1535,
+          "ground_sprite": 1534,
+          "parts": [
+            ["box", 0.38, 0.13, 0, 11.25, 12.75, 72.85],
+            ["hip", -0.22, -0.47, 72.85, 12.45, 13.95, 4.65, 2]
+          ]
+        }
+      ]
+    },
+    "house-114": {
+      "name": "house 114 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1551,
+        "width": 56,
+        "height": 97,
+        "offset": [
+          -25,
+          -69
+        ],
+        "footprint": 14,
+        "origin": [
+          -0.75,
+          0.75
+        ],
+        "world_height": 69,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 14,
+          "fy": 14,
+          "x0": -0.75,
+          "y0": 0.75,
+          "height": 71.5,
+          "eaves": 66.8,
+          "footprint": [
+            14,
+            14
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9476,
+          "silhouette_iou": 0.9476
+        },
+        "derived_iou": 0.91
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1551,
+          "ground_sprite": 1550,
+          "parts": [
+            ["box", -0.75, 0.75, 0, 14, 14, 66.8],
+            ["hip", -1.35, 0.15, 66.8, 15.2, 15.2, 4.7, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1551,
+          "ground_sprite": 1550,
+          "parts": [
+            ["box", -0.75, 0.75, 0, 14, 14, 66.8],
+            ["hip", -1.35, 0.15, 66.8, 15.2, 15.2, 4.7, 2]
+          ]
+        }
+      ]
+    },
+    "house-116": {
+      "name": "house 116 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1537,
+        "width": 66,
+        "height": 71,
+        "offset": [
+          -32,
+          -40
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 39,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15.5,
+          "fy": 16.5,
+          "x0": -0.5,
+          "y0": -0.5,
+          "height": 38.5,
+          "eaves": 29.8,
+          "roof": 3,
+          "footprint": [
+            15.5,
+            16.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9549,
+          "silhouette_iou": 0.9549
+        },
+        "derived_iou": 0.9169
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1537,
+          "ground_sprite": 1536,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15.5, 16.5, 29.8],
+            ["wedge", -1.1, -1.1, 29.8, 16.7, 17.7, 8.7, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1537,
+          "ground_sprite": 1536,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15.5, 16.5, 29.8],
+            ["wedge", -1.1, -1.1, 29.8, 16.7, 17.7, 8.7, 1]
+          ]
+        }
+      ]
+    },
+    "house-118": {
+      "name": "house 118 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1539,
+        "width": 66,
+        "height": 87,
+        "offset": [
+          -32,
+          -56
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 55,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15.5,
+          "fy": 16.5,
+          "x0": -0.5,
+          "y0": -0.5,
+          "height": 54.5,
+          "eaves": 34,
+          "roof": 3,
+          "footprint": [
+            15.5,
+            16.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9557,
+          "silhouette_iou": 0.9557
+        },
+        "derived_iou": 0.8897
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1539,
+          "ground_sprite": 1538,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15.5, 16.5, 34],
+            ["wedge", -1.1, -1.1, 34, 16.7, 17.7, 20.5, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1539,
+          "ground_sprite": 1538,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15.5, 16.5, 34],
+            ["wedge", -1.1, -1.1, 34, 16.7, 17.7, 20.5, 1]
+          ]
+        }
+      ]
+    },
+    "house-120": {
+      "name": "house 120 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1545,
+        "width": 62,
+        "height": 83,
+        "offset": [
+          -30,
+          -55
+        ],
+        "footprint": 15.5,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 52,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 14.5,
+          "fy": 16.5,
+          "x0": -1,
+          "y0": -1.5,
+          "height": 53,
+          "eaves": 48.9,
+          "roof": 3,
+          "footprint": [
+            14.5,
+            16.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9539,
+          "silhouette_iou": 0.9539
+        },
+        "derived_iou": 0.8984
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1545,
+          "ground_sprite": 1544,
+          "parts": [
+            ["box", -1, -1.5, 0, 14.5, 16.5, 48.9],
+            ["wedge", -1.6, -2.1, 48.9, 15.7, 17.7, 4.1, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1545,
+          "ground_sprite": 1544,
+          "parts": [
+            ["box", -1, -1.5, 0, 14.5, 16.5, 48.9],
+            ["wedge", -1.6, -2.1, 48.9, 15.7, 17.7, 4.1, 1]
+          ]
+        }
+      ]
+    },
+    "house-124": {
+      "name": "house 124 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1553,
+        "width": 54,
+        "height": 53,
+        "offset": [
+          -25,
+          -24
+        ],
+        "footprint": 13.5,
+        "origin": [
+          0.5,
+          1.5
+        ],
+        "world_height": 26,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 13.5,
+          "fy": 13.5,
+          "x0": 0.5,
+          "y0": 1.5,
+          "height": 24.5,
+          "eaves": 18.2,
+          "roof": 3,
+          "footprint": [
+            13.5,
+            13.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9208,
+          "silhouette_iou": 0.9208
+        },
+        "derived_iou": 0.9194
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1553,
+          "ground_sprite": 1552,
+          "parts": [
+            ["box", 0.5, 1.5, 0, 13.5, 13.5, 18.2],
+            ["wedge", -0.1, 0.9, 18.2, 14.7, 14.7, 6.3, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1553,
+          "ground_sprite": 1552,
+          "parts": [
+            ["box", 0.5, 1.5, 0, 13.5, 13.5, 18.2],
+            ["wedge", -0.1, 0.9, 18.2, 14.7, 14.7, 6.3, 1]
+          ]
+        }
+      ]
+    },
+    "house-128": {
+      "name": "house 128 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1558,
+        "width": 64,
+        "height": 43,
+        "offset": [
+          -31,
+          -22
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": 11,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 3,
+          "fy": 15.5,
+          "x0": -2,
+          "y0": -2,
+          "height": 18.5,
+          "eaves": 0.7,
+          "roof": 3,
+          "footprint": [
+            3,
+            15.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.935,
+          "silhouette_iou": 0.935
+        },
+        "derived_iou": 0.6479
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1558,
+          "ground_sprite": 1554,
+          "parts": [
+            ["box", -2, -2, 0, 3, 15.5, 0.7],
+            ["wedge", -2.6, -2.6, 0.7, 4.2, 16.7, 17.8, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1558,
+          "ground_sprite": 1554,
+          "parts": [
+            ["box", -2, -2, 0, 3, 15.5, 0.7],
+            ["wedge", -2.6, -2.6, 0.7, 4.2, 16.7, 17.8, 1]
+          ]
+        }
+      ]
+    },
+    "house-132": {
+      "name": "house 132 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1559,
+        "width": 41,
+        "height": 50,
+        "offset": [
+          -10,
+          -23
+        ],
+        "footprint": 10.25,
+        "origin": [
+          0.63,
+          5.88
+        ],
+        "world_height": 29.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 5.25,
+          "fy": 9.75,
+          "x0": 0.63,
+          "y0": 6.38,
+          "height": 27.5,
+          "eaves": 23.65,
+          "footprint": [
+            5.25,
+            9.75
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9369,
+          "silhouette_iou": 0.9369
+        },
+        "derived_iou": 0.8537
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1559,
+          "ground_sprite": 1555,
+          "parts": [
+            ["box", 0.63, 6.38, 0, 5.25, 9.75, 23.65],
+            ["hip", 0.03, 5.78, 23.65, 6.45, 10.95, 3.85, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1559,
+          "ground_sprite": 1555,
+          "parts": [
+            ["box", 0.63, 6.38, 0, 5.25, 9.75, 23.65],
+            ["hip", 0.03, 5.78, 23.65, 6.45, 10.95, 3.85, 2]
+          ]
+        }
+      ]
+    },
+    "house-136": {
+      "name": "house 136 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1560,
+        "width": 56,
+        "height": 46,
+        "offset": [
+          -29,
+          -15
+        ],
+        "footprint": 14,
+        "origin": [
+          1.75,
+          1.25
+        ],
+        "world_height": 18,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 13,
+          "fy": 1,
+          "x0": 1.25,
+          "y0": 0.75,
+          "height": 22.5,
+          "eaves": 0.6,
+          "roof": 5,
+          "footprint": [
+            13,
+            1
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9076,
+          "silhouette_iou": 0.9076
+        },
+        "derived_iou": 0.7014
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1560,
+          "ground_sprite": 1556,
+          "parts": [
+            ["box", 1.25, 0.75, 0, 13, 1, 0.6],
+            ["wedge", 0.65, 0.15, 0.6, 14.2, 2.2, 21.9, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1560,
+          "ground_sprite": 1556,
+          "parts": [
+            ["box", 1.25, 0.75, 0, 13, 1, 0.6],
+            ["wedge", 0.65, 0.15, 0.6, 14.2, 2.2, 21.9, 3]
+          ]
+        }
+      ]
+    },
+    "house-140": {
+      "name": "přístřešek na sloupcích · ručně",
+      "measured": {
+        "sprite": 1561,
+        "width": 54,
+        "height": 28,
+        "offset": [
+          -30,
+          2
+        ],
+        "footprint": 13.5,
+        "origin": [
+          2.25,
+          0.75
+        ],
+        "world_height": 1,
+        "template": "low",
+        "authored": true,
+        "masses": 5,
+        "fitted": {
+          "f": 13.5,
+          "fy": 15,
+          "x0": -0.25,
+          "y0": 0.75,
+          "height": 1,
+          "eaves": 0.7,
+          "footprint": [
+            13.5,
+            15
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9688,
+          "silhouette_iou": 0.7975
+        },
+        "derived_iou": 0.9394
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1561,
+          "ground_sprite": 1557,
+          "parts": [
+            ["box", 1.5, 1.5, 0, 1.6, 1.6, 4],
+            ["box", 11.5, 1.5, 0, 1.6, 1.6, 4],
+            ["box", 1.5, 11.5, 0, 1.6, 1.6, 4],
+            ["box", 11.5, 11.5, 0, 1.6, 1.6, 4],
+            ["box", 0.5, 0.5, 4, 14, 14, 1.6]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1561,
+          "ground_sprite": 1557,
+          "parts": [
+            ["box", 1.5, 1.5, 0, 1.6, 1.6, 4],
+            ["box", 11.5, 1.5, 0, 1.6, 1.6, 4],
+            ["box", 1.5, 11.5, 0, 1.6, 1.6, 4],
+            ["box", 11.5, 11.5, 0, 1.6, 1.6, 4],
+            ["box", 0.5, 0.5, 4, 14, 14, 1.6]
+          ]
+        }
+      ]
+    },
+    "house-144": {
+      "name": "house 144 · dohledaný půdorys",
+      "measured": {
+        "sprite": 1563,
+        "width": 37,
+        "height": 132,
+        "offset": [
+          -18,
+          -108
+        ],
+        "footprint": 9.25,
+        "origin": [
+          2.63,
+          2.88
+        ],
+        "world_height": 113.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 9.25,
+          "fy": 9.25,
+          "x0": 2.63,
+          "y0": 2.88,
+          "height": 91,
+          "eaves": 69.95,
+          "roof": 5,
+          "footprint": [
+            9.25,
+            9.25
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.4932,
+          "silhouette_iou": 0.4932
+        },
+        "derived_iou": 0.4258
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1563,
+          "ground_sprite": 1562,
+          "parts": [
+            ["box", 2.63, 2.88, 0, 9.25, 9.25, 69.95],
+            ["wedge", 2.03, 2.28, 69.95, 10.45, 10.45, 21.05, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1563,
+          "ground_sprite": 1564,
+          "parts": [
+            ["box", 2.63, 2.88, 0, 9.25, 9.25, 69.95],
+            ["wedge", 2.03, 2.28, 69.95, 10.45, 10.45, 21.05, 3]
+          ]
+        }
+      ]
+    },
+    "house-148": {
+      "name": "house 148 · dvě hmoty",
+      "measured": {
+        "sprite": 1567,
+        "width": 36,
+        "height": 28,
+        "offset": [
+          -12,
+          -9
+        ],
+        "footprint": 9,
+        "origin": [
+          -1,
+          2
+        ],
+        "world_height": 10,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 17.5,
+          "fy": 8,
+          "x0": -1.5,
+          "y0": 2.5,
+          "height": 10,
+          "eaves": 7,
+          "second": {
+            "x": 0.5,
+            "y": 8,
+            "z": 0,
+            "fx": 8,
+            "fy": 8,
+            "h": 5
+          },
+          "footprint": [
+            17.5,
+            8
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9191,
+          "silhouette_iou": 0.9426
+        },
+        "derived_iou": 0.8788
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1567,
+          "ground_sprite": 1566,
+          "parts": [
+            ["box", -1.5, 2.5, 0, 17.5, 8, 7],
+            ["hip", -2.1, 1.9, 7, 18.7, 9.2, 3, 2],
+            ["box", 0.5, 8, 0, 8, 8, 5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1567,
+          "ground_sprite": 1566,
+          "parts": [
+            ["box", -1.5, 2.5, 0, 17.5, 8, 7],
+            ["hip", -2.1, 1.9, 7, 18.7, 9.2, 3, 2],
+            ["box", 0.5, 8, 0, 8, 8, 5]
+          ]
+        }
+      ]
+    },
+    "house-150": {
+      "name": "house 150 · dvě hmoty",
+      "measured": {
+        "sprite": 1569,
+        "width": 26,
+        "height": 29,
+        "offset": [
+          -14,
+          -10
+        ],
+        "footprint": 6.5,
+        "origin": [
+          3.25,
+          2.75
+        ],
+        "world_height": 16,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 7,
+          "fy": 5.5,
+          "x0": 3.25,
+          "y0": 3.25,
+          "height": 18,
+          "eaves": 7.7,
+          "roof": 1,
+          "second": {
+            "x": 2.5,
+            "y": 8,
+            "z": 0,
+            "fx": 8,
+            "fy": 8,
+            "h": 9
+          },
+          "footprint": [
+            7,
+            5.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9101,
+          "silhouette_iou": 0.9237
+        },
+        "derived_iou": 0.8605
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 1569,
+          "ground_sprite": 1568,
+          "parts": [
+            ["box", 3.25, 3.25, 0, 7, 5.5, 7.7],
+            ["gable", 2.65, 2.65, 7.7, 8.2, 6.7, 10.3],
+            ["box", 2.5, 8, 0, 8, 8, 9]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 1569,
+          "ground_sprite": 1568,
+          "parts": [
+            ["box", 3.25, 3.25, 0, 7, 5.5, 7.7],
+            ["gable", 2.65, 2.65, 7.7, 8.2, 6.7, 10.3],
+            ["box", 2.5, 8, 0, 8, 8, 9]
+          ]
+        }
+      ]
+    },
+    "house-152": {
+      "name": "house 152 · dvě hmoty",
+      "measured": {
+        "sprite": 4571,
+        "width": 36,
+        "height": 28,
+        "offset": [
+          -12,
+          -9
+        ],
+        "footprint": 9,
+        "origin": [
+          -1,
+          2
+        ],
+        "world_height": 10,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 4.5,
+          "fy": 9,
+          "x0": -1,
+          "y0": 2,
+          "height": 10,
+          "eaves": 0.5,
+          "second": {
+            "x": 4,
+            "y": 4,
+            "z": 5,
+            "fx": 14.5,
+            "fy": 2,
+            "h": 5
+          },
+          "footprint": [
+            4.5,
+            9
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.8992,
+          "silhouette_iou": 0.9362
+        },
+        "derived_iou": 0.8867
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4571,
+          "ground_sprite": 4570,
+          "parts": [
+            ["box", -1, 2, 0, 4.5, 9, 0.5],
+            ["hip", -1.6, 1.4, 0.5, 5.7, 10.2, 9.5, 1.125],
+            ["box", 4, 4, 5, 14.5, 2, 5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4571,
+          "ground_sprite": 4570,
+          "parts": [
+            ["box", -1, 2, 0, 4.5, 9, 0.5],
+            ["hip", -1.6, 1.4, 0.5, 5.7, 10.2, 9.5, 1.125],
+            ["box", 4, 4, 5, 14.5, 2, 5]
+          ]
+        }
+      ]
+    },
+    "house-154": {
+      "name": "house 154 · dvě hmoty",
+      "measured": {
+        "sprite": 4573,
+        "width": 26,
+        "height": 29,
+        "offset": [
+          -14,
+          -10
+        ],
+        "footprint": 6.5,
+        "origin": [
+          3.25,
+          2.75
+        ],
+        "world_height": 16,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 7,
+          "fy": 5.5,
+          "x0": 3.25,
+          "y0": 3.25,
+          "height": 18,
+          "eaves": 7.7,
+          "roof": 1,
+          "second": {
+            "x": 2.5,
+            "y": 8,
+            "z": 0,
+            "fx": 8,
+            "fy": 8,
+            "h": 9
+          },
+          "footprint": [
+            7,
+            5.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9101,
+          "silhouette_iou": 0.9237
+        },
+        "derived_iou": 0.8605
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4573,
+          "ground_sprite": 4572,
+          "parts": [
+            ["box", 3.25, 3.25, 0, 7, 5.5, 7.7],
+            ["gable", 2.65, 2.65, 7.7, 8.2, 6.7, 10.3],
+            ["box", 2.5, 8, 0, 8, 8, 9]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4573,
+          "ground_sprite": 4572,
+          "parts": [
+            ["box", 3.25, 3.25, 0, 7, 5.5, 7.7],
+            ["gable", 2.65, 2.65, 7.7, 8.2, 6.7, 10.3],
+            ["box", 2.5, 8, 0, 8, 8, 9]
+          ]
+        }
+      ]
+    },
+    "house-156": {
+      "name": "house 156 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4405,
+        "width": 49,
+        "height": 45,
+        "offset": [
+          -28,
+          -18
+        ],
+        "footprint": 12.25,
+        "origin": [
+          2.13,
+          0.38
+        ],
+        "world_height": 20.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 11.75,
+          "fy": 12.25,
+          "x0": 2.13,
+          "y0": 0.38,
+          "height": 20,
+          "eaves": 18.35,
+          "roof": 3,
+          "footprint": [
+            11.75,
+            12.25
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9622,
+          "silhouette_iou": 0.9622
+        },
+        "derived_iou": 0.8951
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4405,
+          "ground_sprite": 4404,
+          "parts": [
+            ["box", 2.13, 0.38, 0, 11.75, 12.25, 18.35],
+            ["wedge", 1.53, -0.22, 18.35, 12.95, 13.45, 1.65, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4405,
+          "ground_sprite": 4404,
+          "parts": [
+            ["box", 2.13, 0.38, 0, 11.75, 12.25, 18.35],
+            ["wedge", 1.53, -0.22, 18.35, 12.95, 13.45, 1.65, 1]
+          ]
+        }
+      ]
+    },
+    "house-160": {
+      "name": "obvodová zeď do písmene V u severního rohu · ručně",
+      "measured": {
+        "sprite": 4412,
+        "width": 64,
+        "height": 21,
+        "offset": [
+          -31,
+          -6
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          -1
+        ],
+        "world_height": -11,
+        "template": "slab",
+        "authored": true,
+        "masses": 2,
+        "fitted": {
+          "f": 16,
+          "fy": 17,
+          "x0": -2,
+          "y0": -2,
+          "height": 5,
+          "eaves": 1,
+          "second": {
+            "x": -0.5,
+            "y": 8,
+            "z": 6,
+            "fx": 8,
+            "fy": 8,
+            "h": 4
+          },
+          "footprint": [
+            16,
+            17
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.897,
+          "silhouette_iou": 0.8517
+        },
+        "derived_iou": 0.7767
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4412,
+          "ground_sprite": 4411,
+          "parts": [
+            ["box", 0, 0, 0, 15, 2, 5],
+            ["box", 0, 0, 0, 2, 15, 5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4412,
+          "ground_sprite": 4411,
+          "parts": [
+            ["box", 0, 0, 0, 15, 2, 5],
+            ["box", 0, 0, 0, 2, 15, 5]
+          ]
+        }
+      ]
+    },
+    "house-164": {
+      "name": "house 164 · dvě hmoty",
+      "measured": {
+        "sprite": 4414,
+        "width": 30,
+        "height": 28,
+        "offset": [
+          1,
+          -15
+        ],
+        "footprint": 7.5,
+        "origin": [
+          -1,
+          3
+        ],
+        "world_height": 13,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 5.5,
+          "fy": 10.5,
+          "x0": 0.5,
+          "y0": 4.5,
+          "height": 9,
+          "eaves": 9.1,
+          "second": {
+            "x": 0,
+            "y": 3,
+            "z": 7.5,
+            "fx": 2.5,
+            "fy": 1.5,
+            "h": 6
+          },
+          "footprint": [
+            5.5,
+            10.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9029,
+          "silhouette_iou": 0.9311
+        },
+        "derived_iou": 0.8444
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4414,
+          "ground_sprite": 4413,
+          "parts": [
+            ["box", 0.5, 4.5, 0, 5.5, 10.5, 9],
+            ["box", 0, 3, 7.5, 2.5, 1.5, 6]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4414,
+          "ground_sprite": 4413,
+          "parts": [
+            ["box", 0.5, 4.5, 0, 5.5, 10.5, 9],
+            ["box", 0, 3, 7.5, 2.5, 1.5, 6]
+          ]
+        }
+      ]
+    },
+    "house-168": {
+      "name": "nízká obvodová zeď podél jedné hrany · ručně",
+      "measured": {
+        "sprite": 4416,
+        "width": 29,
+        "height": 19,
+        "offset": [
+          -28,
+          -6
+        ],
+        "footprint": 7.25,
+        "origin": [
+          2.63,
+          -1
+        ],
+        "world_height": 4.5,
+        "template": "low",
+        "authored": true,
+        "masses": 1,
+        "fitted": {
+          "f": 10.75,
+          "fy": 16.25,
+          "x0": 2.13,
+          "y0": -0.5,
+          "height": 4,
+          "eaves": 3.15,
+          "roof": 3,
+          "footprint": [
+            10.75,
+            16.25
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9519,
+          "silhouette_iou": 0.9073
+        },
+        "derived_iou": 0.8907
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4416,
+          "ground_sprite": 4415,
+          "parts": [
+            ["box", 0, 0, 0, 15, 2, 5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4416,
+          "ground_sprite": 4415,
+          "parts": [
+            ["box", 0, 0, 0, 15, 2, 5]
+          ]
+        }
+      ]
+    },
+    "house-176": {
+      "name": "house 176 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4422,
+        "width": 38,
+        "height": 24,
+        "offset": [
+          -18,
+          -3
+        ],
+        "footprint": 9.5,
+        "origin": [
+          0.75,
+          1.25
+        ],
+        "world_height": 5,
+        "template": "low",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 7,
+          "fy": 14,
+          "x0": 1.75,
+          "y0": 0.75,
+          "height": 4.5,
+          "eaves": 3.5,
+          "roof": 5,
+          "footprint": [
+            7,
+            14
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9445,
+          "silhouette_iou": 0.9445
+        },
+        "derived_iou": 0.8926
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4422,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 1.75, 0.75, 0, 7, 14, 3.5],
+            ["wedge", 1.15, 0.15, 3.5, 8.2, 15.2, 1, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4422,
+          "ground_sprite": 4418,
+          "parts": [
+            ["box", 1.75, 0.75, 0, 7, 14, 3.5],
+            ["wedge", 1.15, 0.15, 3.5, 8.2, 15.2, 1, 3]
+          ]
+        }
+      ]
+    },
+    "house-184": {
+      "name": "house 184 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4426,
+        "width": 38,
+        "height": 24,
+        "offset": [
+          -18,
+          -3
+        ],
+        "footprint": 9.5,
+        "origin": [
+          0.75,
+          1.25
+        ],
+        "world_height": 5,
+        "template": "low",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 7,
+          "fy": 14,
+          "x0": 1.75,
+          "y0": 0.75,
+          "height": 4.5,
+          "eaves": 3.5,
+          "roof": 5,
+          "footprint": [
+            7,
+            14
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9445,
+          "silhouette_iou": 0.9445
+        },
+        "derived_iou": 0.8926
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4426,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 1.75, 0.75, 0, 7, 14, 3.5],
+            ["wedge", 1.15, 0.15, 3.5, 8.2, 15.2, 1, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4426,
+          "ground_sprite": 4418,
+          "parts": [
+            ["box", 1.75, 0.75, 0, 7, 14, 3.5],
+            ["wedge", 1.15, 0.15, 3.5, 8.2, 15.2, 1, 3]
+          ]
+        }
+      ]
+    },
+    "house-192": {
+      "name": "house 192 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4432,
+        "width": 36,
+        "height": 25,
+        "offset": [
+          -17,
+          -4
+        ],
+        "footprint": 9,
+        "origin": [
+          1.25,
+          1.75
+        ],
+        "world_height": 7,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 7.5,
+          "fy": 10.5,
+          "x0": 1.75,
+          "y0": 1.75,
+          "height": 7,
+          "eaves": 3.4,
+          "roof": 4,
+          "footprint": [
+            7.5,
+            10.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9486,
+          "silhouette_iou": 0.9486
+        },
+        "derived_iou": 0.9209
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4432,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 1.75, 1.75, 0, 7.5, 10.5, 3.4],
+            ["wedge", 1.15, 1.15, 3.4, 8.7, 11.7, 3.6, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4432,
+          "ground_sprite": 4428,
+          "parts": [
+            ["box", 1.75, 1.75, 0, 7.5, 10.5, 3.4],
+            ["wedge", 1.15, 1.15, 3.4, 8.7, 11.7, 3.6, 2]
+          ]
+        }
+      ]
+    },
+    "house-200": {
+      "name": "house 200 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4437,
+        "width": 56,
+        "height": 93,
+        "offset": [
+          -26,
+          -64
+        ],
+        "footprint": 14,
+        "origin": [
+          0,
+          1
+        ],
+        "world_height": 65,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 13,
+          "fy": 14,
+          "x0": 0,
+          "y0": 1,
+          "height": 62.5,
+          "eaves": 62.5,
+          "footprint": [
+            13,
+            14
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9551,
+          "silhouette_iou": 0.9551
+        },
+        "derived_iou": 0.9364
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4437,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 1, 0, 13, 14, 62.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4437,
+          "ground_sprite": 4434,
+          "parts": [
+            ["box", 0, 1, 0, 13, 14, 62.5]
+          ]
+        }
+      ]
+    },
+    "house-204": {
+      "name": "house 204 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4574,
+        "width": 56,
+        "height": 93,
+        "offset": [
+          -26,
+          -64
+        ],
+        "footprint": 14,
+        "origin": [
+          0,
+          1
+        ],
+        "world_height": 65,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 13,
+          "fy": 14,
+          "x0": 0,
+          "y0": 1,
+          "height": 62.5,
+          "eaves": 62.5,
+          "footprint": [
+            13,
+            14
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9551,
+          "silhouette_iou": 0.9551
+        },
+        "derived_iou": 0.9364
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4574,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 1, 0, 13, 14, 62.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4574,
+          "ground_sprite": 4434,
+          "parts": [
+            ["box", 0, 1, 0, 13, 14, 62.5]
+          ]
+        }
+      ]
+    },
+    "house-208": {
+      "name": "house 208 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4441,
+        "width": 53,
+        "height": 92,
+        "offset": [
+          -25,
+          -64
+        ],
+        "footprint": 13.25,
+        "origin": [
+          0.38,
+          1.13
+        ],
+        "world_height": 65.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 12.75,
+          "fy": 12.75,
+          "x0": 0.38,
+          "y0": 1.13,
+          "height": 65,
+          "eaves": 60.35,
+          "footprint": [
+            12.75,
+            12.75
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9272,
+          "silhouette_iou": 0.9272
+        },
+        "derived_iou": 0.9024
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4441,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.38, 1.13, 0, 12.75, 12.75, 60.35],
+            ["hip", -0.22, 0.53, 60.35, 13.95, 13.95, 4.65, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4441,
+          "ground_sprite": 4438,
+          "parts": [
+            ["box", 0.38, 1.13, 0, 12.75, 12.75, 60.35],
+            ["hip", -0.22, 0.53, 60.35, 13.95, 13.95, 4.65, 2]
+          ]
+        }
+      ]
+    },
+    "house-212": {
+      "name": "house 212 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4575,
+        "width": 53,
+        "height": 92,
+        "offset": [
+          -25,
+          -64
+        ],
+        "footprint": 13.25,
+        "origin": [
+          0.38,
+          1.13
+        ],
+        "world_height": 65.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 12.75,
+          "fy": 12.75,
+          "x0": 0.38,
+          "y0": 1.13,
+          "height": 65,
+          "eaves": 60.35,
+          "footprint": [
+            12.75,
+            12.75
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9278,
+          "silhouette_iou": 0.9278
+        },
+        "derived_iou": 0.9039
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4575,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.38, 1.13, 0, 12.75, 12.75, 60.35],
+            ["hip", -0.22, 0.53, 60.35, 13.95, 13.95, 4.65, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4575,
+          "ground_sprite": 4438,
+          "parts": [
+            ["box", 0.38, 1.13, 0, 12.75, 12.75, 60.35],
+            ["hip", -0.22, 0.53, 60.35, 13.95, 13.95, 4.65, 2]
+          ]
+        }
+      ]
+    },
+    "house-216": {
+      "name": "house 216 · dvě hmoty",
+      "measured": {
+        "sprite": 4445,
+        "width": 60,
+        "height": 117,
+        "offset": [
+          -31,
+          -87
+        ],
+        "footprint": 15,
+        "origin": [
+          0.25,
+          -0.25
+        ],
+        "world_height": 87,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 14.5,
+          "fy": 10.5,
+          "x0": 0.25,
+          "y0": -0.25,
+          "height": 86.5,
+          "eaves": 67.4,
+          "roof": 4,
+          "second": {
+            "x": -0.5,
+            "y": -0.5,
+            "z": 43.25,
+            "fx": 4,
+            "fy": 5.5,
+            "h": 43.25
+          },
+          "footprint": [
+            14.5,
+            10.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9131,
+          "silhouette_iou": 0.9244
+        },
+        "derived_iou": 0.8095
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4445,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.25, -0.25, 0, 14.5, 10.5, 67.4],
+            ["wedge", -0.35, -0.85, 67.4, 15.7, 11.7, 19.1, 2],
+            ["box", -0.5, -0.5, 43.25, 4, 5.5, 43.25]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4445,
+          "ground_sprite": 4442,
+          "parts": [
+            ["box", 0.25, -0.25, 0, 14.5, 10.5, 67.4],
+            ["wedge", -0.35, -0.85, 67.4, 15.7, 11.7, 19.1, 2],
+            ["box", -0.5, -0.5, 43.25, 4, 5.5, 43.25]
+          ]
+        }
+      ]
+    },
+    "house-220": {
+      "name": "house 220 · dvě hmoty",
+      "measured": {
+        "sprite": 4576,
+        "width": 59,
+        "height": 117,
+        "offset": [
+          -31,
+          -87
+        ],
+        "footprint": 14.75,
+        "origin": [
+          0.63,
+          -0.13
+        ],
+        "world_height": 87.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 14.25,
+          "fy": 10.75,
+          "x0": 0.63,
+          "y0": -0.13,
+          "height": 87,
+          "eaves": 65.75,
+          "roof": 4,
+          "second": {
+            "x": -0.5,
+            "y": 0,
+            "z": 42.5,
+            "fx": 4,
+            "fy": 4.5,
+            "h": 43.5
+          },
+          "footprint": [
+            14.25,
+            10.75
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.923,
+          "silhouette_iou": 0.9336
+        },
+        "derived_iou": 0.8253
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4576,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.63, -0.13, 0, 14.25, 10.75, 65.75],
+            ["wedge", 0.03, -0.73, 65.75, 15.45, 11.95, 21.25, 2],
+            ["box", -0.5, 0, 42.5, 4, 4.5, 43.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4576,
+          "ground_sprite": 4442,
+          "parts": [
+            ["box", 0.63, -0.13, 0, 14.25, 10.75, 65.75],
+            ["wedge", 0.03, -0.73, 65.75, 15.45, 11.95, 21.25, 2],
+            ["box", -0.5, 0, 42.5, 4, 4.5, 43.5]
+          ]
+        }
+      ]
+    },
+    "house-224": {
+      "name": "house 224 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4450,
+        "width": 30,
+        "height": 28,
+        "offset": [
+          -8,
+          -3
+        ],
+        "footprint": 7.5,
+        "origin": [
+          3.25,
+          6.75
+        ],
+        "world_height": 13,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 7.5,
+          "fy": 7.5,
+          "x0": 2.25,
+          "y0": 5.75,
+          "height": 15.5,
+          "eaves": 7.6,
+          "roof": 1,
+          "footprint": [
+            7.5,
+            7.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9509,
+          "silhouette_iou": 0.9509
+        },
+        "derived_iou": 0.9044
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4450,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 2.25, 5.75, 0, 7.5, 7.5, 7.6],
+            ["gable", 1.65, 5.15, 7.6, 8.7, 8.7, 7.9]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4450,
+          "ground_sprite": 4446,
+          "parts": [
+            ["box", 2.25, 5.75, 0, 7.5, 7.5, 7.6],
+            ["gable", 1.65, 5.15, 7.6, 8.7, 8.7, 7.9]
+          ]
+        }
+      ]
+    },
+    "house-226": {
+      "name": "house 226 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4456,
+        "width": 28,
+        "height": 27,
+        "offset": [
+          -8,
+          -9
+        ],
+        "footprint": 7,
+        "origin": [
+          0.5,
+          3.5
+        ],
+        "world_height": 13,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 6,
+          "fy": 7,
+          "x0": 1,
+          "y0": 4,
+          "height": 14.5,
+          "eaves": 7.1,
+          "roof": 4,
+          "footprint": [
+            6,
+            7
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9359,
+          "silhouette_iou": 0.9359
+        },
+        "derived_iou": 0.9083
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4456,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 1, 4, 0, 6, 7, 7.1],
+            ["wedge", 0.4, 3.4, 7.1, 7.2, 8.2, 7.4, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4456,
+          "ground_sprite": 4452,
+          "parts": [
+            ["box", 1, 4, 0, 6, 7, 7.1],
+            ["wedge", 0.4, 3.4, 7.1, 7.2, 8.2, 7.4, 2]
+          ]
+        }
+      ]
+    },
+    "house-232": {
+      "name": "house 232 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4461,
+        "width": 66,
+        "height": 68,
+        "offset": [
+          -31,
+          -37
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 36,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15.5,
+          "fy": 16.5,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 36,
+          "eaves": 13.7,
+          "footprint": [
+            15.5,
+            16.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.942,
+          "silhouette_iou": 0.942
+        },
+        "derived_iou": 0.9211
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4461,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15.5, 16.5, 13.7],
+            ["hip", -1.35, -0.85, 13.7, 16.7, 17.7, 22.3, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4461,
+          "ground_sprite": 4458,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15.5, 16.5, 13.7],
+            ["hip", -1.35, -0.85, 13.7, 16.7, 17.7, 22.3, 2]
+          ]
+        }
+      ]
+    },
+    "house-236": {
+      "name": "house 236 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4578,
+        "width": 66,
+        "height": 68,
+        "offset": [
+          -31,
+          -37
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 36,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15.5,
+          "fy": 16.5,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 36,
+          "eaves": 13.7,
+          "footprint": [
+            15.5,
+            16.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.942,
+          "silhouette_iou": 0.942
+        },
+        "derived_iou": 0.9211
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4578,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15.5, 16.5, 13.7],
+            ["hip", -1.35, -0.85, 13.7, 16.7, 17.7, 22.3, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4578,
+          "ground_sprite": 4458,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15.5, 16.5, 13.7],
+            ["hip", -1.35, -0.85, 13.7, 16.7, 17.7, 22.3, 2]
+          ]
+        }
+      ]
+    },
+    "house-240": {
+      "name": "house 240 · dvě hmoty",
+      "measured": {
+        "sprite": 4465,
+        "width": 53,
+        "height": 49,
+        "offset": [
+          -20,
+          -18
+        ],
+        "footprint": 13.25,
+        "origin": [
+          0.63,
+          3.75
+        ],
+        "world_height": 22.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 12.75,
+          "fy": 12.75,
+          "x0": 0.13,
+          "y0": 3.75,
+          "height": 23,
+          "eaves": 15.25,
+          "roof": 4,
+          "second": {
+            "x": 4,
+            "y": 0.5,
+            "z": 11,
+            "fx": 2.5,
+            "fy": 14,
+            "h": 11.5
+          },
+          "footprint": [
+            12.75,
+            12.75
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9145,
+          "silhouette_iou": 0.9288
+        },
+        "derived_iou": 0.8696
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4465,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.13, 3.75, 0, 12.75, 12.75, 15.25],
+            ["wedge", -0.47, 3.15, 15.25, 13.95, 13.95, 7.75, 2],
+            ["box", 4, 0.5, 11, 2.5, 14, 11.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4465,
+          "ground_sprite": 4462,
+          "parts": [
+            ["box", 0.13, 3.75, 0, 12.75, 12.75, 15.25],
+            ["wedge", -0.47, 3.15, 15.25, 13.95, 13.95, 7.75, 2],
+            ["box", 4, 0.5, 11, 2.5, 14, 11.5]
+          ]
+        }
+      ]
+    },
+    "house-244": {
+      "name": "house 244 · dvě hmoty",
+      "measured": {
+        "sprite": 4579,
+        "width": 54,
+        "height": 49,
+        "offset": [
+          -21,
+          -18
+        ],
+        "footprint": 13.5,
+        "origin": [
+          0.5,
+          3.5
+        ],
+        "world_height": 22,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 13,
+          "fy": 12.5,
+          "x0": 0,
+          "y0": 3.5,
+          "height": 22.5,
+          "eaves": 14.9,
+          "roof": 4,
+          "second": {
+            "x": 4,
+            "y": 0,
+            "z": 10.75,
+            "fx": 2.5,
+            "fy": 14,
+            "h": 11.25
+          },
+          "footprint": [
+            13,
+            12.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9176,
+          "silhouette_iou": 0.9345
+        },
+        "derived_iou": 0.8574
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4579,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0, 3.5, 0, 13, 12.5, 14.9],
+            ["wedge", -0.6, 2.9, 14.9, 14.2, 13.7, 7.6, 2],
+            ["box", 4, 0, 10.75, 2.5, 14, 11.25]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4579,
+          "ground_sprite": 4462,
+          "parts": [
+            ["box", 0, 3.5, 0, 13, 12.5, 14.9],
+            ["wedge", -0.6, 2.9, 14.9, 14.2, 13.7, 7.6, 2],
+            ["box", 4, 0, 10.75, 2.5, 14, 11.25]
+          ]
+        }
+      ]
+    },
+    "house-248": {
+      "name": "house 248 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4469,
+        "width": 36,
+        "height": 25,
+        "offset": [
+          -16,
+          -2
+        ],
+        "footprint": 9,
+        "origin": [
+          2,
+          3
+        ],
+        "world_height": 7,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 9,
+          "fy": 8,
+          "x0": 2,
+          "y0": 3,
+          "height": 7.5,
+          "eaves": 4.8999999999999995,
+          "roof": 1,
+          "footprint": [
+            9,
+            8
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9461,
+          "silhouette_iou": 0.9461
+        },
+        "derived_iou": 0.9263
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4469,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 2, 3, 0, 9, 8, 4.9],
+            ["gable", 1.4, 2.4, 4.9, 10.2, 9.2, 2.6]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4469,
+          "ground_sprite": 4466,
+          "parts": [
+            ["box", 2, 3, 0, 9, 8, 4.9],
+            ["gable", 1.4, 2.4, 4.9, 10.2, 9.2, 2.6]
+          ]
+        }
+      ]
+    },
+    "house-256": {
+      "name": "house 256 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4470,
+        "width": 65,
+        "height": 60,
+        "offset": [
+          -31,
+          -29
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 28,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15,
+          "fy": 17,
+          "x0": -1.25,
+          "y0": -1.25,
+          "height": 36.5,
+          "eaves": 19.599999999999998,
+          "roof": 5,
+          "footprint": [
+            15,
+            17
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9379,
+          "silhouette_iou": 0.9379
+        },
+        "derived_iou": 0.864
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4470,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -1.25, 0, 15, 17, 19.6],
+            ["wedge", -1.85, -1.85, 19.6, 16.2, 18.2, 16.9, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4470,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -1.25, 0, 15, 17, 19.6],
+            ["wedge", -1.85, -1.85, 19.6, 16.2, 18.2, 16.9, 3]
+          ]
+        }
+      ]
+    },
+    "house-260": {
+      "name": "house 260 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4582,
+        "width": 65,
+        "height": 60,
+        "offset": [
+          -31,
+          -29
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 28,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15,
+          "fy": 17,
+          "x0": -1.25,
+          "y0": -1.25,
+          "height": 36.5,
+          "eaves": 19.599999999999998,
+          "roof": 5,
+          "footprint": [
+            15,
+            17
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9379,
+          "silhouette_iou": 0.9379
+        },
+        "derived_iou": 0.864
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4582,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -1.25, 0, 15, 17, 19.6],
+            ["wedge", -1.85, -1.85, 19.6, 16.2, 18.2, 16.9, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4582,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -1.25, 0, 15, 17, 19.6],
+            ["wedge", -1.85, -1.85, 19.6, 16.2, 18.2, 16.9, 3]
+          ]
+        }
+      ]
+    },
+    "house-264": {
+      "name": "house 264 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4475,
+        "width": 32,
+        "height": 42,
+        "offset": [
+          -31,
+          -11
+        ],
+        "footprint": 8,
+        "origin": [
+          9,
+          3.75
+        ],
+        "world_height": 26,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 6,
+          "fy": 4.5,
+          "x0": 8.5,
+          "y0": 3.75,
+          "height": 25,
+          "eaves": 19.7,
+          "footprint": [
+            6,
+            4.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.933,
+          "silhouette_iou": 0.933
+        },
+        "derived_iou": 0.8531
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4475,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 8.5, 3.75, 0, 6, 4.5, 19.7],
+            ["hip", 7.9, 3.15, 19.7, 7.2, 5.7, 5.3, 1.125]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4475,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 8.5, 3.75, 0, 6, 4.5, 19.7],
+            ["hip", 7.9, 3.15, 19.7, 7.2, 5.7, 5.3, 1.125]
+          ]
+        }
+      ]
+    },
+    "house-268": {
+      "name": "house 268 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4476,
+        "width": 64,
+        "height": 58,
+        "offset": [
+          -31,
+          -27
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 26,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 12,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 33.5,
+          "eaves": 18.2,
+          "roof": 5,
+          "footprint": [
+            16,
+            12
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9053,
+          "silhouette_iou": 0.9053
+        },
+        "derived_iou": 0.8084
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4476,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 12, 18.2],
+            ["wedge", -1.35, -0.85, 18.2, 17.2, 13.2, 15.3, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4476,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 12, 18.2],
+            ["wedge", -1.35, -0.85, 18.2, 17.2, 13.2, 15.3, 3]
+          ]
+        }
+      ]
+    },
+    "house-272": {
+      "name": "house 272 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4583,
+        "width": 32,
+        "height": 42,
+        "offset": [
+          -31,
+          -11
+        ],
+        "footprint": 8,
+        "origin": [
+          9,
+          3.75
+        ],
+        "world_height": 26,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 6,
+          "fy": 4.5,
+          "x0": 8.5,
+          "y0": 3.75,
+          "height": 25,
+          "eaves": 19.7,
+          "footprint": [
+            6,
+            4.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.933,
+          "silhouette_iou": 0.933
+        },
+        "derived_iou": 0.8531
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4583,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 8.5, 3.75, 0, 6, 4.5, 19.7],
+            ["hip", 7.9, 3.15, 19.7, 7.2, 5.7, 5.3, 1.125]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4583,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 8.5, 3.75, 0, 6, 4.5, 19.7],
+            ["hip", 7.9, 3.15, 19.7, 7.2, 5.7, 5.3, 1.125]
+          ]
+        }
+      ]
+    },
+    "house-276": {
+      "name": "house 276 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4584,
+        "width": 64,
+        "height": 58,
+        "offset": [
+          -31,
+          -27
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 26,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 12,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 33.5,
+          "eaves": 18.2,
+          "roof": 5,
+          "footprint": [
+            16,
+            12
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9053,
+          "silhouette_iou": 0.9053
+        },
+        "derived_iou": 0.8084
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4584,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 12, 18.2],
+            ["wedge", -1.35, -0.85, 18.2, 17.2, 13.2, 15.3, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4584,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 12, 18.2],
+            ["wedge", -1.35, -0.85, 18.2, 17.2, 13.2, 15.3, 3]
+          ]
+        }
+      ]
+    },
+    "house-280": {
+      "name": "house 280 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4479,
+        "width": 65,
+        "height": 71,
+        "offset": [
+          -32,
+          -40
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 39,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15.5,
+          "fy": 16.5,
+          "x0": -0.5,
+          "y0": -0.5,
+          "height": 38,
+          "eaves": 34.3,
+          "roof": 4,
+          "footprint": [
+            15.5,
+            16.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9667,
+          "silhouette_iou": 0.9667
+        },
+        "derived_iou": 0.9217
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4479,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15.5, 16.5, 34.3],
+            ["wedge", -1.1, -1.1, 34.3, 16.7, 17.7, 3.7, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4479,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15.5, 16.5, 34.3],
+            ["wedge", -1.1, -1.1, 34.3, 16.7, 17.7, 3.7, 2]
+          ]
+        }
+      ]
+    },
+    "house-284": {
+      "name": "house 284 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4577,
+        "width": 65,
+        "height": 71,
+        "offset": [
+          -32,
+          -40
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.5,
+          -0.5
+        ],
+        "world_height": 39,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15.5,
+          "fy": 16.5,
+          "x0": -0.5,
+          "y0": -0.5,
+          "height": 38,
+          "eaves": 34.3,
+          "roof": 4,
+          "footprint": [
+            15.5,
+            16.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9667,
+          "silhouette_iou": 0.9667
+        },
+        "derived_iou": 0.9217
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4577,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15.5, 16.5, 34.3],
+            ["wedge", -1.1, -1.1, 34.3, 16.7, 17.7, 3.7, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4577,
+          "ground_sprite": 1420,
+          "parts": [
+            ["box", -0.5, -0.5, 0, 15.5, 16.5, 34.3],
+            ["wedge", -1.1, -1.1, 34.3, 16.7, 17.7, 3.7, 2]
+          ]
+        }
+      ]
+    },
+    "house-288": {
+      "name": "house 288 · dvě hmoty",
+      "measured": {
+        "sprite": 4482,
+        "width": 48,
+        "height": 81,
+        "offset": [
+          -24,
+          -53
+        ],
+        "footprint": 12,
+        "origin": [
+          2,
+          2
+        ],
+        "world_height": 57,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 12,
+          "fy": 12,
+          "x0": 2,
+          "y0": 2,
+          "height": 29.5,
+          "eaves": 29.9,
+          "roof": 5,
+          "second": {
+            "x": 4,
+            "y": 0,
+            "z": 29.75,
+            "fx": 3,
+            "fy": 2,
+            "h": 16.75
+          },
+          "footprint": [
+            12,
+            12
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.7079,
+          "silhouette_iou": 0.7279
+        },
+        "derived_iou": 0.5734
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4482,
+          "ground_sprite": 4483,
+          "parts": [
+            ["box", 2, 2, 0, 12, 12, 29.5],
+            ["box", 4, 0, 29.75, 3, 2, 16.75]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4482,
+          "ground_sprite": 4483,
+          "parts": [
+            ["box", 2, 2, 0, 12, 12, 29.5],
+            ["box", 4, 0, 29.75, 3, 2, 16.75]
+          ]
+        }
+      ]
+    },
+    "house-296": {
+      "name": "house 296 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4489,
+        "width": 56,
+        "height": 111,
+        "offset": [
+          -31,
+          -80
+        ],
+        "footprint": 14,
+        "origin": [
+          2.25,
+          0.75
+        ],
+        "world_height": 83,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 13,
+          "fy": 14,
+          "x0": 2.25,
+          "y0": 0.75,
+          "height": 87.5,
+          "eaves": 82.1,
+          "footprint": [
+            13,
+            14
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.7801,
+          "silhouette_iou": 0.7801
+        },
+        "derived_iou": 0.7232
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4489,
+          "ground_sprite": 4485,
+          "parts": [
+            ["box", 2.25, 0.75, 0, 13, 14, 82.1],
+            ["hip", 1.65, 0.15, 82.1, 14.2, 15.2, 5.4, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4489,
+          "ground_sprite": 4485,
+          "parts": [
+            ["box", 2.25, 0.75, 0, 13, 14, 82.1],
+            ["hip", 1.65, 0.15, 82.1, 14.2, 15.2, 5.4, 2]
+          ]
+        }
+      ]
+    },
+    "house-300": {
+      "name": "house 300 · dvě hmoty",
+      "measured": {
+        "sprite": 4490,
+        "width": 46,
+        "height": 104,
+        "offset": [
+          -15,
+          -83
+        ],
+        "footprint": 11.5,
+        "origin": [
+          -1,
+          1
+        ],
+        "world_height": 81,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 9.5,
+          "fy": 13.5,
+          "x0": -0.5,
+          "y0": 1.5,
+          "height": 58.5,
+          "eaves": 47.2,
+          "roof": 1,
+          "second": {
+            "x": 0,
+            "y": 8,
+            "z": 48.75,
+            "fx": 14.5,
+            "fy": 1.5,
+            "h": 37.25
+          },
+          "footprint": [
+            9.5,
+            13.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.8262,
+          "silhouette_iou": 0.8602
+        },
+        "derived_iou": 0.7078
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4490,
+          "ground_sprite": 4486,
+          "parts": [
+            ["box", -0.5, 1.5, 0, 9.5, 13.5, 47.2],
+            ["gable", -1.1, 0.9, 47.2, 10.7, 14.7, 11.3],
+            ["box", 0, 8, 48.75, 14.5, 1.5, 37.25]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4490,
+          "ground_sprite": 4486,
+          "parts": [
+            ["box", -0.5, 1.5, 0, 9.5, 13.5, 47.2],
+            ["gable", -1.1, 0.9, 47.2, 10.7, 14.7, 11.3],
+            ["box", 0, 8, 48.75, 14.5, 1.5, 37.25]
+          ]
+        }
+      ]
+    },
+    "house-312": {
+      "name": "house 312 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4589,
+        "width": 64,
+        "height": 45,
+        "offset": [
+          -31,
+          -14
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 13,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 10.5,
+          "fy": 9.5,
+          "x0": -1.75,
+          "y0": 0.25,
+          "height": 17,
+          "eaves": 9.6,
+          "roof": 1,
+          "footprint": [
+            10.5,
+            9.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9385,
+          "silhouette_iou": 0.9385
+        },
+        "derived_iou": 0.7605
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4589,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.75, 0.25, 0, 10.5, 9.5, 9.6],
+            ["gable", -2.35, -0.35, 9.6, 11.7, 10.7, 7.4]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4589,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.75, 0.25, 0, 10.5, 9.5, 9.6],
+            ["gable", -2.35, -0.35, 9.6, 11.7, 10.7, 7.4]
+          ]
+        }
+      ]
+    },
+    "house-316": {
+      "name": "house 316 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4592,
+        "width": 64,
+        "height": 39,
+        "offset": [
+          -31,
+          -8
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 7,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 11,
+          "fy": 7.5,
+          "x0": 0.25,
+          "y0": -1.25,
+          "height": 7.5,
+          "eaves": 6.9,
+          "roof": 4,
+          "footprint": [
+            11,
+            7.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9325,
+          "silhouette_iou": 0.9325
+        },
+        "derived_iou": 0.7802
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4592,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.25, -1.25, 0, 11, 7.5, 6.9],
+            ["wedge", -0.35, -1.85, 6.9, 12.2, 8.7, 0.6, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4592,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 0.25, -1.25, 0, 11, 7.5, 6.9],
+            ["wedge", -0.35, -1.85, 6.9, 12.2, 8.7, 0.6, 2]
+          ]
+        }
+      ]
+    },
+    "house-320": {
+      "name": "house 320 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4595,
+        "width": 64,
+        "height": 33,
+        "offset": [
+          -31,
+          -2
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 1,
+        "template": "low",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 7,
+          "fy": 17.5,
+          "x0": -0.25,
+          "y0": -1.75,
+          "height": 1,
+          "eaves": 0.7,
+          "footprint": [
+            7,
+            17.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9457,
+          "silhouette_iou": 0.9457
+        },
+        "derived_iou": 0.8921
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4595,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.25, -1.75, 0, 7, 17.5, 0.7]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4595,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.25, -1.75, 0, 7, 17.5, 0.7]
+          ]
+        }
+      ]
+    },
+    "house-324": {
+      "name": "house 324 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4597,
+        "width": 64,
+        "height": 32,
+        "offset": [
+          -31,
+          -1
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 0,
+        "template": "slab",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 1,
+          "fy": 5.5,
+          "x0": -0.75,
+          "y0": 1.25,
+          "height": 0,
+          "eaves": 0.5,
+          "footprint": [
+            1,
+            5.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9417,
+          "silhouette_iou": 0.9417
+        },
+        "derived_iou": 0.8939
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4597,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, 1.25, 0, 1, 5.5, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4597,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, 1.25, 0, 1, 5.5, 1]
+          ]
+        }
+      ]
+    },
+    "house-325": {
+      "name": "house 325 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4598,
+        "width": 64,
+        "height": 31,
+        "offset": [
+          -31,
+          0
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": -1,
+        "template": "slab",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 8.5,
+          "fy": 11.5,
+          "x0": -0.75,
+          "y0": 1.25,
+          "height": 0,
+          "eaves": 0.5,
+          "footprint": [
+            8.5,
+            11.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9234,
+          "silhouette_iou": 0.9234
+        },
+        "derived_iou": 0.8961
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4598,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, 1.25, 0, 8.5, 11.5, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4598,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, 1.25, 0, 8.5, 11.5, 1]
+          ]
+        }
+      ]
+    },
+    "house-326": {
+      "name": "house 326 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4599,
+        "width": 64,
+        "height": 37,
+        "offset": [
+          -31,
+          -6
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 5,
+        "template": "low",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 10,
+          "fy": 9.5,
+          "x0": -1.75,
+          "y0": 0.25,
+          "height": 8.5,
+          "eaves": 3.5,
+          "roof": 1,
+          "footprint": [
+            10,
+            9.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9392,
+          "silhouette_iou": 0.9392
+        },
+        "derived_iou": 0.8056
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4599,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.75, 0.25, 0, 10, 9.5, 3.5],
+            ["gable", -2.35, -0.35, 3.5, 11.2, 10.7, 5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4599,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.75, 0.25, 0, 10, 9.5, 3.5],
+            ["gable", -2.35, -0.35, 3.5, 11.2, 10.7, 5]
+          ]
+        }
+      ]
+    },
+    "house-327": {
+      "name": "house 327 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4600,
+        "width": 64,
+        "height": 36,
+        "offset": [
+          -31,
+          -5
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 4,
+        "template": "low",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 5,
+          "fy": 6.5,
+          "x0": -0.25,
+          "y0": 0.25,
+          "height": 4,
+          "eaves": 3.8,
+          "footprint": [
+            5,
+            6.5
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9459,
+          "silhouette_iou": 0.9459
+        },
+        "derived_iou": 0.8189
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4600,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.25, 0.25, 0, 5, 6.5, 3.8]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4600,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.25, 0.25, 0, 5, 6.5, 3.8]
+          ]
+        }
+      ]
+    },
+    "house-328": {
+      "name": "house 328 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4602,
+        "width": 64,
+        "height": 104,
+        "offset": [
+          -31,
+          -73
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 72,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15,
+          "fy": 12,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 72.5,
+          "eaves": 61.9,
+          "footprint": [
+            15,
+            12
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9661,
+          "silhouette_iou": 0.9661
+        },
+        "derived_iou": 0.8498
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4602,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15, 12, 61.9],
+            ["hip", -1.35, -0.85, 61.9, 16.2, 13.2, 10.6, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4602,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15, 12, 61.9],
+            ["hip", -1.35, -0.85, 61.9, 16.2, 13.2, 10.6, 2]
+          ]
+        }
+      ]
+    },
+    "house-332": {
+      "name": "house 332 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4604,
+        "width": 64,
+        "height": 55,
+        "offset": [
+          -31,
+          -24
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 23,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 11.5,
+          "fy": 16,
+          "x0": -0.25,
+          "y0": -0.25,
+          "height": 23,
+          "eaves": 22.1,
+          "roof": 3,
+          "footprint": [
+            11.5,
+            16
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9769,
+          "silhouette_iou": 0.9769
+        },
+        "derived_iou": 0.8452
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4604,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.25, -0.25, 0, 11.5, 16, 22.1],
+            ["wedge", -0.85, -0.85, 22.1, 12.7, 17.2, 0.9, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4604,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.25, -0.25, 0, 11.5, 16, 22.1],
+            ["wedge", -0.85, -0.85, 22.1, 12.7, 17.2, 0.9, 1]
+          ]
+        }
+      ]
+    },
+    "house-336": {
+      "name": "house 336 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4606,
+        "width": 64,
+        "height": 47,
+        "offset": [
+          -31,
+          -16
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 15,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 13,
+          "fy": 12.5,
+          "x0": -1.75,
+          "y0": 0.25,
+          "height": 20.5,
+          "eaves": 9.5,
+          "roof": 1,
+          "footprint": [
+            13,
+            12.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.8793,
+          "silhouette_iou": 0.8793
+        },
+        "derived_iou": 0.7364
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4606,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.75, 0.25, 0, 13, 12.5, 9.5],
+            ["gable", -2.35, -0.35, 9.5, 14.2, 13.7, 11]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4606,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.75, 0.25, 0, 13, 12.5, 9.5],
+            ["gable", -2.35, -0.35, 9.5, 14.2, 13.7, 11]
+          ]
+        }
+      ]
+    },
+    "house-340": {
+      "name": "house 340 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4609,
+        "width": 64,
+        "height": 72,
+        "offset": [
+          -31,
+          -41
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 40,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 12.5,
+          "fy": 12.5,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 40.5,
+          "eaves": 42,
+          "roof": 4,
+          "footprint": [
+            12.5,
+            12.5
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9739,
+          "silhouette_iou": 0.9739
+        },
+        "derived_iou": 0.7991
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4609,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 12.5, 12.5, 40.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4609,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 12.5, 12.5, 40.5]
+          ]
+        }
+      ]
+    },
+    "house-344": {
+      "name": "house 344 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4612,
+        "width": 64,
+        "height": 66,
+        "offset": [
+          -31,
+          -35
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 34,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 14,
+          "fy": 15,
+          "x0": -1.25,
+          "y0": -0.75,
+          "height": 34.5,
+          "eaves": 24.8,
+          "roof": 4,
+          "footprint": [
+            14,
+            15
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9354,
+          "silhouette_iou": 0.9354
+        },
+        "derived_iou": 0.8859
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4612,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -0.75, 0, 14, 15, 24.8],
+            ["wedge", -1.85, -1.35, 24.8, 15.2, 16.2, 9.7, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4612,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -0.75, 0, 14, 15, 24.8],
+            ["wedge", -1.85, -1.35, 24.8, 15.2, 16.2, 9.7, 2]
+          ]
+        }
+      ]
+    },
+    "house-348": {
+      "name": "house 348 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4616,
+        "width": 32,
+        "height": 96,
+        "offset": [
+          1,
+          -65
+        ],
+        "footprint": 8,
+        "origin": [
+          3.25,
+          9
+        ],
+        "world_height": 80,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 5.5,
+          "fy": 1.5,
+          "x0": 2.75,
+          "y0": 9,
+          "height": 50,
+          "eaves": 43,
+          "roof": 5,
+          "footprint": [
+            5.5,
+            1.5
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.7653,
+          "silhouette_iou": 0.7653
+        },
+        "derived_iou": 0.484
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4616,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 2.75, 9, 0, 5.5, 1.5, 43],
+            ["wedge", 2.15, 8.4, 43, 6.7, 2.7, 7, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4616,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", 2.75, 9, 0, 5.5, 1.5, 43],
+            ["wedge", 2.15, 8.4, 43, 6.7, 2.7, 7, 3]
+          ]
+        }
+      ]
+    },
+    "house-352": {
+      "name": "house 352 · dvě hmoty",
+      "measured": {
+        "sprite": 4617,
+        "width": 64,
+        "height": 120,
+        "offset": [
+          -31,
+          -89
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 88,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 2.5,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 67.5,
+          "eaves": 63.1,
+          "roof": 2,
+          "second": {
+            "x": 8,
+            "y": 6.5,
+            "z": 0,
+            "fx": 8,
+            "fy": 8,
+            "h": 32.75
+          },
+          "footprint": [
+            2.5,
+            16
+          ],
+          "roof_shape": "wedge0",
+          "single_mass_iou": 0.8504,
+          "silhouette_iou": 0.9102
+        },
+        "derived_iou": 0.574
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4617,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 2.5, 16, 63.1],
+            ["wedge", -1.35, -0.85, 63.1, 3.7, 17.2, 4.4, 0],
+            ["box", 8, 6.5, 0, 8, 8, 32.75]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4617,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 2.5, 16, 63.1],
+            ["wedge", -1.35, -0.85, 63.1, 3.7, 17.2, 4.4, 0],
+            ["box", 8, 6.5, 0, 8, 8, 32.75]
+          ]
+        }
+      ]
+    },
+    "house-356": {
+      "name": "house 356 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4621,
+        "width": 64,
+        "height": 66,
+        "offset": [
+          -31,
+          -35
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 34,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 14.5,
+          "fy": 13.5,
+          "x0": -1.25,
+          "y0": -0.25,
+          "height": 34.5,
+          "eaves": 34.8,
+          "roof": 3,
+          "footprint": [
+            14.5,
+            13.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9742,
+          "silhouette_iou": 0.9742
+        },
+        "derived_iou": 0.8471
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4621,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -0.25, 0, 14.5, 13.5, 34.5]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4621,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.25, -0.25, 0, 14.5, 13.5, 34.5]
+          ]
+        }
+      ]
+    },
+    "house-360": {
+      "name": "house 360 · dvě hmoty",
+      "measured": {
+        "sprite": 4624,
+        "width": 64,
+        "height": 63,
+        "offset": [
+          -30,
+          -32
+        ],
+        "footprint": 16,
+        "origin": [
+          -1,
+          0
+        ],
+        "world_height": 31,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 16.5,
+          "fy": 12.5,
+          "x0": -1.5,
+          "y0": 1.5,
+          "height": 32.5,
+          "eaves": 21.2,
+          "roof": 1,
+          "second": {
+            "x": 0,
+            "y": 4,
+            "z": 19.25,
+            "fx": 3.5,
+            "fy": 2.5,
+            "h": 16.75
+          },
+          "footprint": [
+            16.5,
+            12.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.8935,
+          "silhouette_iou": 0.9175
+        },
+        "derived_iou": 0.7908
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4624,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, 1.5, 0, 16.5, 12.5, 21.2],
+            ["gable", -2.1, 0.9, 21.2, 17.7, 13.7, 11.3],
+            ["box", 0, 4, 19.25, 3.5, 2.5, 16.75]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4624,
+          "ground_sprite": 3924,
+          "parts": [
+            ["box", -1.5, 1.5, 0, 16.5, 12.5, 21.2],
+            ["gable", -2.1, 0.9, 21.2, 17.7, 13.7, 11.3],
+            ["box", 0, 4, 19.25, 3.5, 2.5, 16.75]
+          ]
+        }
+      ]
+    },
+    "house-364": {
+      "name": "house 364 · dvě hmoty",
+      "measured": {
+        "sprite": 4628,
+        "width": 64,
+        "height": 95,
+        "offset": [
+          -31,
+          -64
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 63,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 15.5,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 63.5,
+          "eaves": 34.1,
+          "roof": 1,
+          "second": {
+            "x": 7,
+            "y": 8,
+            "z": 30.75,
+            "fx": 2,
+            "fy": 15.5,
+            "h": 32.25
+          },
+          "footprint": [
+            15.5,
+            16
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9085,
+          "silhouette_iou": 0.9222
+        },
+        "derived_iou": 0.849
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4628,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15.5, 16, 34.1],
+            ["gable", -1.35, -0.85, 34.1, 16.7, 17.2, 29.4],
+            ["box", 7, 8, 30.75, 2, 15.5, 32.25]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4628,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15.5, 16, 34.1],
+            ["gable", -1.35, -0.85, 34.1, 16.7, 17.2, 29.4],
+            ["box", 7, 8, 30.75, 2, 15.5, 32.25]
+          ]
+        }
+      ]
+    },
+    "house-368": {
+      "name": "house 368 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4631,
+        "width": 64,
+        "height": 93,
+        "offset": [
+          -31,
+          -62
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 61,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15.5,
+          "fy": 15,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 64.5,
+          "eaves": 5.7,
+          "footprint": [
+            15.5,
+            15
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.935,
+          "silhouette_iou": 0.935
+        },
+        "derived_iou": 0.8975
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4631,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15.5, 15, 5.7],
+            ["hip", -1.35, -0.85, 5.7, 16.7, 16.2, 58.8, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4631,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15.5, 15, 5.7],
+            ["hip", -1.35, -0.85, 5.7, 16.7, 16.2, 58.8, 2]
+          ]
+        }
+      ]
+    },
+    "house-372": {
+      "name": "house 372 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4634,
+        "width": 64,
+        "height": 53,
+        "offset": [
+          -31,
+          -22
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 21,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 21.5,
+          "eaves": 13.7,
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9371,
+          "silhouette_iou": 0.9371
+        },
+        "derived_iou": 0.9342
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4634,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 13.7],
+            ["hip", -1.35, -0.85, 13.7, 17.2, 17.2, 7.8, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4634,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 13.7],
+            ["hip", -1.35, -0.85, 13.7, 17.2, 17.2, 7.8, 2]
+          ]
+        }
+      ]
+    },
+    "house-376": {
+      "name": "house 376 · dvě hmoty",
+      "measured": {
+        "sprite": 4637,
+        "width": 64,
+        "height": 85,
+        "offset": [
+          -31,
+          -54
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 53,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 47.5,
+          "eaves": 23.6,
+          "second": {
+            "x": -0.5,
+            "y": -1,
+            "z": 26.75,
+            "fx": 2.5,
+            "fy": 4.5,
+            "h": 25.25
+          },
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9277,
+          "silhouette_iou": 0.9489
+        },
+        "derived_iou": 0.8814
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4637,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 23.6],
+            ["hip", -1.35, -0.85, 23.6, 17.2, 17.2, 23.9, 2],
+            ["box", -0.5, -1, 26.75, 2.5, 4.5, 25.25]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4637,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 23.6],
+            ["hip", -1.35, -0.85, 23.6, 17.2, 17.2, 23.9, 2],
+            ["box", -0.5, -1, 26.75, 2.5, 4.5, 25.25]
+          ]
+        }
+      ]
+    },
+    "house-380": {
+      "name": "house 380 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4640,
+        "width": 64,
+        "height": 61,
+        "offset": [
+          -31,
+          -30
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 29,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 29.5,
+          "eaves": 24.8,
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9455,
+          "silhouette_iou": 0.9455
+        },
+        "derived_iou": 0.943
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4640,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 24.8],
+            ["hip", -1.35, -0.85, 24.8, 17.2, 17.2, 4.7, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4640,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 24.8],
+            ["hip", -1.35, -0.85, 24.8, 17.2, 17.2, 4.7, 2]
+          ]
+        }
+      ]
+    },
+    "house-384": {
+      "name": "house 384 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4643,
+        "width": 64,
+        "height": 77,
+        "offset": [
+          -31,
+          -46
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 45,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 45.5,
+          "eaves": 37.5,
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9564,
+          "silhouette_iou": 0.9564
+        },
+        "derived_iou": 0.9536
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4643,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 37.5],
+            ["hip", -1.35, -0.85, 37.5, 17.2, 17.2, 8, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4643,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 37.5],
+            ["hip", -1.35, -0.85, 37.5, 17.2, 17.2, 8, 2]
+          ]
+        }
+      ]
+    },
+    "house-388": {
+      "name": "house 388 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4646,
+        "width": 64,
+        "height": 58,
+        "offset": [
+          -31,
+          -27
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 26,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 27.5,
+          "eaves": 23.2,
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9603,
+          "silhouette_iou": 0.9603
+        },
+        "derived_iou": 0.9403
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4646,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 23.2],
+            ["hip", -1.35, -0.85, 23.2, 17.2, 17.2, 4.3, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4646,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 23.2],
+            ["hip", -1.35, -0.85, 23.2, 17.2, 17.2, 4.3, 2]
+          ]
+        }
+      ]
+    },
+    "house-392": {
+      "name": "house 392 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4649,
+        "width": 64,
+        "height": 98,
+        "offset": [
+          -31,
+          -67
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 66,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 69.5,
+          "eaves": 64.7,
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9797,
+          "silhouette_iou": 0.9797
+        },
+        "derived_iou": 0.9349
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4649,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 64.7],
+            ["hip", -1.35, -0.85, 64.7, 17.2, 17.2, 4.8, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4649,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 64.7],
+            ["hip", -1.35, -0.85, 64.7, 17.2, 17.2, 4.8, 2]
+          ]
+        }
+      ]
+    },
+    "house-396": {
+      "name": "house 396 · dvě hmoty",
+      "measured": {
+        "sprite": 4653,
+        "width": 32,
+        "height": 86,
+        "offset": [
+          -31,
+          -55
+        ],
+        "footprint": 8,
+        "origin": [
+          9,
+          3.75
+        ],
+        "world_height": 70,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 10,
+          "fy": 5.5,
+          "x0": 9,
+          "y0": 3.75,
+          "height": 68,
+          "eaves": 62,
+          "roof": 1,
+          "second": {
+            "x": 8.5,
+            "y": 4.5,
+            "z": 33.5,
+            "fx": 4,
+            "fy": 4.5,
+            "h": 34
+          },
+          "footprint": [
+            10,
+            5.5
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.8787,
+          "silhouette_iou": 0.8913
+        },
+        "derived_iou": 0.8046
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4653,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 9, 3.75, 0, 10, 5.5, 62],
+            ["gable", 8.4, 3.15, 62, 11.2, 6.7, 6],
+            ["box", 8.5, 4.5, 33.5, 4, 4.5, 34]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4653,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 9, 3.75, 0, 10, 5.5, 62],
+            ["gable", 8.4, 3.15, 62, 11.2, 6.7, 6],
+            ["box", 8.5, 4.5, 33.5, 4, 4.5, 34]
+          ]
+        }
+      ]
+    },
+    "house-400": {
+      "name": "house 400 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4654,
+        "width": 64,
+        "height": 96,
+        "offset": [
+          -31,
+          -65
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 64,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 15.5,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 73.5,
+          "eaves": 36.3,
+          "roof": 5,
+          "footprint": [
+            15.5,
+            16
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9304,
+          "silhouette_iou": 0.9304
+        },
+        "derived_iou": 0.7816
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4654,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15.5, 16, 36.3],
+            ["wedge", -1.35, -0.85, 36.3, 16.7, 17.2, 37.2, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4654,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 15.5, 16, 36.3],
+            ["wedge", -1.35, -0.85, 36.3, 16.7, 17.2, 37.2, 3]
+          ]
+        }
+      ]
+    },
+    "house-404": {
+      "name": "house 404 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4658,
+        "width": 56,
+        "height": 92,
+        "offset": [
+          -27,
+          -62
+        ],
+        "footprint": 14,
+        "origin": [
+          0.75,
+          1.25
+        ],
+        "world_height": 64,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 14,
+          "fy": 14,
+          "x0": 0.75,
+          "y0": 1.25,
+          "height": 65.5,
+          "eaves": 57.8,
+          "roof": 4,
+          "footprint": [
+            14,
+            14
+          ],
+          "roof_shape": "wedge2",
+          "single_mass_iou": 0.9587,
+          "silhouette_iou": 0.9587
+        },
+        "derived_iou": 0.9281
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4658,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 14, 14, 57.8],
+            ["wedge", 0.15, 0.65, 57.8, 15.2, 15.2, 7.7, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4658,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 0.75, 1.25, 0, 14, 14, 57.8],
+            ["wedge", 0.15, 0.65, 57.8, 15.2, 15.2, 7.7, 2]
+          ]
+        }
+      ]
+    },
+    "house-408": {
+      "name": "house 408 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4661,
+        "width": 64,
+        "height": 41,
+        "offset": [
+          -31,
+          -10
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 9,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16.5,
+          "fy": 15.5,
+          "x0": -1.25,
+          "y0": -0.25,
+          "height": 9,
+          "eaves": 6.3,
+          "roof": 5,
+          "footprint": [
+            16.5,
+            15.5
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9451,
+          "silhouette_iou": 0.9451
+        },
+        "derived_iou": 0.9279
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4661,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -1.25, -0.25, 0, 16.5, 15.5, 6.3],
+            ["wedge", -1.85, -0.85, 6.3, 17.7, 16.7, 2.7, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4661,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -1.25, -0.25, 0, 16.5, 15.5, 6.3],
+            ["wedge", -1.85, -0.85, 6.3, 17.7, 16.7, 2.7, 3]
+          ]
+        }
+      ]
+    },
+    "house-412": {
+      "name": "house 412 · dvě hmoty",
+      "measured": {
+        "sprite": 4664,
+        "width": 64,
+        "height": 70,
+        "offset": [
+          -31,
+          -39
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 38,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 35,
+          "eaves": 26.599999999999998,
+          "roof": 1,
+          "second": {
+            "x": -2,
+            "y": 0,
+            "z": 18,
+            "fx": 5.5,
+            "fy": 6,
+            "h": 18
+          },
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9021,
+          "silhouette_iou": 0.9409
+        },
+        "derived_iou": 0.8889
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4664,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 26.6],
+            ["gable", -1.35, -0.85, 26.6, 17.2, 17.2, 8.4],
+            ["box", -2, 0, 18, 5.5, 6, 18]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4664,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 26.6],
+            ["gable", -1.35, -0.85, 26.6, 17.2, 17.2, 8.4],
+            ["box", -2, 0, 18, 5.5, 6, 18]
+          ]
+        }
+      ]
+    },
+    "house-416": {
+      "name": "house 416 · dvě hmoty",
+      "measured": {
+        "sprite": 4667,
+        "width": 64,
+        "height": 80,
+        "offset": [
+          -31,
+          -49
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 48,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 43.5,
+          "eaves": 35.6,
+          "roof": 1,
+          "second": {
+            "x": 0,
+            "y": 0,
+            "z": 24.75,
+            "fx": 4,
+            "fy": 8.5,
+            "h": 22.75
+          },
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "gable",
+          "single_mass_iou": 0.9217,
+          "silhouette_iou": 0.9341
+        },
+        "derived_iou": 0.8833
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4667,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 35.6],
+            ["gable", -1.35, -0.85, 35.6, 17.2, 17.2, 7.9],
+            ["box", 0, 0, 24.75, 4, 8.5, 22.75]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4667,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 35.6],
+            ["gable", -1.35, -0.85, 35.6, 17.2, 17.2, 7.9],
+            ["box", 0, 0, 24.75, 4, 8.5, 22.75]
+          ]
+        }
+      ]
+    },
+    "house-420": {
+      "name": "house 420 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4670,
+        "width": 64,
+        "height": 85,
+        "offset": [
+          -31,
+          -54
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 53,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 38,
+          "eaves": 37.099999999999994,
+          "roof": 5,
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "wedge3",
+          "single_mass_iou": 0.9046,
+          "silhouette_iou": 0.9046
+        },
+        "derived_iou": 0.8729
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4670,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 37.1],
+            ["wedge", -1.35, -0.85, 37.1, 17.2, 17.2, 0.9, 3]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4670,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 37.1],
+            ["wedge", -1.35, -0.85, 37.1, 17.2, 17.2, 0.9, 3]
+          ]
+        }
+      ]
+    },
+    "house-424": {
+      "name": "house 424 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4673,
+        "width": 64,
+        "height": 96,
+        "offset": [
+          -31,
+          -65
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 64,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 63.5,
+          "eaves": 45.3,
+          "roof": 3,
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9373,
+          "silhouette_iou": 0.9373
+        },
+        "derived_iou": 0.9361
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4673,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 45.3],
+            ["wedge", -1.35, -0.85, 45.3, 17.2, 17.2, 18.2, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4673,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 45.3],
+            ["wedge", -1.35, -0.85, 45.3, 17.2, 17.2, 18.2, 1]
+          ]
+        }
+      ]
+    },
+    "house-428": {
+      "name": "house 428 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4694,
+        "width": 31,
+        "height": 72,
+        "offset": [
+          -15,
+          -50
+        ],
+        "footprint": 7.75,
+        "origin": [
+          3.13,
+          3.38
+        ],
+        "world_height": 56.5,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 6.25,
+          "fy": 6.25,
+          "x0": 2.63,
+          "y0": 2.88,
+          "height": 58,
+          "eaves": 47.05,
+          "footprint": [
+            6.25,
+            6.25
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.8956,
+          "silhouette_iou": 0.8956
+        },
+        "derived_iou": 0.852
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4694,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", 2.63, 2.88, 0, 6.25, 6.25, 47.05],
+            ["hip", 2.03, 2.28, 47.05, 7.45, 7.45, 10.95, 2]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4694,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", 2.63, 2.88, 0, 6.25, 6.25, 47.05],
+            ["hip", 2.03, 2.28, 47.05, 7.45, 7.45, 10.95, 2]
+          ]
+        }
+      ]
+    },
+    "house-432": {
+      "name": "house 432 · dvě hmoty",
+      "measured": {
+        "sprite": 4696,
+        "width": 64,
+        "height": 47,
+        "offset": [
+          -31,
+          -16
+        ],
+        "footprint": 16,
+        "origin": [
+          -0.75,
+          -0.25
+        ],
+        "world_height": 15,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 2,
+        "fitted": {
+          "f": 16,
+          "fy": 16,
+          "x0": -0.75,
+          "y0": -0.25,
+          "height": 15.5,
+          "eaves": 7.5,
+          "second": {
+            "x": 0,
+            "y": 0,
+            "z": 8.25,
+            "fx": 5,
+            "fy": 4.5,
+            "h": 7.75
+          },
+          "footprint": [
+            16,
+            16
+          ],
+          "roof_shape": "hip",
+          "single_mass_iou": 0.9204,
+          "silhouette_iou": 0.9357
+        },
+        "derived_iou": 0.9171
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4696,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 7.5],
+            ["hip", -1.35, -0.85, 7.5, 17.2, 17.2, 8, 2],
+            ["box", 0, 0, 8.25, 5, 4.5, 7.75]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4696,
+          "ground_sprite": 4675,
+          "parts": [
+            ["box", -0.75, -0.25, 0, 16, 16, 7.5],
+            ["hip", -1.35, -0.85, 7.5, 17.2, 17.2, 8, 2],
+            ["box", 0, 0, 8.25, 5, 4.5, 7.75]
+          ]
+        }
+      ]
+    },
+    "house-436": {
+      "name": "house 436 · dohledaný půdorys",
+      "measured": {
+        "sprite": 4698,
+        "width": 26,
+        "height": 31,
+        "offset": [
+          -12,
+          -9
+        ],
+        "footprint": 6.5,
+        "origin": [
+          4.25,
+          4.75
+        ],
+        "world_height": 18,
+        "template": "block-and-roof",
+        "authored": false,
+        "masses": 1,
+        "fitted": {
+          "f": 6.5,
+          "fy": 6.5,
+          "x0": 4.25,
+          "y0": 4.75,
+          "height": 18,
+          "eaves": 17.1,
+          "roof": 3,
+          "footprint": [
+            6.5,
+            6.5
+          ],
+          "roof_shape": "wedge1",
+          "single_mass_iou": 0.9519,
+          "silhouette_iou": 0.9519
+        },
+        "derived_iou": 0.8767
+      },
+      "states": [
+        {
+          "state": 2,
+          "name": "Hotová budova · holá zem",
+          "source_sprite": 4698,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 4.25, 4.75, 0, 6.5, 6.5, 17.1],
+            ["wedge", 3.65, 4.15, 17.1, 7.7, 7.7, 0.9, 1]
+          ]
+        },
+        {
+          "state": 3,
+          "name": "Hotová budova · dokončený podklad",
+          "source_sprite": 4698,
+          "ground_sprite": 4676,
+          "parts": [
+            ["box", 4.25, 4.75, 0, 6.5, 6.5, 17.1],
+            ["wedge", 3.65, 4.15, 17.1, 7.7, 7.7, 0.9, 1]
+          ]
+        }
+      ]
+    }
+  }
+}

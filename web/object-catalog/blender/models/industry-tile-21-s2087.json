@@ -1,0 +1,14 @@
+{"parts":[
+ {"type":"box","name":"post","lo":[-0.65,0,0.55],"hi":[0.35,47,1.55],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"post","lo":[-0.65,0,10.7],"hi":[0.35,47,11.7],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"post","lo":[13.2,0,0.55],"hi":[14.2,47,1.55],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"post","lo":[13.2,0,10.7],"hi":[14.2,47,11.7],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"beam","lo":[-0.15,13.8,0.65],"hi":[13.7,16.1,1.45],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"beam","lo":[-0.15,12.8,10.8],"hi":[13.7,15.1,11.6],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"beam","lo":[13.3,12.8,1.05],"hi":[14.1,15.1,11.2],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"beam","lo":[-0.15,38.1,0.65],"hi":[13.7,40.3,1.45],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"beam","lo":[-0.15,36.6,10.8],"hi":[13.7,39,11.6],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"beam","lo":[-0.55,37.6,1.05],"hi":[0.25,40,11.2],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"beam","lo":[13.3,36.6,1.05],"hi":[14.1,39,11.2],"free":true,"rear":[29,31],"lock":true,"fill":[29,31]},
+ {"type":"box","name":"beam","lo":[-0.55,13.8,1.05],"hi":[0.25,16.1,11.2],"free":true,"lock":true,"rear":[29,31],"fill":[29,31]}
+]}

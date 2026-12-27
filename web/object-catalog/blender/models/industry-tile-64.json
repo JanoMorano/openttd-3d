@@ -1,0 +1,10 @@
+{"parts":[
+ {"name":"hall","type":"box","lo":[3.6,0,4.6],"hi":[14.6,23,10.6]},
+ {"name":"hall","type":"box","lo":[3.6,4.7,1.8],"hi":[14.6,23,4.6]},
+ {"name":"hall","type":"box","lo":[3.6,0,1.8],"hi":[11.6,4.7,4.6]},
+ {"name":"annex","type":"box","lo":[3.6,4.7,-1.4],"hi":[14.6,15,1.8],"rear":[33,35],"free":true},
+ {"name":"annex","type":"box","lo":[3.6,0,-1.4],"hi":[11.6,4.7,1.8],"rear":[33,35],"free":true},
+ {"name":"annex","type":"box","lo":[13.6,0,-1.4],"hi":[14.6,4.7,0.2],"rear":[33,35],"free":true},
+ {"name":"annex-roof","type":"box","lo":[4.2,15,-0.8],"hi":[14,15.1,1.8],"rear":[28,8],"fill":[28,8],"free":true},
+ {"name":"shed","type":"lean","lo":[3.6,0,10.6],"hi":[14.6,6.9,18.7],"side":"z0","ridge":16,"free":true}
+]}

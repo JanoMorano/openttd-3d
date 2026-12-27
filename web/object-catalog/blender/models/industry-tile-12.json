@@ -1,0 +1,7 @@
+{"parts":[
+ {"id":"hall","name":"hall-wall","type":"gable","axis":"x","lo":[2.6,0,-0.2],"hi":[14.6,14,7.5],"ridge":17.5,"rear":[25,17]},
+ {"id":"roof","name":"hall-roof","type":"gable","axis":"x","lo":[2.65,13.8,-0.45],"hi":[14.55,13.8,7.7],"ridge":18.1},
+ {"id":"p0","name":"planks","type":"hip","lo":[2.8,0,7.5],"hi":[5.8,4.1,13.4],"ridge":5.2,"inset":[0.4,0]},
+ {"id":"p1","name":"planks","type":"hip","lo":[6.8,0,7.5],"hi":[9.8,4.1,13.4],"ridge":5.2,"inset":[0.4,0]},
+ {"id":"p2","name":"planks","type":"hip","lo":[10.7,0,7.5],"hi":[13.7,4.1,13.4],"ridge":5.2,"inset":[0.4,0]}
+]}

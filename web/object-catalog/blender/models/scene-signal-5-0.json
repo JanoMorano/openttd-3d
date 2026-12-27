@@ -1,0 +1,10 @@
+{"parts":[
+ {"type":"box","name":"post","lo":[13.25,0,10.75],"hi":[13.75,11,11.25],"rear":[2,16,2,4],"fill":[2,16,2,4],"source":"signal","from":0,"until":0,"free":true},
+ {"type":"box","name":"housing","lo":[12.75,10.2,10.75],"hi":[13.75,20.2,11.75],"rear":[3,2,1,4],"fill":[3,2,1,4],"source":"signal","from":0,"until":0,"free":true},
+ {"type":"box","name":"disc","lo":[12.6,5.1,10.9],"hi":[14.6,7.3,11.1],"rear":[1,13,1,2],"fill":[1,13,1,2],"source":"signal","from":0,"until":0,"free":true},
+ {"type":"box","name":"disc-rim","lo":[13.05,4.2,10.9],"hi":[14.15,8.2,11.1],"rear":[1,12,1,1],"fill":[1,12,1,1],"source":"signal","from":0,"until":0,"free":true},
+ {"type":"box","name":"post","lo":[13.25,0,10.75],"hi":[13.75,11,11.25],"rear":[2,16,2,4],"fill":[2,16,2,4],"source":"signal","from":1,"until":1,"free":true},
+ {"type":"box","name":"housing","lo":[12.75,10.2,10.75],"hi":[13.75,20.2,11.75],"rear":[3,2,1,4],"fill":[3,2,1,4],"source":"signal","from":1,"until":1,"free":true},
+ {"type":"box","name":"disc","lo":[12.6,5.1,10.9],"hi":[14.6,7.3,11.1],"rear":[1,13,1,2],"fill":[1,13,1,2],"source":"signal","from":1,"until":1,"free":true},
+ {"type":"box","name":"disc-rim","lo":[13.05,4.2,10.9],"hi":[14.15,8.2,11.1],"rear":[1,12,1,1],"fill":[1,12,1,1],"source":"signal","from":1,"until":1,"free":true}
+]}

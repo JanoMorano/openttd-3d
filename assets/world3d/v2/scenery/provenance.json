@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "license": "GPL-2.0-only",
+  "asset": "base.vox.json",
+  "asset_sha256": "fa337c8455d987c4b15510e1e0d94adb67ca851a924b539afe42f0c5a3c17bb8",
+  "upstream": {
+    "repository": "https://github.com/OpenTTD/OpenGFX",
+    "version": "8.0",
+    "revision": "e68bd9b7cb60305aa98c687b6836e0e0b08e2847",
+    "source_archive_sha256": "8dec4a30629464edc81c974f19d00c3c5b1943877d732414758c904634f76f46",
+    "copyright": "Copyright (C) 2007-2016 by the OpenGFX team",
+    "license_path": "assets/world3d/v2/m1/reference/OpenGFX-LICENSE.txt",
+    "credits_path": "assets/world3d/v2/m1/reference/OpenGFX-authoroverview.csv"
+  },
+  "references": [
+    {
+      "upstream_path": "sprites/base/base-3924-terrain.pnml",
+      "sha256": "61ffe7ffdef8a34215f0e4797f15434d794564b1ca25fba6d2466d95f41879dd",
+      "use": "Pinned source table/artwork inspected for authored volumes; not runtime texture data"
+    },
+    {
+      "upstream_path": "sprites/base/base-4090-farm-fields.pnml",
+      "sha256": "924d59ad408d91e05c80020ce0fc959df7d6c132f60ed59d6a8793a30b104bd3",
+      "use": "Pinned source table/artwork inspected for authored volumes; not runtime texture data"
+    },
+    {
+      "upstream_path": "sprites/png/landscape/field_fences.png",
+      "sha256": "c6b09e0be6a2264fab3cb4a70d524a0a19b64b78e5fed456cb44b41d1f406e9c",
+      "use": "Pinned source table/artwork inspected for authored volumes; not runtime texture data"
+    }
+  ],
+  "native_authority": [
+    "src/table/clear_land.h",
+    "src/clear_cmd.cpp:DrawTile_Clear/DrawClearLandFence/DrawRoughLandTile",
+    "src/tree_cmd.cpp:DrawTile_Trees",
+    "src/world3d/snapshot/openttd_world_source.cpp"
+  ],
+  "authoring": {
+    "date": "2026-10-24",
+    "authors": "OpenTTD-3D with Codex under the user's V2 instruction",
+    "method": "Closed soil-attached row clusters, edge hedge/gate/wood/flower/stone fences and rough/rock relief authored as genuine geometry following pinned OpenGFX references. Original native states select the geometry; no whole isometric sprite silhouette, card or billboard. Palette is authored sRGB, without an exact sampled-index claim.",
+    "aliases": "OpenGFX4259/4278 both reference field-78-temperate.png; retain distinct native state/signature and identical shape. Native rough sprites repeat variants0/5,1/6,2/7. Both rock sets use rocks-temperate.png; retain distinct native keys with shared shape.",
+    "snow": "Native clear snow suppresses fields/fences/rough relief; snowy rocks retain upper snow blended by native density. Existing vegetation models add four Arctic alive/dead crown variants, preserving bark and closed volumes; only types12-19 on SnowOrDesert/RoughSnow density>=2 select them.",
+    "terrain": "No duplicate ground geometry. Existing terrain presenter owns desert/snow soil, including desert below rocks; slope attachment follows original terrain triangles.",
+    "textures": "No source pixels are bound by W44-005. Actual texture atlas/UV/GPU/source-pixel coverage belongs to W44-007 through W44-009.",
+    "newgrf": "None adopted; original map, RNG, gameplay, commands and save format remain native."
+  },
+  "vegetation_provenance": "assets/world3d/v2/m1/trees.provenance.json"
+}

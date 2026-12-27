@@ -1,0 +1,20 @@
+{"parts":[
+ {"name":"hall-back","type":"lean","side":"z1","lo":[2.3,0,-0.2],"hi":[2.8,4,2],"ridge":5.6,"rear":[30,14],"fill":[14,7]},
+ {"name":"hall-back","type":"lean","side":"z0","lo":[2.3,0,2],"hi":[2.8,5.4,7],"ridge":5.6,"rear":[30,14],"fill":[14,7]},
+ {"name":"hall-back","type":"lean","side":"z1","lo":[2.3,0,7],"hi":[2.8,5.4,9.6],"ridge":6,"rear":[30,14],"fill":[14,7]},
+ {"name":"hall-rear","type":"lean","side":"x1","lo":[2.8,0,-0.2],"hi":[5.5,4,0.3],"ridge":5.6,"rear":[30,14],"fill":[14,7]},
+ {"name":"hall-rear","type":"lean","side":"x0","lo":[5.5,0,-0.2],"hi":[10.2,4.8,0.3],"ridge":5.6,"rear":[30,14],"fill":[14,7]},
+ {"name":"hall-right","type":"box","lo":[10.2,0,-0.2],"hi":[10.7,6.5,1.5],"rear":[18,13],"fill":[30,14]},
+ {"name":"hall-right","type":"lean","side":"z0","lo":[10.2,0,1.5],"hi":[10.7,5,2.5],"ridge":6.5,"rear":[18,13],"fill":[30,14]},
+ {"name":"hall-right","type":"box","lo":[10.2,0,2.5],"hi":[10.7,5,6],"rear":[18,13],"fill":[30,14]},
+ {"name":"hall-right","type":"lean","side":"z1","lo":[10.2,0,6],"hi":[10.7,5,7.2],"ridge":7,"rear":[18,13],"fill":[30,14]},
+ {"name":"hall-right","type":"lean","side":"z0","lo":[10.2,0,7.2],"hi":[10.7,6.5,9.6],"ridge":7,"rear":[18,13],"fill":[30,14]},
+ {"name":"party","type":"lean","side":"x0","lo":[2.5,0,9.4],"hi":[4,4.6,9.9],"ridge":6,"rear":[18,13],"fill":[18,13]},
+ {"name":"party","type":"box","lo":[4,0,9.4],"hi":[10.2,4.6,9.9],"rear":[18,13],"fill":[18,13]},
+ {"name":"annex-back","type":"lean","side":"z0","lo":[2.3,0,9.9],"hi":[2.8,5,13],"ridge":6,"rear":[30,14],"fill":[14,7]},
+ {"name":"annex-back","type":"lean","side":"z0","lo":[2.3,0,13],"hi":[2.8,4.2,16],"ridge":5,"rear":[30,14],"fill":[14,7]},
+ {"name":"annex-front","type":"lean","side":"x0","lo":[2.8,0,15.5],"hi":[5.5,4.2,16],"ridge":4.6,"rear":[18,13]},
+ {"name":"annex-front","type":"lean","side":"x1","lo":[5.5,0,15.5],"hi":[9.3,4.2,16],"ridge":5.6,"rear":[18,13]},
+ {"name":"annex-right","type":"lean","side":"z1","lo":[9.3,0,9.9],"hi":[9.8,5,14],"ridge":5.5,"rear":[18,13],"fill":[30,14]},
+ {"name":"annex-right","type":"lean","side":"z1","lo":[9.3,0,14],"hi":[9.8,5.5,16],"ridge":5.6,"rear":[18,13],"fill":[30,14]}
+]}

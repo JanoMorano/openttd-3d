@@ -1,0 +1,16 @@
+{"parts":[
+ {"name":"wall","type":"box","lo":[8.8,0,0.1],"hi":[9.3,45.3,10.75],"free":true,"rear":[5,36],"fill":[5,36]},
+ {"name":"wall","type":"box","lo":[-1.52,0,0.1],"hi":[8.8,45.3,0.6],"free":true,"rear":[5,36],"fill":[5,36]},
+ {"name":"eave","rear":[4,18],"fill":[4,18],"type":"box","lo":[8.3,40.3,-0.25],"hi":[9.65,45.4,10.75],"free":true,"lock":true},
+ {"name":"eave","rear":[4,18],"fill":[4,18],"type":"box","lo":[-1.52,40.3,-0.25],"hi":[8.3,45.4,0.6],"free":true,"lock":true},
+ {"name":"roof","rear":[4,18],"fill":[4,18],"type":"lean","lo":[7.3,45.4,2.1],"hi":[9.4,45.4,9.9],"ridge":57,"side":"x0","free":true,"lock":true},
+ {"name":"roof","rear":[4,18],"fill":[4,18],"type":"lean","lo":[-0.8,45.4,0],"hi":[7.3,45.4,2.1],"ridge":57,"side":"z1","free":true,"lock":true},
+ {"name":"roof","rear":[4,18],"fill":[4,18],"type":"hip","lo":[5.2,45.4,0],"hi":[9.4,45.4,4.2],"ridge":57,"free":true,"lock":true},
+ {"name":"floor","type":"box","lo":[0.5,0,0.6],"hi":[8.8,0.3,2.6],"free":true,"rear":[18,32],"fill":[18,32]},
+ {"name":"floor","type":"box","lo":[2.5,0,2.6],"hi":[8.8,0.3,4.6],"free":true,"rear":[18,32],"fill":[18,32]},
+ {"name":"floor","type":"box","lo":[4.5,0,4.6],"hi":[8.8,0.3,6.6],"free":true,"rear":[18,32],"fill":[18,32]},
+ {"name":"floor","type":"box","lo":[6.5,0,6.6],"hi":[8.8,0.3,8.6],"free":true,"rear":[18,32],"fill":[18,32]},
+ {"name":"floor","type":"box","lo":[8.5,0,8.6],"hi":[8.8,0.3,10.75],"free":true,"rear":[18,32],"fill":[18,32]},
+ {"name":"inner","type":"box","lo":[7,45.4,2.1],"hi":[7.3,57,9.9],"free":true,"rear":[0,4],"fill":[0,4]},
+ {"name":"inner","type":"box","lo":[0.1,45.4,2.1],"hi":[7,57,2.4],"free":true,"rear":[0,4],"fill":[0,4]}
+]}

@@ -1,0 +1,11 @@
+{"parts":[
+ {"name":"ring","rear":[3,23],"fill":[3,23],"type":"cyl","a":[5,16.379,3.3],"b":[5,19.562,5.538],"r":1.45,"n":8,"free":true,"lock":true},
+ {"name":"ring","rear":[3,23],"fill":[3,23],"type":"cyl","a":[5,19.562,5.538],"b":[5,24.216,7.295],"r":1.45,"n":8,"free":true,"lock":true},
+ {"name":"ring","rear":[3,23],"fill":[3,23],"type":"cyl","a":[5,24.216,7.295],"b":[5,29.931,8.415],"r":1.45,"n":8,"free":true,"lock":true},
+ {"name":"ring","rear":[3,23],"fill":[3,23],"type":"cyl","a":[5,29.931,8.415],"b":[5,36.2,8.8],"r":1.45,"n":8,"free":true,"lock":true},
+ {"name":"ring","rear":[3,23],"fill":[3,23],"type":"cyl","a":[5,36.2,8.8],"b":[5,42.469,8.415],"r":1.45,"n":8,"free":true,"lock":true},
+ {"name":"ring","rear":[3,23],"fill":[3,23],"type":"cyl","a":[5,42.469,8.415],"b":[5,48.184,7.295],"r":1.45,"n":8,"free":true,"lock":true},
+ {"name":"ring","rear":[3,23],"fill":[3,23],"type":"cyl","a":[5,48.184,7.295],"b":[5,52.838,5.538],"r":1.45,"n":8,"free":true,"lock":true},
+ {"name":"ring","rear":[3,23],"fill":[3,23],"type":"cyl","a":[5,52.838,5.538],"b":[5,56.021,3.3],"r":1.45,"n":8,"free":true,"lock":true},
+ {"name":"spoke","rear":[3,23],"fill":[3,23],"type":"cyl","a":[5,25.55,7.634],"b":[5.9719999999999995,30.726,3.972],"r":1.4,"n":6,"free":true,"lock":true}
+]}
